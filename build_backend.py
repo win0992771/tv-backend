@@ -48,7 +48,7 @@ def load_official_logos():
     return logo_map
 
 LOGO_DB = load_official_logos()
-DEFAULT_LOGO = "https://" + "://flagcdn.com"
+DEFAULT_LOGO = FLAG_HOST + "/w160/un.png"
 
 def resolve_logo(tvg_id, name, current_logo):
     if current_logo and current_logo.startswith("http"):

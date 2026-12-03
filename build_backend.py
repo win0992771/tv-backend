@@ -190,33 +190,34 @@ def build_quran():
                 for s_num in juz_info["surahs"]:
                     juz_tracks.append({
                         "surah_number": s_num,
-                        "surah_name": suwar_map.get(s_num, f"سورة {s_num}"),
+                        "surah_name": suwar_map.get(s_num, f"???? {s_num}"),
                         "url": f"{server}{str(s_num).zfill(3)}.mp3"
-})
-                    ajza_list.append({
-"juz_number": juz_info["juz"],
-"juz_name": juz_info["name"],
-"start_ayah": juz_info["start"],
-"end_ayah": juz_info["end"],
-"tracks": juz_tracks
-})
-all_surahs = []
-for s_num in range(1, 115):
-all_surahs.append({
-"number": s_num,
-"name": suwar_map.get(s_num, f"سورة {s_num}"),
-"url": f"{server}{str(s_num).zfill(3)}.mp3"
-})
-final_reciters.append({
-"id": target["id"],
-"name": target["name"],
-"photo": target["photo"],
-"moshaf_name": moshaf["name"],
-"ajza": ajza_list,
-"surahs": all_surahs
-})
-with open("data/quran.json", "w", encoding="utf-8") as f:
-json.dump({"reciters": final_reciters}, f, ensure_ascii=False, indent=2)
+                    })
+                ajza_list.append({
+                    "juz_number": juz_info["juz"],
+                    "juz_name": juz_info["name"],
+                    "start_ayah": juz_info["start"],
+                    "end_ayah": juz_info["end"],
+                    "tracks": juz_tracks
+                })
+
+            all_surahs = []
+            for s_num in range(1, 115):
+                all_surahs.append({
+                    "number": s_num,
+                    "name": suwar_map.get(s_num, f"???? {s_num}"),
+                    "url": f"{server}{str(s_num).zfill(3)}.mp3"
+                })
+            final_reciters.append({
+                "id": target["id"],
+                "name": target["name"],
+                "photo": target["photo"],
+                "moshaf_name": moshaf["name"],
+                "ajza": ajza_list,
+                "surahs": all_surahs
+            })
+    with open("data/quran.json", "w", encoding="utf-8") as f:
+        json.dump({"reciters": final_reciters}, f, ensure_ascii=False, indent=2)
 ARAB_COUNTRIES = [
 {"code": "sy", "name": "سوريا",     "flag": FLAG_HOST + "/w160/sy.png"},
 {"code": "sa", "name": "السعودية",  "flag": FLAG_HOST + "/w160/sa.png"},
@@ -232,210 +233,210 @@ ARAB_COUNTRIES = [
 {"code": "ye", "name": "اليمن",     "flag": FLAG_HOST + "/w160/ye.png"}
 ]
 def build_arab_countries():
-print("Building Arab Countries channels...")
-for country in ARAB_COUNTRIES:
-code = country["code"]
-url = f"{IPTV_HOST}/iptv/countries/{code}.m3u"
-raw = fetch_text(url)
-parsed = parse_m3u_content(raw)
-working = filter_working_channels(parsed, limit=60)
-clean_list = [{"name": c["name"], "logo": c["logo"], "url": c["url"]} for c in working]
-with open(f"data/arab/{code}.json", "w", encoding="utf-8") as f:
-json.dump({
-"country": country["name"],
-"flag": country["flag"],
-"channels": clean_list
-}, f, ensure_ascii=False, indent=2)
+    print("Building Arab Countries channels...")
+    for country in ARAB_COUNTRIES:
+        code = country["code"]
+        url = f"{IPTV_HOST}/iptv/countries/{code}.m3u"
+        raw = fetch_text(url)
+        parsed = parse_m3u_content(raw)
+        working = filter_working_channels(parsed, limit=60)
+        clean_list = [{"name": c["name"], "logo": c["logo"], "url": c["url"]} for c in working]
+        with open(f"data/arab/{code}.json", "w", encoding="utf-8") as f:
+            json.dump({
+            "country": country["name"],
+            "flag": country["flag"],
+            "channels": clean_list
+            }, f, ensure_ascii=False, indent=2)
 def build_categories():
-print("Building Specialized Categories...")
-ara_channels = parse_m3u_content(fetch_text(IPTV_HOST + "/iptv/languages/ara.m3u"))
-eng_channels = parse_m3u_content(fetch_text(IPTV_HOST + "/iptv/languages/eng.m3u"))
-tur_channels = parse_m3u_content(fetch_text(IPTV_HOST + "/iptv/languages/tur.m3u"))
-eur_channels = parse_m3u_content(fetch_text(IPTV_HOST + "/iptv/regions/eur.m3u"))
-all_pool = ara_channels + eng_channels
-categories_rules = {
-"islamic": {
-"name": "إسلامية",
-"pool": all_pool,
-"keywords": ["religious", "islam", "quran", "sunnah", "قرآن", "سنة", "إقرأ", "الرسالة", "المجد", "الناس", "الرحمة", "مكة", "المدينة", "هدى", "huda"],
-"priority": ["مكة", "المدينة", "قرآن", "إقرأ", "الرسالة", "المجد"],
-"limit": 60
-},
-"news": {
-"name": "الأخبار",
-"pool": all_pool,
-"keywords": ["news", "أخبار", "الإخبارية", "الجزيرة", "العربية", "الحدث", "سكاي", "bbc", "cnn", "france 24", "rt", "الشرق", "الميادين", "الغد"],
-"priority": ["الجزيرة", "jazeera", "العربية", "alarabiya", "الحدث", "hadath"],
-"limit": 55
-},
-"sports": {
-"name": "الرياضة",
-"pool": all_pool,
-"keywords": ["sport", "رياضة", "الرياضية", "الكأس", "alkass", "bein", "أبوظبي", "دبي", "ssc", "football", "soccer", "الشارقة الرياضية", "عمان الرياضية"],
-"priority": ["bein", "الكأس", "alkass", "أبوظبي", "ad sport", "دبي", "dubai sport", "ssc"],
-"limit": 55
-},
-"kids": {
-"name": "أطفال",
-"pool": all_pool,
-"keywords": ["kids", "animation", "cartoon", "spacetoon", "mbc3", "أطفال", "طيور الجنة", "كراميش", "ماجد", "سمسم", "براعم", "جيم", "روضة", "المجد للأطفال"],
-"priority": ["سبيستون", "spacetoon", "mbc 3", "mbc3", "ماجد", "majid", "طيور", "سمسم"],
-"limit": 25
-},
-"series": {
-"name": "مسلسلات",
-"pool": ara_channels + tur_channels + eng_channels,
-"keywords": ["series", "drama", "دراما", "مسلسلات", "حكايات", "روتانا دراما", "mbc دراما", "dizi", "النهار دراما", "صدى البلد دراما"],
-"priority": ["دراما", "drama", "مسلسلات", "series"],
-"limit": 55
-},
-"movies": {
-"name": "أفلام",
-"pool": all_pool,
-"keywords": ["movies", "cinema", "aflam", "أفلام", "سينما", "روتانا سينما", "mbc 2", "mbc max", "action", "mix", "سيما"],
-"priority": ["روتانا سينما", "rotana cinema", "mbc 2", "mbc2", "أفلام", "aflam"],
-"limit": 55
-},
-"documentary": {
-"name": "وثائقيات",
-"pool": all_pool,
-"keywords": ["documentary", "وثائقية", "الجزيرة الوثائقية", "ناشونال", "national geographic", "discovery", "history", "الشرق الوثائقية", "العربية الوثائقية", "quest"],
-"priority": ["الجزيرة الوثائقية", "الوثائقية", "national", "discovery"],
-"limit": 50
-},
-"lifestyle": {
-"name": "سيدتي",
-"pool": all_pool,
-"keywords": ["cooking", "food", "lifestyle", "طبخ", "فتافيت", "سفرة", "cbc sofra", "الأسرة", "المنزل", "home", "kitchen", "سميرة", "samira"],
-"priority": ["فتافيت", "fatafeat", "سفرة", "sofra", "سميرة", "samira", "طبخ", "food"],
-"limit": 40
-},
-"europe": {
-"name": "قنوات أجنبية (الاتحاد الأوروبي)",
-"pool": eur_channels,
-"keywords": ["news", "entertainment", "music", "general", "tv", "hd", "arte", "france", "zdf", "rai", "tv5", "euronews"],
-"priority": ["euronews", "arte", "france 24", "zdf", "rai", "tv5"],
-"limit": 60
-}
-}
-for cat_id, rule in categories_rules.items():
-matched = []
-for ch in rule["pool"]:
-text_to_search = f"{ch['name'].lower()} {ch['group']}"
-if any(kw in text_to_search for kw in rule["keywords"]):
-matched.append(ch)
-ordered = prioritize_channels(matched, rule["priority"])
-working = filter_working_channels(ordered, limit=rule["limit"])
-clean_list = [{"name": c["name"], "logo": c["logo"], "url": c["url"]} for c in working]
-with open(f"data/live/{cat_id}.json", "w", encoding="utf-8") as f:
-json.dump({"id": cat_id, "name": rule["name"], "channels": clean_list}, f, ensure_ascii=False, indent=2)
+    print("Building Specialized Categories...")
+    ara_channels = parse_m3u_content(fetch_text(IPTV_HOST + "/iptv/languages/ara.m3u"))
+    eng_channels = parse_m3u_content(fetch_text(IPTV_HOST + "/iptv/languages/eng.m3u"))
+    tur_channels = parse_m3u_content(fetch_text(IPTV_HOST + "/iptv/languages/tur.m3u"))
+    eur_channels = parse_m3u_content(fetch_text(IPTV_HOST + "/iptv/regions/eur.m3u"))
+    all_pool = ara_channels + eng_channels
+    categories_rules = {
+    "islamic": {
+    "name": "إسلامية",
+    "pool": all_pool,
+    "keywords": ["religious", "islam", "quran", "sunnah", "قرآن", "سنة", "إقرأ", "الرسالة", "المجد", "الناس", "الرحمة", "مكة", "المدينة", "هدى", "huda"],
+    "priority": ["مكة", "المدينة", "قرآن", "إقرأ", "الرسالة", "المجد"],
+    "limit": 60
+    },
+    "news": {
+    "name": "الأخبار",
+    "pool": all_pool,
+    "keywords": ["news", "أخبار", "الإخبارية", "الجزيرة", "العربية", "الحدث", "سكاي", "bbc", "cnn", "france 24", "rt", "الشرق", "الميادين", "الغد"],
+    "priority": ["الجزيرة", "jazeera", "العربية", "alarabiya", "الحدث", "hadath"],
+    "limit": 55
+    },
+    "sports": {
+    "name": "الرياضة",
+    "pool": all_pool,
+    "keywords": ["sport", "رياضة", "الرياضية", "الكأس", "alkass", "bein", "أبوظبي", "دبي", "ssc", "football", "soccer", "الشارقة الرياضية", "عمان الرياضية"],
+    "priority": ["bein", "الكأس", "alkass", "أبوظبي", "ad sport", "دبي", "dubai sport", "ssc"],
+    "limit": 55
+    },
+    "kids": {
+    "name": "أطفال",
+    "pool": all_pool,
+    "keywords": ["kids", "animation", "cartoon", "spacetoon", "mbc3", "أطفال", "طيور الجنة", "كراميش", "ماجد", "سمسم", "براعم", "جيم", "روضة", "المجد للأطفال"],
+    "priority": ["سبيستون", "spacetoon", "mbc 3", "mbc3", "ماجد", "majid", "طيور", "سمسم"],
+    "limit": 25
+    },
+    "series": {
+    "name": "مسلسلات",
+    "pool": ara_channels + tur_channels + eng_channels,
+    "keywords": ["series", "drama", "دراما", "مسلسلات", "حكايات", "روتانا دراما", "mbc دراما", "dizi", "النهار دراما", "صدى البلد دراما"],
+    "priority": ["دراما", "drama", "مسلسلات", "series"],
+    "limit": 55
+    },
+    "movies": {
+    "name": "أفلام",
+    "pool": all_pool,
+    "keywords": ["movies", "cinema", "aflam", "أفلام", "سينما", "روتانا سينما", "mbc 2", "mbc max", "action", "mix", "سيما"],
+    "priority": ["روتانا سينما", "rotana cinema", "mbc 2", "mbc2", "أفلام", "aflam"],
+    "limit": 55
+    },
+    "documentary": {
+    "name": "وثائقيات",
+    "pool": all_pool,
+    "keywords": ["documentary", "وثائقية", "الجزيرة الوثائقية", "ناشونال", "national geographic", "discovery", "history", "الشرق الوثائقية", "العربية الوثائقية", "quest"],
+    "priority": ["الجزيرة الوثائقية", "الوثائقية", "national", "discovery"],
+    "limit": 50
+    },
+    "lifestyle": {
+    "name": "سيدتي",
+    "pool": all_pool,
+    "keywords": ["cooking", "food", "lifestyle", "طبخ", "فتافيت", "سفرة", "cbc sofra", "الأسرة", "المنزل", "home", "kitchen", "سميرة", "samira"],
+    "priority": ["فتافيت", "fatafeat", "سفرة", "sofra", "سميرة", "samira", "طبخ", "food"],
+    "limit": 40
+    },
+    "europe": {
+    "name": "قنوات أجنبية (الاتحاد الأوروبي)",
+    "pool": eur_channels,
+    "keywords": ["news", "entertainment", "music", "general", "tv", "hd", "arte", "france", "zdf", "rai", "tv5", "euronews"],
+    "priority": ["euronews", "arte", "france 24", "zdf", "rai", "tv5"],
+    "limit": 60
+    }
+    }
+    for cat_id, rule in categories_rules.items():
+        matched = []
+        for ch in rule["pool"]:
+            text_to_search = f"{ch['name'].lower()} {ch['group']}"
+            if any(kw in text_to_search for kw in rule["keywords"]):
+                matched.append(ch)
+            ordered = prioritize_channels(matched, rule["priority"])
+            working = filter_working_channels(ordered, limit=rule["limit"])
+            clean_list = [{"name": c["name"], "logo": c["logo"], "url": c["url"]} for c in working]
+            with open(f"data/live/{cat_id}.json", "w", encoding="utf-8") as f:
+                json.dump({"id": cat_id, "name": rule["name"], "channels": clean_list}, f, ensure_ascii=False, indent=2)
 def fetch_archive_collection(query, rows=30):
-encoded_q = urllib.parse.quote(query)
-url = (
-f"{ARCHIVE_HOST}/advancedsearch.php?q={encoded_q}"
-f"&fl[]=identifier&fl[]=title&fl[]=description&fl[]=year"
-f"&sort[]=downloads+desc&rows={rows}&page=1&output=json"
-)
-raw = fetch_text(url)
-items = []
-if not raw:
-return items
-try:
-docs = json.loads(raw).get("response", {}).get("docs", [])
-for doc in docs:
-ident = doc.get("identifier")
-if not ident:
-continue
-title = doc.get("title", ident)
-if isinstance(title, list):
-title = title[0]
-desc = doc.get("description", "")
-if isinstance(desc, list):
-desc = " ".join(desc)
-poster = f"{ARCHIVE_HOST}/services/img/{ident}"
-stream_url = f"{ARCHIVE_HOST}/download/{ident}/{ident}.mp4"
-items.append({
-"id": ident,
-"title": title,
-"year": doc.get("year", ""),
-"description": desc[:250] + "..." if len(desc) > 250 else desc,
-"poster": poster,
-"url": stream_url
-})
-except Exception as e:
-print(f"Archive parse error for {query}: {e}")
-return items
+    encoded_q = urllib.parse.quote(query)
+    url = (
+    f"{ARCHIVE_HOST}/advancedsearch.php?q={encoded_q}"
+    f"&fl[]=identifier&fl[]=title&fl[]=description&fl[]=year"
+    f"&sort[]=downloads+desc&rows={rows}&page=1&output=json"
+    )
+    raw = fetch_text(url)
+    items = []
+    if not raw:
+        return items
+    try:
+        docs = json.loads(raw).get("response", {}).get("docs", [])
+        for doc in docs:
+            ident = doc.get("identifier")
+            if not ident:
+                continue
+            title = doc.get("title", ident)
+            if isinstance(title, list):
+                title = title[0]
+            desc = doc.get("description", "")
+            if isinstance(desc, list):
+                desc = " ".join(desc)
+            poster = f"{ARCHIVE_HOST}/services/img/{ident}"
+            stream_url = f"{ARCHIVE_HOST}/download/{ident}/{ident}.mp4"
+            items.append({
+            "id": ident,
+            "title": title,
+            "year": doc.get("year", ""),
+            "description": desc[:250] + "..." if len(desc) > 250 else desc,
+            "poster": poster,
+            "url": stream_url
+            })
+    except Exception as e:
+        print(f"Archive parse error for {query}: {e}")
+        return items
 def build_archive():
-print("Building Archive.org VOD sections...")
-archive_sections = {
-"documentaries": {
-"name": "وثائقيات محفوظة",
-"query": 'mediatype:(movies) AND (subject:"documentary" OR title:"وثائقي" OR subject:"الجزيرة الوثائقية")'
-},
-"arabic_movies": {
-"name": "أفلام عربية كلاسيكية",
-"query": 'mediatype:(movies) AND (language:"Arabic" OR title:"فيلم عربي")'
-},
-"foreign_movies": {
-"name": "أفلام أجنبية",
-"query": 'mediatype:(movies) AND collection:(feature_films)'
-},
-"kids_archive": {
-"name": "برامج وكرتون أطفال",
-"query": 'mediatype:(movies) AND (subject:"cartoon" OR subject:"animation" OR title:"كرتون")'
-},
-"sports_archive": {
-"name": "مباريات وملخصات رياضية",
-"query": 'mediatype:(movies) AND (subject:"football" OR subject:"world cup" OR title:"مباراة")'
-}
-}
-for sec_id, info in archive_sections.items():
-vod_items = fetch_archive_collection(info["query"], rows=30)
-with open(f"data/archive/{sec_id}.json", "w", encoding="utf-8") as f:
-json.dump({"id": sec_id, "name": info["name"], "items": vod_items}, f, ensure_ascii=False, indent=2)
+    print("Building Archive.org VOD sections...")
+    archive_sections = {
+    "documentaries": {
+    "name": "وثائقيات محفوظة",
+    "query": 'mediatype:(movies) AND (subject:"documentary" OR title:"وثائقي" OR subject:"الجزيرة الوثائقية")'
+    },
+    "arabic_movies": {
+    "name": "أفلام عربية كلاسيكية",
+    "query": 'mediatype:(movies) AND (language:"Arabic" OR title:"فيلم عربي")'
+    },
+    "foreign_movies": {
+    "name": "أفلام أجنبية",
+    "query": 'mediatype:(movies) AND collection:(feature_films)'
+    },
+    "kids_archive": {
+    "name": "برامج وكرتون أطفال",
+    "query": 'mediatype:(movies) AND (subject:"cartoon" OR subject:"animation" OR title:"كرتون")'
+    },
+    "sports_archive": {
+    "name": "مباريات وملخصات رياضية",
+    "query": 'mediatype:(movies) AND (subject:"football" OR subject:"world cup" OR title:"مباراة")'
+    }
+    }
+    for sec_id, info in archive_sections.items():
+        vod_items = fetch_archive_collection(info["query"], rows=30)
+        with open(f"data/archive/{sec_id}.json", "w", encoding="utf-8") as f:
+            json.dump({"id": sec_id, "name": info["name"], "items": vod_items}, f, ensure_ascii=False, indent=2)
 def build_index():
-index_data = {
-"last_updated": datetime.now(timezone.utc).isoformat(),
-"sections": [
-{"id": "quran",       "name": "القرآن الكريم", "type": "quran",          "endpoint": "data/quran.json"},
-{"id": "islamic",     "name": "إسلامية",       "type": "live",           "endpoint": "data/live/islamic.json"},
-{"id": "news",        "name": "الأخبار",       "type": "live",           "endpoint": "data/live/news.json"},
-{
-"id": "arab",
-"name": "قنوات عربية",
-"type": "sub_categories",
-"sub_items": [
-{"id": c["code"], "name": c["name"], "flag": c["flag"], "endpoint": f"data/arab/{c['code']}.json"}
-for c in ARAB_COUNTRIES
-]
-},
-{"id": "europe",      "name": "قنوات أجنبية",  "type": "live",           "endpoint": "data/live/europe.json"},
-{"id": "series",      "name": "مسلسلات",       "type": "live",           "endpoint": "data/live/series.json"},
-{"id": "sports",      "name": "الرياضة",       "type": "live",           "endpoint": "data/live/sports.json"},
-{"id": "kids",        "name": "أطفال",         "type": "live",           "endpoint": "data/live/kids.json"},
-{"id": "movies",      "name": "أفلام",         "type": "live",           "endpoint": "data/live/movies.json"},
-{"id": "documentary", "name": "وثائقيات",      "type": "live",           "endpoint": "data/live/documentary.json"},
-{"id": "lifestyle",   "name": "سيدتي",         "type": "live",           "endpoint": "data/live/lifestyle.json"},
-{
-"id": "archive",
-"name": "أرشيف",
-"type": "vod_categories",
-"sub_items": [
-{"id": "documentaries",  "name": "وثائقيات محفوظة",        "endpoint": "data/archive/documentaries.json"},
-{"id": "arabic_movies",  "name": "أفلام عربية كلاسيكية",   "endpoint": "data/archive/arabic_movies.json"},
-{"id": "foreign_movies", "name": "أفلام أجنبية",           "endpoint": "data/archive/foreign_movies.json"},
-{"id": "kids_archive",   "name": "برامج وكرتون أطفال",     "endpoint": "data/archive/kids_archive.json"},
-{"id": "sports_archive", "name": "مباريات وملخصات رياضية", "endpoint": "data/archive/sports_archive.json"}
-]
-}
-]
-}
-with open("data/index.json", "w", encoding="utf-8") as f:
-json.dump(index_data, f, ensure_ascii=False, indent=2)
-if name == "main":
-build_quran()
-build_arab_countries()
-build_categories()
-build_archive()
-build_index()
-print("All JSON files generated successfully!")
+    index_data = {
+    "last_updated": datetime.now(timezone.utc).isoformat(),
+    "sections": [
+    {"id": "quran",       "name": "القرآن الكريم", "type": "quran",          "endpoint": "data/quran.json"},
+    {"id": "islamic",     "name": "إسلامية",       "type": "live",           "endpoint": "data/live/islamic.json"},
+    {"id": "news",        "name": "الأخبار",       "type": "live",           "endpoint": "data/live/news.json"},
+    {
+    "id": "arab",
+    "name": "قنوات عربية",
+    "type": "sub_categories",
+    "sub_items": [
+    {"id": c["code"], "name": c["name"], "flag": c["flag"], "endpoint": f"data/arab/{c['code']}.json"}
+    for c in ARAB_COUNTRIES
+    ]
+    },
+    {"id": "europe",      "name": "قنوات أجنبية",  "type": "live",           "endpoint": "data/live/europe.json"},
+    {"id": "series",      "name": "مسلسلات",       "type": "live",           "endpoint": "data/live/series.json"},
+    {"id": "sports",      "name": "الرياضة",       "type": "live",           "endpoint": "data/live/sports.json"},
+    {"id": "kids",        "name": "أطفال",         "type": "live",           "endpoint": "data/live/kids.json"},
+    {"id": "movies",      "name": "أفلام",         "type": "live",           "endpoint": "data/live/movies.json"},
+    {"id": "documentary", "name": "وثائقيات",      "type": "live",           "endpoint": "data/live/documentary.json"},
+    {"id": "lifestyle",   "name": "سيدتي",         "type": "live",           "endpoint": "data/live/lifestyle.json"},
+    {
+    "id": "archive",
+    "name": "أرشيف",
+    "type": "vod_categories",
+    "sub_items": [
+    {"id": "documentaries",  "name": "وثائقيات محفوظة",        "endpoint": "data/archive/documentaries.json"},
+    {"id": "arabic_movies",  "name": "أفلام عربية كلاسيكية",   "endpoint": "data/archive/arabic_movies.json"},
+    {"id": "foreign_movies", "name": "أفلام أجنبية",           "endpoint": "data/archive/foreign_movies.json"},
+    {"id": "kids_archive",   "name": "برامج وكرتون أطفال",     "endpoint": "data/archive/kids_archive.json"},
+    {"id": "sports_archive", "name": "مباريات وملخصات رياضية", "endpoint": "data/archive/sports_archive.json"}
+    ]
+    }
+    ]
+    }
+    with open("data/index.json", "w", encoding="utf-8") as f:
+        json.dump(index_data, f, ensure_ascii=False, indent=2)
+if __name__ == "__main__":
+    build_quran()
+    build_arab_countries()
+    build_categories()
+    build_archive()
+    build_index()
+    print("All JSON files generated successfully!")

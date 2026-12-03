@@ -1,0 +1,32 @@
+name: Auto Update TV Backend
+
+on:
+  schedule:
+    - cron: '0 */6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Run script to generate JSON files
+        run: python build_backend.py
+
+      - name: Save and push generated data
+        run: |
+          git config --global user.name "TV-Bot"
+          git config --global user.email "bot@://github.com"
+          git add data/
+          git commit -m "Auto update channels, quran & archive" || exit 0
+          git push

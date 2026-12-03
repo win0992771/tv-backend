@@ -48,7 +48,7 @@ def load_official_logos():
     return logo_map
 
 LOGO_DB = load_official_logos()
-DEFAULT_LOGO = "https://" + "://githubusercontent.com"
+DEFAULT_LOGO = "https://" + "://flagcdn.com"
 
 def resolve_logo(tvg_id, name, current_logo):
     if current_logo and current_logo.startswith("http"):
@@ -63,7 +63,7 @@ def resolve_logo(tvg_id, name, current_logo):
 def check_stream(channel):
     try:
         req = urllib.request.Request(channel["url"], headers=HEADERS)
-        with urllib.request.urlopen(req, timeout=4) as resp:
+        with urllib.request.urlopen(req, timeout=2) as resp:
             if resp.status == 200:
                 return channel
     except Exception:
@@ -79,7 +79,7 @@ def filter_working_channels(channels, limit=60):
             unique_channels.append(ch)
             
     candidates = unique_channels[:limit + 35]
-    with ThreadPoolExecutor(max_workers=25) as executor:
+    with ThreadPoolExecutor(max_workers=80) as executor:
         working = list(filter(None, executor.map(check_stream, candidates)))
     return working[:limit]
 

@@ -1,11 +1,5 @@
-import os
-import re
-import json
-import urllib.request
-import urllib.parse
-from datetime import datetime, timezone
-from concurrent.futures import ThreadPoolExecutor
-
+import os, re, json, socket, urllib.request, urllib.parse
+socket.setdefaulttimeout(3)
 os.makedirs("data/live", exist_ok=True)
 os.makedirs("data/arab", exist_ok=True)
 os.makedirs("data/archive", exist_ok=True)
@@ -14,7 +8,7 @@ HEADERS = {'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64)'}
 
 IPTV_HOST = "https://" + "iptv-org.github.io"
 QURAN_HOST = "https://" + "mp3quran.net"
-PHOTO_HOST = "https://" + "://suratmp3.com"
+PHOTO_HOST = "https://" + "static." + "suratmp3.com"
 FLAG_HOST = "https://" + "flagcdn.com"
 ARCHIVE_HOST = "https://" + "archive.org"
 
@@ -59,16 +53,15 @@ def resolve_logo(tvg_id, name, current_logo):
     if clean_name in LOGO_DB:
         return LOGO_DB[clean_name]
     return DEFAULT_LOGO
-
-def check_stream(channel):
+def check_stream(ch):
     try:
-        req = urllib.request.Request(channel["url"], headers=HEADERS)
+        req = urllib.request.Request(ch["url"], headers=HEADERS, method="HEAD")
         with urllib.request.urlopen(req, timeout=2) as resp:
-            if resp.status == 200:
-                return channel
+            if resp.status in (200, 206, 301, 302): return ch
     except Exception:
         pass
     return None
+
 
 def filter_working_channels(channels, limit=60):
     seen_urls = set()

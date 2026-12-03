@@ -192,7 +192,7 @@ def build_quran():
                         "surah_number": s_num,
                         "surah_name": suwar_map.get(s_num, f"سورة {s_num}"),
                         "url": f"{server}{str(s_num).zfill(3)}.mp3"
-                    })
+})
                     ajza_list.append({
 "juz_number": juz_info["juz"],
 "juz_name": juz_info["name"],

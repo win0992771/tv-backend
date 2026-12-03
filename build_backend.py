@@ -12,7 +12,6 @@ os.makedirs("data/archive", exist_ok=True)
 
 HEADERS = {'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64)'}
 
-# تعريف نطاقات الروابط بطريقة آمنة تمنع المتصفح من اختصارها
 IPTV_HOST = "https://" + "iptv-org.github.io"
 QURAN_HOST = "https://" + "mp3quran.net"
 PHOTO_HOST = "https://" + "://suratmp3.com"
@@ -28,7 +27,6 @@ def fetch_text(url):
         print(f"Error fetching {url}: {e}")
         return ""
 
-# 0. قاعدة بيانات الشعارات الرسمية
 def load_official_logos():
     print("Loading official channel logos database...")
     logo_map = {}
@@ -122,7 +120,6 @@ def prioritize_channels(channels, priority_keywords):
             normal.append(ch)
     return high_priority + normal
 
-# 1. قسم القرآن الكريم (10 قراء + صورهم + الـ 30 جزءاً ببدايتها ونهايتها)
 JUZ_30_DATA = [
     {"juz": 1,  "name": "الجزء 1",  "start": "الفاتحة: 1",     "end": "البقرة: 141",    "surahs": [1, 2]},
     {"juz": 2,  "name": "الجزء 2",  "start": "البقرة: 142",    "end": "البقرة: 252",    "surahs": [2]},
@@ -193,11 +190,10 @@ def build_quran():
                 for s_num in juz_info["surahs"]:
                     juz_tracks.append({
                         "surah_number": s_num,
-يُرجى استخدام الرمز البرمجي بحذر.
-"surah_name": suwar_map.get(s_num, f"سورة {s_num}"),
-"url": f"{server}{str(s_num).zfill(3)}.mp3"
-})
-ajza_list.append({
+                        "surah_name": suwar_map.get(s_num, f"سورة {s_num}"),
+                        "url": f"{server}{str(s_num).zfill(3)}.mp3"
+                    })
+                    ajza_list.append({
 "juz_number": juz_info["juz"],
 "juz_name": juz_info["name"],
 "start_ayah": juz_info["start"],
@@ -221,9 +217,6 @@ final_reciters.append({
 })
 with open("data/quran.json", "w", encoding="utf-8") as f:
 json.dump({"reciters": final_reciters}, f, ensure_ascii=False, indent=2)
-
-2. قسم القنوات العربية (12 دولة)
-
 ARAB_COUNTRIES = [
 {"code": "sy", "name": "سوريا",     "flag": FLAG_HOST + "/w160/sy.png"},
 {"code": "sa", "name": "السعودية",  "flag": FLAG_HOST + "/w160/sa.png"},
@@ -253,9 +246,6 @@ json.dump({
 "flag": country["flag"],
 "channels": clean_list
 }, f, ensure_ascii=False, indent=2)
-
-3. الأقسام المتخصصة
-
 def build_categories():
 print("Building Specialized Categories...")
 ara_channels = parse_m3u_content(fetch_text(IPTV_HOST + "/iptv/languages/ara.m3u"))
@@ -339,9 +329,6 @@ working = filter_working_channels(ordered, limit=rule["limit"])
 clean_list = [{"name": c["name"], "logo": c["logo"], "url": c["url"]} for c in working]
 with open(f"data/live/{cat_id}.json", "w", encoding="utf-8") as f:
 json.dump({"id": cat_id, "name": rule["name"], "channels": clean_list}, f, ensure_ascii=False, indent=2)
-
-4. قسم الأرشيف الضخم (Archive.org)
-
 def fetch_archive_collection(query, rows=30):
 encoded_q = urllib.parse.quote(query)
 url = (
@@ -406,9 +393,6 @@ for sec_id, info in archive_sections.items():
 vod_items = fetch_archive_collection(info["query"], rows=30)
 with open(f"data/archive/{sec_id}.json", "w", encoding="utf-8") as f:
 json.dump({"id": sec_id, "name": info["name"], "items": vod_items}, f, ensure_ascii=False, indent=2)
-
-5. توليد الفهرس الرئيسي للتطبيق (index.json)
-
 def build_index():
 index_data = {
 "last_updated": datetime.now(timezone.utc).isoformat(),

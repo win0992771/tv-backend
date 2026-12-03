@@ -1,0 +1,21 @@
+{
+  "country": "السودان",
+  "flag": "https://flagcdn.com/w160/sd.png",
+  "channels": [
+    {
+      "name": "Al Alamiya 2",
+      "logo": "https://i.imgur.com/5FrE3Nv.png",
+      "url": "http://82.212.74.98:8000/live/7815.m3u8"
+    },
+    {
+      "name": "Dabanga TV (1080p)",
+      "logo": "https://i.imgur.com/BH1N6TA.png",
+      "url": "https://hls.dabangasudan.org/hls/stream.m3u8"
+    },
+    {
+      "name": "Sudan TV (360p)",
+      "logo": "https://i.imgur.com/XUPAYAA.png",
+      "url": "https://cdn-globecast.akamaized.net/live/eds/sudan_tv/hls_roku/index.m3u8"
+    }
+  ]
+}

@@ -1,0 +1,131 @@
+{
+  "id": "kids",
+  "name": "أطفال",
+  "channels": [
+    {
+      "name": "MBC 3 USA (1080p) [Geo-blocked]",
+      "logo": "https://i.imgur.com/PVt8OPN.png",
+      "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-3-usa/5d58265a862a476dc7f97694addb5ded/index.m3u8"
+    },
+    {
+      "name": "Amou Yazid TV (576p)",
+      "logo": "https://i.imgur.com/L8UPGPC.png",
+      "url": "http://mkstream.servehttp.com:1940/AmouYazid/ay1/playlist.m3u8"
+    },
+    {
+      "name": "Atfal & Mawaheb TV (1080p)",
+      "logo": "https://i.imgur.com/Y2BqP9m.png",
+      "url": "https://5aafcc5de91f1.streamlock.net/atfal1.com/atfal2/playlist.m3u8"
+    },
+    {
+      "name": "BabyFirst (720p)",
+      "logo": "https://i.imgur.com/WxLHBwu.png",
+      "url": "https://cdn.fast.jwp.services/v1/channel/1_jB6940Ei_TvhvIHDL/manifest.m3u8"
+    },
+    {
+      "name": "Cartoon Network Arabic",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Cartoon_Network_Arabic_logo.png/960px-Cartoon_Network_Arabic_logo.png",
+      "url": "http://149.100.11.252:8000/play/a056/index.m3u8"
+    },
+    {
+      "name": "Disney Channel EMEA (576p)",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/3/3d/2022_Disney_Channel_logo.svg",
+      "url": "http://5.57.74.130/Disney/index.m3u8"
+    },
+    {
+      "name": "God Stands Kids Club TV Arabic",
+      "logo": "https://i.imgur.com/FxDBbpz.jpeg",
+      "url": "https://online.godstands.tv:5443/WebRTCApp/streams/KidsArabic.m3u8"
+    },
+    {
+      "name": "Koogi TV (1080p)",
+      "logo": "https://i.imgur.com/zojMTP9.png",
+      "url": "https://5d658d7e9f562.streamlock.net/koogi.tv/koogi.smil/playlist.m3u8"
+    },
+    {
+      "name": "Nickelodeon Arabia (1080i)",
+      "logo": "https://i.imgur.com/E84jnP8.png",
+      "url": "http://85.237.89.159:3342/ar-s/Nickelodeon/index.m3u8"
+    },
+    {
+      "name": "Sat 7 Kids (1080p)",
+      "logo": "https://i.imgur.com/M0ik0i2.png",
+      "url": "https://svs.itworkscdn.net/sat7kidslive/sat7kids.smil/playlist_dvr.m3u8"
+    },
+    {
+      "name": "Taha TV (576p)",
+      "logo": "https://i.imgur.com/hdsrxvX.png",
+      "url": "https://stream.starmenajo.com/hls/app/live/ts:fhd.m3u8"
+    },
+    {
+      "name": "3ABN Kids (720p)",
+      "logo": "https://i.imgur.com/z3npqO1.png",
+      "url": "https://3abn.bozztv.com/3abn2/Kids_live/smil:Kids_live.smil/playlist.m3u8"
+    },
+    {
+      "name": "9Go! (720p) [Geo-blocked]",
+      "logo": "https://i.imgur.com/RLijQI8.png",
+      "url": "https://9now-livestreams.akamaized.net/hls/live/2008312/go-syd/master.m3u8"
+    },
+    {
+      "name": "90's Kids",
+      "logo": "https://images.pluto.tv/channels/6452c814939a590008567a3b/colorLogoPNG_1731836283044.png",
+      "url": "https://jmp2.uk/plu-6452c814939a590008567a3b.m3u8"
+    },
+    {
+      "name": "90s Kids TV 2",
+      "logo": "https://images.pluto.tv/channels/6452c77ed3fdde00080eb3a8/colorLogoPNG.png",
+      "url": "https://jmp2.uk/plu-6452c77ed3fdde00080eb3a8.m3u8"
+    },
+    {
+      "name": "ABC Entertains (720p)",
+      "logo": "https://upload.wikimedia.org/wikipedia/en/thumb/3/35/ABC_Entertains_logo.svg/960px-ABC_Entertains_logo.svg.png",
+      "url": "https://c.mjh.nz/abc-me.m3u8"
+    },
+    {
+      "name": "ABC Kids",
+      "logo": "https://static.wikia.nocookie.net/logopedia/images/2/29/ABC_Kids_%282020%29.svg/revision/latest/scale-to-width-down/512",
+      "url": "https://c.mjh.nz/abc-kids.m3u8"
+    },
+    {
+      "name": "Akili Kids! (720p)",
+      "logo": "https://i.imgur.com/xFm2co6.png",
+      "url": "https://m6.livecdn.io/akilikids.co.ke/akilikids.smil/playlist.m3u8"
+    },
+    {
+      "name": "Animation+ (1080p) [Geo-blocked]",
+      "logo": "https://i.imgur.com/OIFK6JB.png",
+      "url": "https://pb-ioe9d0fpkd6pp.akamaized.net/playlist.m3u8"
+    },
+    {
+      "name": "Animax Asia India (1080p) [Geo-blocked]",
+      "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Animax.png",
+      "url": "https://amg02159-kcglobal-amg02159c1-samsung-in-521.playouts.now.amagi.tv/playlist/amg02159-kcglobal-animax-samsungin/playlist.m3u8"
+    },
+    {
+      "name": "Animax Asia Taiwan",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Animax.png/960px-Animax.png",
+      "url": "http://125.227.210.55:3056/VideoInput/play.ts"
+    },
+    {
+      "name": "Anime x HIDIVE",
+      "logo": "https://i.imgur.com/v0BlxCa.png",
+      "url": "https://jmp2.uk/plu-6793eaa4bc03978b9bc63db1.m3u8"
+    },
+    {
+      "name": "Aniplus Asia (720p) [Geo-blocked]",
+      "logo": "https://i.imgur.com/Im3MePy.png",
+      "url": "https://amg18481-amg18481c1-amgplt0352.playout.now3.amagi.tv/playlist/amg18481-amg18481c1-amgplt0352/playlist.m3u8"
+    },
+    {
+      "name": "Aqlvoy (1080p)",
+      "logo": "https://i.imgur.com/ekF5cAi.png",
+      "url": "https://stream8.cinerama.uz/1205/tracks-v1a1/mono.m3u8"
+    },
+    {
+      "name": "Avatar (Germany)",
+      "logo": "https://images.pluto.tv/channels/656df599c0fc8800089c75ab/colorLogoPNG.png",
+      "url": "https://jmp2.uk/plu-656df599c0fc8800089c75ab.m3u8"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "country": "البحرين",
+  "flag": "https://flagcdn.com/w160/bh.png",
+  "channels": [
+    {
+      "name": "Bahrain Quran (720p) [Not 24/7]",
+      "logo": "https://i.imgur.com/er5hOK4.png",
+      "url": "https://5c7b683162943.streamlock.net/live/ngrp:bahrainquran_all/playlist.m3u8"
+    },
+    {
+      "name": "Bahrain Sports 1 (720p) [Not 24/7]",
+      "logo": "https://i.imgur.com/fBpLsbC.png",
+      "url": "https://5c7b683162943.streamlock.net/live/ngrp:sportsone_all/playlist.m3u8"
+    },
+    {
+      "name": "Bahrain Sports 2 (720p) [Not 24/7]",
+      "logo": "https://i.imgur.com/ZkuZmIo.png",
+      "url": "https://5c7b683162943.streamlock.net/live/ngrp:bahrainsportstwo_all/playlist.m3u8"
+    },
+    {
+      "name": "Bahrain TV (720p) [Not 24/7]",
+      "logo": "https://i.imgur.com/LTD0jIm.png",
+      "url": "https://5c7b683162943.streamlock.net/live/ngrp:bahraintvmain_all/playlist.m3u8"
+    },
+    {
+      "name": "BTL TV (Netherlands) (1080p)",
+      "logo": "https://yt3.googleusercontent.com/ytc/APkrFKZYgQTsDhkbaqmPRCPZIf0UgZqF1wa6aG2eo8ti=s176-c-k-c0x00ffffff-no-rj-mo",
+      "url": "https://cdn.liveplustv.com/v1/live/btl-tv/master.m3u8"
+    }
+  ]
+}

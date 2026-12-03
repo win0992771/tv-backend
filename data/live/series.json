@@ -1,0 +1,281 @@
+{
+  "id": "series",
+  "name": "مسلسلات",
+  "channels": [
+    {
+      "name": "Jordan Drama (1080p)",
+      "logo": "https://i.imgur.com/gvIAEsJ.png",
+      "url": "https://playlist.fasttvcdn.com/pl/cc0blorawy1ibohhrupraa/Drama/playlist.m3u8"
+    },
+    {
+      "name": "MBC Drama (United Arab Emirates) (1080p)",
+      "logo": "https://i.imgur.com/g5PWnqp.png",
+      "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-drama/2c28a458e2f3253e678b07ac7d13fe71/index.m3u8"
+    },
+    {
+      "name": "MBC Drama USA (1080p)",
+      "logo": "https://i.imgur.com/g5PWnqp.png",
+      "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-drama-usa/ea2f5db904aff224b7066e59c7f585a2/index.m3u8"
+    },
+    {
+      "name": "MBC Masr Drama (1080p)",
+      "logo": "https://media0070.elcinema.com/tvguide/1399_1.png",
+      "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr-drama/567b703c19ede6598222de81b0e4508b/index.m3u8"
+    },
+    {
+      "name": "MBC+ Drama (1080p)",
+      "logo": "https://i.imgur.com/lxWdjXG.png",
+      "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-plus-drama/e37251ec2aac8f6c98f75cd0fa37cd28/index.m3u8"
+    },
+    {
+      "name": "Kanal D Drama (1080p)",
+      "logo": "https://i.imgur.com/WIeZMKT.png",
+      "url": "http://190.93.224.42/KANAL-D-DRAMA/index.m3u8"
+    },
+    {
+      "name": "BBC Drama US (1080p)",
+      "logo": "https://i.imgur.com/HctHhLL.png",
+      "url": "https://linear-938.frequency.stream/mt/vizio/938/hls/master/playlist.m3u8"
+    },
+    {
+      "name": "Classic TV Crime Drama",
+      "logo": "https://images.pluto.tv/channels/61325c4f982acd000723287e/colorLogoPNG.png",
+      "url": "https://jmp2.uk/plu-61325c4f982acd000723287e.m3u8"
+    },
+    {
+      "name": "Classic TV Drama",
+      "logo": "https://i.imgur.com/XHQxv0x.png",
+      "url": "https://jmp2.uk/plu-5f15e3cccf49290007053c67.m3u8"
+    },
+    {
+      "name": "Feel Good Drama",
+      "logo": "https://images.pluto.tv/channels/65775af3b3801200084a3aa4/colorLogoPNG.png",
+      "url": "https://jmp2.uk/plu-65775af3b3801200084a3aa4.m3u8"
+    },
+    {
+      "name": "More TV Drama",
+      "logo": "https://i.imgur.com/Tw3rTxP.png",
+      "url": "https://jmp2.uk/plu-613260e4bdb71c00070d63fa.m3u8"
+    },
+    {
+      "name": "Pluto TV Crime Drama",
+      "logo": "https://images.pluto.tv/channels/62e92708a7ce600007b2676a/colorLogoPNG.png",
+      "url": "https://jmp2.uk/plu-5f31fd1b4c510e00071c3103.m3u8"
+    },
+    {
+      "name": "Pluto TV Crime Drama CA",
+      "logo": "https://images.pluto.tv/channels/62e92708a7ce600007b2676a/colorLogoPNG.png",
+      "url": "https://jmp2.uk/plu-62e92708a7ce600007b2676a.m3u8"
+    },
+    {
+      "name": "Pluto TV Drama",
+      "logo": "https://i.imgur.com/PvhbHTZ.png",
+      "url": "https://jmp2.uk/plu-5b4e92e4694c027be6ecece1.m3u8"
+    },
+    {
+      "name": "Pluto TV Drama Movies",
+      "logo": "https://images.pluto.tv/channels/62bdb0bcd707b9000739d2e5/colorLogoPNG.png",
+      "url": "https://jmp2.uk/plu-62bdb0bcd707b9000739d2e5.m3u8"
+    },
+    {
+      "name": "Pluto TV Hometown Drama",
+      "logo": "https://images.pluto.tv/channels/69d6c7befde57cd5ba0160c3/colorLogoPNG_1777488284970.png",
+      "url": "https://jmp2.uk/plu-69d6c7befde57cd5ba0160c3.m3u8"
+    },
+    {
+      "name": "Pluto TV Retro Crime Drama",
+      "logo": "https://images.pluto.tv/channels/630f1e6073bd1800082107f0/colorLogoPNG.png",
+      "url": "https://jmp2.uk/plu-630f1e6073bd1800082107f0.m3u8"
+    },
+    {
+      "name": "Pluto TV Sci-fi Series",
+      "logo": "https://images.pluto.tv/channels/619247c34a270700077c8415/colorLogoPNG.png",
+      "url": "https://jmp2.uk/plu-619247c34a270700077c8415.m3u8"
+    },
+    {
+      "name": "Puto TV Classic TV Crime Drama",
+      "logo": "https://images.pluto.tv/channels/696e61287d2afdec4ff2cb75/colorLogoPNG_1768842232781.png",
+      "url": "https://jmp2.uk/plu-696e61287d2afdec4ff2cb75.m3u8"
+    },
+    {
+      "name": "Star Trek: The Original Series (Sweden)",
+      "logo": "https://images.pluto.tv/channels/693add137e308621c051e733/colorLogoPNG_1765465486347.png",
+      "url": "https://jmp2.uk/plu-693ade4d569386f93f235bb6.m3u8"
+    },
+    {
+      "name": "Star Trek: The Original Series (Sweden) DK",
+      "logo": "https://images.pluto.tv/channels/693add137e308621c051e733/colorLogoPNG_1765465486347.png",
+      "url": "https://jmp2.uk/plu-693add137e308621c051e733.m3u8"
+    },
+    {
+      "name": "Star Trek: The Original Series (Sweden) NO",
+      "logo": "https://images.pluto.tv/channels/693add137e308621c051e733/colorLogoPNG_1765465486347.png",
+      "url": "https://jmp2.uk/plu-693addd62bf6cf7414c4b2fc.m3u8"
+    },
+    {
+      "name": "Supernatural Drama",
+      "logo": "https://images.pluto.tv/channels/5f24662bebe0f0000767de32/colorLogoPNG.png",
+      "url": "https://jmp2.uk/plu-5f24662bebe0f0000767de32.m3u8"
+    },
+    {
+      "name": "TV Land Drama",
+      "logo": "https://i.imgur.com/y1rXIAS.png",
+      "url": "https://jmp2.uk/plu-5d40bebc5e3d2750a2239d7e.m3u8"
+    },
+    {
+      "name": "Bab Al Hara (1080p)",
+      "logo": "https://i.imgur.com/QtlnZbq.png",
+      "url": "https://shd-amg-fast.edgenextcdn.net/tx010/playlist.m3u8"
+    },
+    {
+      "name": "Maraya (1080p)",
+      "logo": "https://shahid.mbc.net/mediaObject/d089a559-4f41-4def-a786-f98fcfbf0464?height=auto&width=288&croppingPoint=&version=1&type=png",
+      "url": "https://shd-amg-fast.edgenextcdn.net/tx008/playlist.m3u8"
+    },
+    {
+      "name": "CNBC-e (1080p)",
+      "logo": "https://s.cnbce.com/dist/images/logo-nav.png",
+      "url": "https://hnpsechtsc.turknet.ercdn.net/xpnvudnlsv/cnbc-e/cnbc-e.m3u8"
+    },
+    {
+      "name": "GZT (1080p)",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/GZT_logo.svg/960px-GZT_logo.svg.png",
+      "url": "https://gzttv-live.lg.mncdn.com/gzttv/gzttv/playlist.m3u8"
+    },
+    {
+      "name": "5 Cops",
+      "logo": "https://i.imgur.com/QFPRaXK.png",
+      "url": "https://jmp2.uk/plu-5d2c571faeb3e2738ae27933.m3u8"
+    },
+    {
+      "name": "7th Heaven",
+      "logo": "https://images.pluto.tv/channels/6728c9c85534bb0008b320a4/colorLogoPNG.png",
+      "url": "https://jmp2.uk/plu-6728cab6e482950008b76d8c.m3u8"
+    },
+    {
+      "name": "7th Heaven DK",
+      "logo": "https://images.pluto.tv/channels/6728c9c85534bb0008b320a4/colorLogoPNG.png",
+      "url": "https://jmp2.uk/plu-6728c9c85534bb0008b320a4.m3u8"
+    },
+    {
+      "name": "7th Heaven NO",
+      "logo": "https://images.pluto.tv/channels/6728c9c85534bb0008b320a4/colorLogoPNG.png",
+      "url": "https://jmp2.uk/plu-6728ca75529ac9000830ab14.m3u8"
+    },
+    {
+      "name": "48 Hours (1080p)",
+      "logo": "https://images.pluto.tv/channels/6176f39e709f160007ec61c3/colorLogoPNG.png",
+      "url": "https://dai.google.com/linear/hls/event/JUr94WL2QAiVpGNHY5n5dA/master.m3u8"
+    },
+    {
+      "name": "48 Hours CA",
+      "logo": "https://images.pluto.tv/channels/6176f39e709f160007ec61c3/colorLogoPNG.png",
+      "url": "https://jmp2.uk/plu-62e925bc68d18a00077bb990.m3u8"
+    },
+    {
+      "name": "50 Cent Action (720p)",
+      "logo": "https://provider-static.plex.tv/epg/cms/production/bcfb9977-809f-49ae-acc7-430f2c6ffb26/50CentAction_Logo_1500x1000_DarkBG_-_Chris_Connors.png",
+      "url": "https://jmp2.uk/plu-68487fb3f212bedacf5a53e3.m3u8"
+    },
+    {
+      "name": "2900 Happiness",
+      "logo": "https://images.pluto.tv/channels/6720bc6cdaad7f000872a6e2/colorLogoPNG.png",
+      "url": "https://jmp2.uk/plu-6720bc6cdaad7f000872a6e2.m3u8"
+    },
+    {
+      "name": "Acapulco Shore US",
+      "logo": "https://images.pluto.tv/channels/61a52615cbef2500072876e2/colorLogoPNG_1756972226445.png",
+      "url": "https://jmp2.uk/plu-64dab1f835425100080e1e7b.m3u8"
+    },
+    {
+      "name": "All Reality by WE tv (1080p)",
+      "logo": "https://i.imgur.com/HZTz5HJ.png",
+      "url": "https://amc-absolutereality-1-us.vizio.wurl.tv/playlist.m3u8"
+    },
+    {
+      "name": "All Weddings WE tv (1080p)",
+      "logo": "https://i.imgur.com/OjLCew5.png",
+      "url": "https://amc-allweddings-1-us.xumo.wurl.tv/playlist.m3u8"
+    },
+    {
+      "name": "Always Funny Videos (720p)",
+      "logo": "https://i.imgur.com/vfdN5Xl.png",
+      "url": "https://d24l3uppudokci.cloudfront.net/playlist.m3u8"
+    },
+    {
+      "name": "Andromeda UK",
+      "logo": "https://i.imgur.com/6ot2lmd.png",
+      "url": "https://jmp2.uk/plu-5e8db96bccae160007c71eec.m3u8"
+    },
+    {
+      "name": "Anger Management Channel (1080p)",
+      "logo": "https://i.imgur.com/VXZgrNy.png",
+      "url": "https://amg00353-lionsgatestudio-angermgmt-samsungau-o9jg9.amagi.tv/playlist/amg00353-lionsgatestudio-angermgmt-samsungau/playlist.m3u8"
+    },
+    {
+      "name": "Anthony Bourdain: Parts Unknown",
+      "logo": "https://i.imgur.com/dAO9llk.png",
+      "url": "https://jmp2.uk/plu-69173ce8abd4703b27f71d44.m3u8"
+    },
+    {
+      "name": "Antiques Roadshow UK (1080p)",
+      "logo": "https://i.imgur.com/rKWLv48.png",
+      "url": "https://bbc-antiquesroadshowuk-1-us.roku.wurl.tv/playlist.m3u8"
+    },
+    {
+      "name": "Are We There Yet? (1080p)",
+      "logo": "https://i.imgur.com/3BJQiHP.png",
+      "url": "https://amg00353-lionsgatestudio-arewethereyet-samsunguk-6h2ju.amagi.tv/playlist/amg00353-lionsgatestudio-arewethereyet-samsunguk/playlist.m3u8"
+    },
+    {
+      "name": "At Home with Family Handyman (720p)",
+      "logo": "https://i.imgur.com/WfKlGbX.png",
+      "url": "https://d1ik2p49apxqjf.cloudfront.net/playlist.m3u8"
+    },
+    {
+      "name": "Auction Hunters (Sweden)",
+      "logo": "https://images.pluto.tv/channels/62da73c4ec46c000070f4cb1/colorLogoPNG.png",
+      "url": "https://jmp2.uk/plu-62da7380478a5b0007e610d9.m3u8"
+    },
+    {
+      "name": "Auction Hunters (Sweden) DK",
+      "logo": "https://images.pluto.tv/channels/62da73c4ec46c000070f4cb1/colorLogoPNG.png",
+      "url": "https://jmp2.uk/plu-62da73c4ec46c000070f4cb1.m3u8"
+    },
+    {
+      "name": "Auction Hunters (Sweden) NO",
+      "logo": "https://images.pluto.tv/channels/62da73c4ec46c000070f4cb1/colorLogoPNG.png",
+      "url": "https://jmp2.uk/plu-62da7159ca8f220008032730.m3u8"
+    },
+    {
+      "name": "Avatar (Germany)",
+      "logo": "https://images.pluto.tv/channels/656df599c0fc8800089c75ab/colorLogoPNG.png",
+      "url": "https://jmp2.uk/plu-656df599c0fc8800089c75ab.m3u8"
+    },
+    {
+      "name": "Avatar (Sweden)",
+      "logo": "https://images.pluto.tv/channels/61c09b48d6d97900076e91c5/colorLogoPNG.png",
+      "url": "https://jmp2.uk/plu-61c09b48d6d97900076e91c5.m3u8"
+    },
+    {
+      "name": "Bar Rescue",
+      "logo": "https://images.pluto.tv/channels/655f2ee6c0fc88000877d26c/colorLogoPNG.png",
+      "url": "https://jmp2.uk/plu-60a3d889a5b3690008dc7fe8.m3u8"
+    },
+    {
+      "name": "Bar Rescue CA",
+      "logo": "https://images.pluto.tv/channels/655f2ee6c0fc88000877d26c/colorLogoPNG.png",
+      "url": "https://jmp2.uk/plu-655f2ee6c0fc88000877d26c.m3u8"
+    },
+    {
+      "name": "Battlestar Galactica",
+      "logo": "https://images.pluto.tv/channels/69d7ebff029c431826bd328e/colorLogoPNG_1776982986391.png",
+      "url": "https://jmp2.uk/plu-69d7ebff029c431826bd328e.m3u8"
+    },
+    {
+      "name": "Baywatch",
+      "logo": "https://i.imgur.com/c2esKHg.png",
+      "url": "https://jmp2.uk/plu-62bdae69a47b6c00076af298.m3u8"
+    }
+  ]
+}

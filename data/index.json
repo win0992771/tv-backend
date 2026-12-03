@@ -1,0 +1,176 @@
+{
+  "last_updated": "2026-12-03T03:36:37.982106+00:00",
+  "sections": [
+    {
+      "id": "quran",
+      "name": "القرآن الكريم",
+      "type": "quran",
+      "endpoint": "data/quran.json"
+    },
+    {
+      "id": "islamic",
+      "name": "إسلامية",
+      "type": "live",
+      "endpoint": "data/live/islamic.json"
+    },
+    {
+      "id": "news",
+      "name": "الأخبار",
+      "type": "live",
+      "endpoint": "data/live/news.json"
+    },
+    {
+      "id": "arab",
+      "name": "قنوات عربية",
+      "type": "sub_categories",
+      "sub_items": [
+        {
+          "id": "sy",
+          "name": "سوريا",
+          "flag": "https://flagcdn.com/w160/sy.png",
+          "endpoint": "data/arab/sy.json"
+        },
+        {
+          "id": "sa",
+          "name": "السعودية",
+          "flag": "https://flagcdn.com/w160/sa.png",
+          "endpoint": "data/arab/sa.json"
+        },
+        {
+          "id": "eg",
+          "name": "مصر",
+          "flag": "https://flagcdn.com/w160/eg.png",
+          "endpoint": "data/arab/eg.json"
+        },
+        {
+          "id": "lb",
+          "name": "لبنان",
+          "flag": "https://flagcdn.com/w160/lb.png",
+          "endpoint": "data/arab/lb.json"
+        },
+        {
+          "id": "ps",
+          "name": "فلسطين",
+          "flag": "https://flagcdn.com/w160/ps.png",
+          "endpoint": "data/arab/ps.json"
+        },
+        {
+          "id": "iq",
+          "name": "العراق",
+          "flag": "https://flagcdn.com/w160/iq.png",
+          "endpoint": "data/arab/iq.json"
+        },
+        {
+          "id": "jo",
+          "name": "الأردن",
+          "flag": "https://flagcdn.com/w160/jo.png",
+          "endpoint": "data/arab/jo.json"
+        },
+        {
+          "id": "bh",
+          "name": "البحرين",
+          "flag": "https://flagcdn.com/w160/bh.png",
+          "endpoint": "data/arab/bh.json"
+        },
+        {
+          "id": "ae",
+          "name": "الإمارات",
+          "flag": "https://flagcdn.com/w160/ae.png",
+          "endpoint": "data/arab/ae.json"
+        },
+        {
+          "id": "qa",
+          "name": "قطر",
+          "flag": "https://flagcdn.com/w160/qa.png",
+          "endpoint": "data/arab/qa.json"
+        },
+        {
+          "id": "sd",
+          "name": "السودان",
+          "flag": "https://flagcdn.com/w160/sd.png",
+          "endpoint": "data/arab/sd.json"
+        },
+        {
+          "id": "ye",
+          "name": "اليمن",
+          "flag": "https://flagcdn.com/w160/ye.png",
+          "endpoint": "data/arab/ye.json"
+        }
+      ]
+    },
+    {
+      "id": "europe",
+      "name": "قنوات أجنبية",
+      "type": "live",
+      "endpoint": "data/live/europe.json"
+    },
+    {
+      "id": "series",
+      "name": "مسلسلات",
+      "type": "live",
+      "endpoint": "data/live/series.json"
+    },
+    {
+      "id": "sports",
+      "name": "الرياضة",
+      "type": "live",
+      "endpoint": "data/live/sports.json"
+    },
+    {
+      "id": "kids",
+      "name": "أطفال",
+      "type": "live",
+      "endpoint": "data/live/kids.json"
+    },
+    {
+      "id": "movies",
+      "name": "أفلام",
+      "type": "live",
+      "endpoint": "data/live/movies.json"
+    },
+    {
+      "id": "documentary",
+      "name": "وثائقيات",
+      "type": "live",
+      "endpoint": "data/live/documentary.json"
+    },
+    {
+      "id": "lifestyle",
+      "name": "سيدتي",
+      "type": "live",
+      "endpoint": "data/live/lifestyle.json"
+    },
+    {
+      "id": "archive",
+      "name": "أرشيف",
+      "type": "vod_categories",
+      "sub_items": [
+        {
+          "id": "documentaries",
+          "name": "وثائقيات محفوظة",
+          "endpoint": "data/archive/documentaries.json"
+        },
+        {
+          "id": "arabic_movies",
+          "name": "أفلام عربية كلاسيكية",
+          "endpoint": "data/archive/arabic_movies.json"
+        },
+        {
+          "id": "foreign_movies",
+          "name": "أفلام أجنبية",
+          "endpoint": "data/archive/foreign_movies.json"
+        },
+        {
+          "id": "kids_archive",
+          "name": "برامج وكرتون أطفال",
+          "endpoint": "data/archive/kids_archive.json"
+        },
+        {
+          "id": "sports_archive",
+          "name": "مباريات وملخصات رياضية",
+          "endpoint": "data/archive/sports_archive.json"
+        }
+      ]
+    }
+  ]
+}

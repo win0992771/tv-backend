@@ -1,0 +1,26 @@
+{
+  "country": "اليمن",
+  "flag": "https://flagcdn.com/w160/ye.png",
+  "channels": [
+    {
+      "name": "Al Masirah (720p) [Not 24/7]",
+      "logo": "https://i.imgur.com/V055t5e.png",
+      "url": "https://live.cdnbridge.tv/Almasirah/Almasirah_all/playlist.m3u8"
+    },
+    {
+      "name": "Al Masirah Mubacher (642p) [Not 24/7]",
+      "logo": "https://i.imgur.com/0xHb3XM.jpg",
+      "url": "https://live2.cdnbridge.tv/AlmasirahMubasher/Mubasher_All/playlist.m3u8"
+    },
+    {
+      "name": "Al-Sahat TV (720p)",
+      "logo": "https://i.imgur.com/UVndAta.png",
+      "url": "https://assahat.b-cdn.net/Assahat/assahatobs/index.m3u8"
+    },
+    {
+      "name": "Yemen Today TV (480p)",
+      "logo": "https://i.imgur.com/8TzcJu5.png",
+      "url": "https://video.yementdy.tv/hls/yementoday.m3u8"
+    }
+  ]
+}

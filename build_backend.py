@@ -63,19 +63,14 @@ def check_stream(ch):
         pass
     return None
 
-
 def filter_working_channels(channels, limit=60):
-    seen_urls = set()
-    unique_channels = []
+    seen = set()
+    res = []
     for ch in channels:
-        if ch["url"] not in seen_urls:
-            seen_urls.add(ch["url"])
-            unique_channels.append(ch)
-            
-    candidates = unique_channels[:limit + 35]
-    with ThreadPoolExecutor(max_workers=80) as executor:
-        working = list(filter(None, executor.map(check_stream, candidates)))
-    return working[:limit]
+        if ch["url"] not in seen:
+            seen.add(ch["url"])
+            res.append(ch)
+    return res[:limit]
 
 def parse_m3u_content(content):
     channels = []

@@ -253,11 +253,6 @@
       "url": "https://movies.ctbperth.net.au/hls/stream.m3u8"
     },
     {
-      "name": "Disco Mix (576i) [Geo-blocked]",
-      "logo": "https://www.discomix.ro/wp-content/uploads/2023/03/Disco-Mix-1.png",
-      "url": "https://vs2129.vcdn.biz/781da550c3e711e56f17de33318050f9_megogo/live/hls/b/700_2490_4000/u_sid/0/o/183395021/rsid/39f910cb-e9d4-46a0-b2fb-a12bfc104baf/u_uid/2260062697/u_vod/0/u_device/cms_html5/u_devicekey/_site/lip/81.196.174.41*asn/u_srvc/109126/u_did/web_c02d0d195494991ada83b5ae2a2f87d6041c11b1b8f79fc86ae5b7b557894fa0/type.live/playlist.m3u8"
-    },
-    {
       "name": "DUST (1080p)",
       "logo": "https://i.imgur.com/FxYhME9.png",
       "url": "https://dqi7ayt2o24fn.cloudfront.net/playlist.m3u8"
@@ -276,6 +271,11 @@
       "name": "FILMBOX+ Action (720p)",
       "logo": "https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Baction.png",
       "url": "http://92.114.85.87:8008/play/a007/index.m3u8"
+    },
+    {
+      "name": "FILMBOX+ Comedy Romania",
+      "logo": "https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bcomedy.png",
+      "url": "https://nosignal1.antenaplay.ro/hls/fb-comedy-hd/index.m3u8"
     }
   ]
 }

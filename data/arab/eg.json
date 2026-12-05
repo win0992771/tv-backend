@@ -18,6 +18,11 @@
       "url": "http://185.9.2.18/chid_247/index.m3u8"
     },
     {
+      "name": "Alfath Sonnah TV (1080p)",
+      "logo": "https://i.imgur.com/7VYJStp.png",
+      "url": "https://alfat7-q.com:5443/alsona/streams/096709129419176949609301.m3u8"
+    },
+    {
       "name": "ATVSat (1080p) [Not 24/7]",
       "logo": "https://i.imgur.com/pwM5txv.png",
       "url": "https://stream.atvsat.com/atvsatlive/smil:atvsatlive.smil/playlist.m3u8"

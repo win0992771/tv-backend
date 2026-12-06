@@ -93,6 +93,31 @@
       "url": "https://adultswim-vodlive.cdn.turner.com/live/aqua-teen/stream.m3u8"
     },
     {
+      "name": "Adult Swim Primal (1080p) [Not 24/7]",
+      "logo": "https://i.imgur.com/fRysIrL.png",
+      "url": "https://adultswim-vodlive.cdn.turner.com/live/primal/stream.m3u8"
+    },
+    {
+      "name": "Adult Swim Rick and Morty (1080p) [Geo-blocked]",
+      "logo": "https://i.imgur.com/uPV5CT1.png",
+      "url": "https://adultswim-vodlive.cdn.turner.com/live/rick-and-morty/stream.m3u8"
+    },
+    {
+      "name": "Adult Swim Robot Chicken (1080p) [Geo-blocked]",
+      "logo": "https://i.imgur.com/E6EJ14j.png",
+      "url": "https://adultswim-vodlive.cdn.turner.com/live/robot-chicken/stream.m3u8"
+    },
+    {
+      "name": "Adult Swim Samurai Jack (1080p) [Geo-blocked]",
+      "logo": "https://i.imgur.com/UOZ4VTH.png",
+      "url": "https://adultswim-vodlive.cdn.turner.com/live/samurai-jack/stream.m3u8"
+    },
+    {
+      "name": "Adult Swim The Venture Bros (1080p) [Geo-blocked]",
+      "logo": "https://i.imgur.com/ZwNmt8Y.png",
+      "url": "https://adultswim-vodlive.cdn.turner.com/live/venture-bros/stream.m3u8"
+    },
+    {
       "name": "Akili Kids! (720p)",
       "logo": "https://i.imgur.com/xFm2co6.png",
       "url": "https://m6.livecdn.io/akilikids.co.ke/akilikids.smil/playlist.m3u8"
@@ -101,31 +126,6 @@
       "name": "Animation+ (1080p) [Geo-blocked]",
       "logo": "https://i.imgur.com/OIFK6JB.png",
       "url": "https://pb-ioe9d0fpkd6pp.akamaized.net/playlist.m3u8"
-    },
-    {
-      "name": "Animax Asia India (1080p) [Geo-blocked]",
-      "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Animax.png",
-      "url": "https://amg02159-kcglobal-amg02159c1-samsung-in-521.playouts.now.amagi.tv/playlist/amg02159-kcglobal-animax-samsungin/playlist.m3u8"
-    },
-    {
-      "name": "Animax Asia Taiwan",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Animax.png/960px-Animax.png",
-      "url": "http://125.227.210.55:3056/VideoInput/play.ts"
-    },
-    {
-      "name": "Anime x HIDIVE",
-      "logo": "https://i.imgur.com/v0BlxCa.png",
-      "url": "https://jmp2.uk/plu-6793eaa4bc03978b9bc63db1.m3u8"
-    },
-    {
-      "name": "Aniplus Asia (720p) [Geo-blocked]",
-      "logo": "https://i.imgur.com/Im3MePy.png",
-      "url": "https://amg18481-amg18481c1-amgplt0352.playout.now3.amagi.tv/playlist/amg18481-amg18481c1-amgplt0352/playlist.m3u8"
-    },
-    {
-      "name": "Aqlvoy (1080p)",
-      "logo": "https://i.imgur.com/ekF5cAi.png",
-      "url": "https://stream8.cinerama.uz/1205/tracks-v1a1/mono.m3u8"
     }
   ]
 }

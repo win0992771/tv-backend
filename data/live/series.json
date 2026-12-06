@@ -188,6 +188,21 @@
       "url": "https://jmp2.uk/plu-64dab1f835425100080e1e7b.m3u8"
     },
     {
+      "name": "Adult Swim Black Jesus (1080p) [Not 24/7;Geo-blocked]",
+      "logo": "https://i.imgur.com/QWzEK8i.png",
+      "url": "https://adultswim-vodlive.cdn.turner.com/live/black-jesus/stream.m3u8"
+    },
+    {
+      "name": "Adult Swim The Eric Andre Show (1080p) [Not 24/7;Geo-blocked]",
+      "logo": "https://i.imgur.com/47za7Yq.png",
+      "url": "https://adultswim-vodlive.cdn.turner.com/live/eric-andre/stream.m3u8"
+    },
+    {
+      "name": "Adult Swim Your Pretty Face Is Going To Hell (1080p) [Geo-blocked]",
+      "logo": "https://i.imgur.com/uLoRE4F.png",
+      "url": "https://adultswim-vodlive.cdn.turner.com/live/ypf/stream.m3u8"
+    },
+    {
       "name": "All Reality by WE tv (1080p)",
       "logo": "https://i.imgur.com/HZTz5HJ.png",
       "url": "https://amc-absolutereality-1-us.vizio.wurl.tv/playlist.m3u8"
@@ -261,21 +276,6 @@
       "name": "Bar Rescue",
       "logo": "https://images.pluto.tv/channels/655f2ee6c0fc88000877d26c/colorLogoPNG.png",
       "url": "https://jmp2.uk/plu-60a3d889a5b3690008dc7fe8.m3u8"
-    },
-    {
-      "name": "Bar Rescue CA",
-      "logo": "https://images.pluto.tv/channels/655f2ee6c0fc88000877d26c/colorLogoPNG.png",
-      "url": "https://jmp2.uk/plu-655f2ee6c0fc88000877d26c.m3u8"
-    },
-    {
-      "name": "Battlestar Galactica",
-      "logo": "https://images.pluto.tv/channels/69d7ebff029c431826bd328e/colorLogoPNG_1776982986391.png",
-      "url": "https://jmp2.uk/plu-69d7ebff029c431826bd328e.m3u8"
-    },
-    {
-      "name": "Baywatch",
-      "logo": "https://i.imgur.com/c2esKHg.png",
-      "url": "https://jmp2.uk/plu-62bdae69a47b6c00076af298.m3u8"
     }
   ]
 }

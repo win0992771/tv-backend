@@ -198,6 +198,11 @@
       "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_2_en/live.livx/playlist.m3u8"
     },
     {
+      "name": "Eurosport (Norway)",
+      "logo": "https://i.imgur.com/zrvkTRL.png",
+      "url": "https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=330188485"
+    },
+    {
       "name": "Eurovision Sport (1080p)",
       "logo": "https://images.ctfassets.net/2b1dkanupt14/1A1Z8Gcn2NkbJRzTjxuj6h/2c14436cdc5b78e746a256e9f0c11a70/eurovision-icon.png",
       "url": "https://amg26268-amg26268c34-amgplt0018.playout.now3.amagi.tv/ts-us-e2-n1/playlist/amg26268-amg26268c34-amgplt0018/playlist.m3u8"
@@ -271,11 +276,6 @@
       "name": "Fox Deportes (720p)",
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/FOX_Deportes_logo.png/960px-FOX_Deportes_logo.png",
       "url": "https://live-manifest.production-public.tubi.io/live/d906efca-1302-4e29-b0d9-9a1d7a305d69/playlist.m3u8"
-    },
-    {
-      "name": "Fox Sports 1 (720p)",
-      "logo": "https://i.imgur.com/O9BapV9.png",
-      "url": "http://85.237.89.160:9590/usa-s/FOX-SPORTS-1/index.m3u8"
     }
   ]
 }

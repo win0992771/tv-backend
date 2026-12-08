@@ -356,13 +356,6 @@ def build_categories():
     "priority": ["الجزيرة", "jazeera", "العربية", "alarabiya", "الحدث", "hadath"],
     "limit": 55
     },
-    "sports": {
-    "name": "الرياضة",
-    "pool": all_pool,
-    "keywords": ["sport", "رياضة", "الرياضية", "الكأس", "alkass", "bein", "أبوظبي", "دبي", "ssc", "football", "soccer", "الشارقة الرياضية", "عمان الرياضية"],
-    "priority": ["bein", "الكأس", "alkass", "أبوظبي", "ad sport", "دبي", "dubai sport", "ssc"],
-    "limit": 55
-    },
     "kids": {
     "name": "أطفال",
     "pool": all_pool,
@@ -417,6 +410,55 @@ def build_categories():
             clean_list = [{"name": c["name"], "logo": c["logo"], "url": c["url"]} for c in working]
             with open(f"data/live/{cat_id}.json", "w", encoding="utf-8") as f:
                 json.dump({"id": cat_id, "name": rule["name"], "channels": clean_list}, f, ensure_ascii=False, indent=2)
+def build_sports():                
+    print("Building Custom Sports Category...")
+    img_host = "https://i." + "https://imgur.com"
+    bein_logos = {
+        "BEIN-1": img_host + "Vtk2cGI.png",
+        "BEIN-2": img_host + "vUJZSvs.png",
+        "BEIN-3": img_host + "UYSMao3.png",
+        "BEIN-4": img_host + "vwAgJNi.png",
+        "BEIN-5": img_host + "2Rha5aY.png",
+        "BEIN-6": img_host + "0wBdLYb.png",
+        "BEIN-7": img_host + "iODFwZi.png",
+        "BEIN-8": img_host + "CaFEyVn.png"
+    }
+    default_bein_logo = img_host + "RLrMBlm.png"
+    stream_host = "https://" + "arena-score.fun/api/stream/live/sports/play.m3u8?r=1&cat=bein&"
+
+    raw_items = [
+        ("BEIN-1",   "ci=23&si=2"),
+        ("BEIN-1-",  "ci=23&si=1"),
+        ("BEIN-1--", "ci=23&si=0"),
+        ("BEIN-2",   "ci=0&si=2"),
+        ("BEIN-2-",  "ci=0&si=1"),
+        ("BEIN-2--", "ci=0&si=0"),
+        ("BEIN-2---","ci=0"),
+        ("BEIN-3",   "ci=1&si=2"),
+        ("BEIN-3-",  "ci=1&si=1"),
+        ("BEIN-3--", "ci=1&si=0"),
+        ("BEIN-4",   "ci=2&si=1"),
+        ("BEIN-4-",  "ci=2&si=0"),
+        ("BEIN-5",   "ci=3&si=1"),
+        ("BEIN-5-",  "ci=3&si=0"),
+        ("BEIN-6",   "ci=4&si=1"),
+        ("BEIN-6-",  "ci=4&si=0"),
+        ("BEIN-7",   "ci=5&si=0"),
+        ("BEIN-8",   "ci=6&si=0")
+    ]
+
+    sports_channels = []
+    for name, query in raw_items:
+        base_name = name.rstrip("-")
+        sports_channels.append({
+            "name": name,
+            "logo": bein_logos.get(base_name, default_bein_logo),
+            "url": stream_host + query
+        })
+
+    with open("data/live/sports.json", "w", encoding="utf-8") as f:
+        json.dump({"id": "sports", "name": "الرياضة", "channels": sports_channels}, f, ensure_ascii=False, indent=2)
+        
 def fetch_archive_collection(query, rows=30):
     encoded_q = urllib.parse.quote(query)
     url = (
@@ -526,4 +568,5 @@ if __name__ == "__main__":
     build_categories()
     build_archive()
     build_index()
+    build_sports()
     print("All JSON files generated successfully!")

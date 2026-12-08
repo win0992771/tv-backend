@@ -23,6 +23,21 @@
       "url": "https://alrayyancdn.vidgyor.com/pub-noalrayy3pwz0l/liveabr/playlist_dvr.m3u8"
     },
     {
+      "name": "beIN Sports English 1 (576p)",
+      "logo": "https://i.imgur.com/uqVwDrB.png",
+      "url": "http://27.124.71.27/beIN_Sports_1/index.m3u8"
+    },
+    {
+      "name": "beIN Sports English 2 (576p)",
+      "logo": "https://i.imgur.com/dWNbCyx.png",
+      "url": "http://27.124.71.27/beIN_Sports_2/index.m3u8"
+    },
+    {
+      "name": "beIN Sports English 3 (576p)",
+      "logo": "https://i.imgur.com/7bxQaJI.png",
+      "url": "http://27.124.71.27/beIN_Sports_3/index.m3u8"
+    },
+    {
       "name": "BTL TV (Netherlands) (1080p)",
       "logo": "https://yt3.googleusercontent.com/ytc/APkrFKZYgQTsDhkbaqmPRCPZIf0UgZqF1wa6aG2eo8ti=s176-c-k-c0x00ffffff-no-rj-mo",
       "url": "https://cdn.liveplustv.com/v1/live/btl-tv/master.m3u8"

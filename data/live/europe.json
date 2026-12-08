@@ -33,14 +33,14 @@
       "url": "http://45.132.87.69:8080/cartoon_network/index.m3u8"
     },
     {
+      "name": "Channel 5 (Ukraine) (1080p)",
+      "logo": "https://i.imgur.com/a9JJXPk.png",
+      "url": "https://api-tv.ipnet.ua/api/v1/manifest/2118742539.m3u8"
+    },
+    {
       "name": "Channel 7 Ukraine (720p)",
       "logo": "https://i.imgur.com/9Ll0BIo.png",
       "url": "http://cdn10.live-tv.od.ua:8081/7tvod/7tvod-abr/7tvod/7tvod/playlist.m3u8"
-    },
-    {
-      "name": "Channel 24 (Ukraine) (1080p)",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/24_Group_Ukraine_04.png/960px-24_Group_Ukraine_04.png",
-      "url": "https://streamvideol1.luxnet.ua/news24/smil:news24.stream.smil/playlist.m3u8"
     },
     {
       "name": "Charterfeber",
@@ -173,9 +173,9 @@
       "url": "http://dtv.vol.net.ua/Nat-Geo-Wild_HD/index.m3u8"
     },
     {
-      "name": "NTN (Ukraine) (1080p)",
+      "name": "NTN (Ukraine) (1080i)",
       "logo": "https://i.imgur.com/AmyCNJv.png",
-      "url": "http://stream.mcquack.net/326/index.m3u8"
+      "url": "https://cdn15.live-tv.cloud/ua_infinitas_tv/ntn-abr/playlist.m3u8"
     },
     {
       "name": "OTV (Ukraine) (576p)",

@@ -3,6 +3,21 @@
   "name": "الرياضة",
   "channels": [
     {
+      "name": "beIN Sports English 1 (576p)",
+      "logo": "https://i.imgur.com/uqVwDrB.png",
+      "url": "http://27.124.71.27/beIN_Sports_1/index.m3u8"
+    },
+    {
+      "name": "beIN Sports English 2 (576p)",
+      "logo": "https://i.imgur.com/dWNbCyx.png",
+      "url": "http://27.124.71.27/beIN_Sports_2/index.m3u8"
+    },
+    {
+      "name": "beIN Sports English 3 (576p)",
+      "logo": "https://i.imgur.com/7bxQaJI.png",
+      "url": "http://27.124.71.27/beIN_Sports_3/index.m3u8"
+    },
+    {
       "name": "beIN Sports USA (576p)",
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/BeIN_Sports_logo_%28vertical_version%29.svg/500px-BeIN_Sports_logo_%28vertical_version%29.svg.png",
       "url": "https://tvsen6.aynaott.com/beinsports/index.m3u8"
@@ -188,6 +203,11 @@
       "url": "http://85.237.89.160:9590/usa-s/ESPN-U-HD/index.m3u8"
     },
     {
+      "name": "European Racing Channel",
+      "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Arena_Racing_Company_logo.png/960px-Arena_Racing_Company_logo.png",
+      "url": "http://144.2.90.144:8001/1:0:19:1F0E:2E:55:300000:0:0:0"
+    },
+    {
       "name": "Eurosport 1 UK (720p)",
       "logo": "https://i.imgur.com/olQJgm7.png",
       "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_1_en/live.livx/playlist.m3u8"
@@ -256,26 +276,6 @@
       "name": "FITE 24/7 (1080p)",
       "logo": "https://i.imgur.com/ESV6qgH.png",
       "url": "https://d3d85c7qkywguj.cloudfront.net/scheduler/scheduleMaster/263.m3u8"
-    },
-    {
-      "name": "FloHockey (1080p)",
-      "logo": "https://images.fubo.tv/channel-config-ui/station-logos/on-dark/flohockey-white.png",
-      "url": "https://amg02278-amg02278c2-flosports-worldwide-9916.playouts.now.amagi.tv/playlist.m3u8"
-    },
-    {
-      "name": "FloRacing (1080p)",
-      "logo": "https://images.fubo.tv/channel-config-ui/station-logos/on-dark/floracing-white.png",
-      "url": "https://amg02278-amg02278c1-flosports-worldwide-7592.playouts.now.amagi.tv/playlist.m3u8"
-    },
-    {
-      "name": "Formula 1 AntenaPlay (576p) [Not 24/7]",
-      "logo": "https://assets.antenaplay.ro/2024/02/23/XUKfJwir4MxNeP4nHtG7.png",
-      "url": "https://stream1.antenaplay.ro/promo/formula-1-abu-dhabi-04-0612/chunklist.m3u8"
-    },
-    {
-      "name": "Fox Deportes (720p)",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/FOX_Deportes_logo.png/960px-FOX_Deportes_logo.png",
-      "url": "https://live-manifest.production-public.tubi.io/live/d906efca-1302-4e29-b0d9-9a1d7a305d69/playlist.m3u8"
     }
   ]
 }

@@ -58,6 +58,11 @@
       "url": "https://rundle.tv/proxy5.php?src=https://onyx1.mofta001.cfd/ngeo/usergenrnd84oeigt.m3u8"
     },
     {
+      "name": "National Geographic (Romania) HD (1080i)",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png",
+      "url": "http://92.83.151.161:8808/play/a042/index.m3u8"
+    },
+    {
       "name": "National Geographic (United States) (720p)",
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png",
       "url": "http://212.5.144.156:8080/natgeo/index.m3u8"
@@ -246,11 +251,6 @@
       "name": "Get.factual (720p)",
       "logo": "https://i.imgur.com/4oVcjLd.png",
       "url": "https://d1nhni5l2n8hjt.cloudfront.net/gf.m3u8"
-    },
-    {
-      "name": "GZT (1080p)",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/GZT_logo.svg/960px-GZT_logo.svg.png",
-      "url": "https://gzttv-live.lg.mncdn.com/gzttv/gzttv/playlist.m3u8"
     }
   ]
 }

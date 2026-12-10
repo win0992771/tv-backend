@@ -88,11 +88,6 @@
       "url": "https://d1yl6bf4hrzbr0.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-5km3zs4zs9sp0/allo.m3u8"
     },
     {
-      "name": "AMC Europe Romania (576i)",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/AMC_logo_2019.svg/960px-AMC_logo_2019.svg.png",
-      "url": "https://rundle.tv/proxy5.php?src=https://saruman1.tharen001.cfd/amece/usergenrx3oq1kr.m3u8"
-    },
-    {
       "name": "AMC Thrillers (1080p)",
       "logo": "https://i.imgur.com/EVD0aIt.png",
       "url": "https://amc-rushbyamc-1-us.vizio.wurl.tv/playlist.m3u8"
@@ -276,6 +271,11 @@
       "name": "FILMBOX+ Festival",
       "logo": "https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bfestival.png",
       "url": "https://dash3.antik.sk/live/test_filmbox_arthouse_atk_1200/playlist.m3u8"
+    },
+    {
+      "name": "FILMBOX+ Festival HD (1080p)",
+      "logo": "https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bfestival.png",
+      "url": "https://nosignal1.antenaplay.ro/hls/fb-festival-hd/index.m3u8"
     }
   ]
 }

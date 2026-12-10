@@ -133,11 +133,6 @@
       "url": "https://d2ah48mnofquik.cloudfront.net/Backstage.m3u8"
     },
     {
-      "name": "BBC Earth Romania (576i)",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/7/7e/BBC_Earth_2023.svg",
-      "url": "https://rundle.tv/proxy5.php?src=https://saruman1.tharen001.cfd/ert/usergenrx8ofzq1kr.m3u8"
-    },
-    {
       "name": "BBC Earth US (1080p)",
       "logo": "https://upload.wikimedia.org/wikipedia/commons/7/7e/BBC_Earth_2023.svg",
       "url": "https://amg00793-amg00793c6-vizio-us-2670.playouts.now.amagi.tv/playlist/amg00793-bbcstudios-bbcearthaall-vizious/playlist.m3u8"
@@ -251,6 +246,11 @@
       "name": "Get.factual (720p)",
       "logo": "https://i.imgur.com/4oVcjLd.png",
       "url": "https://d1nhni5l2n8hjt.cloudfront.net/gf.m3u8"
+    },
+    {
+      "name": "GZT (1080p)",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/GZT_logo.svg/960px-GZT_logo.svg.png",
+      "url": "https://gzttv-live.lg.mncdn.com/gzttv/gzttv/playlist.m3u8"
     }
   ]
 }

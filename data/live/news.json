@@ -193,6 +193,11 @@
       "url": "http://alwifaklive.info:1935/live/myStream/playlist.m3u8"
     },
     {
+      "name": "Alzarga TV (1080p)",
+      "logo": "https://i.imgur.com/aMxID9Q.png",
+      "url": "https://dark-shape-0af9.maburahma21.workers.dev/live/8181.m3u8"
+    },
+    {
       "name": "Arryadia (720p)",
       "logo": "https://i.imgur.com/XjzK3gZ.png",
       "url": "http://149.100.11.252:8000/play/a065/index.m3u8"
@@ -253,6 +258,11 @@
       "url": "https://dwamdstream103.akamaized.net/hls/live/2015526/dwstream103/master.m3u8"
     },
     {
+      "name": "Echorouk News (1080p)",
+      "logo": "https://i.imgur.com/TNtjYcw.png",
+      "url": "http://edge01.cdn.omxx.net/live/ar/dz/xx/echoruk_news/index.m3u8"
+    },
+    {
       "name": "El-Heddaf TV (1080p)",
       "logo": "https://i.imgur.com/cDkIDIA.png",
       "url": "https://live.elheddaftv.com:8081/elheddaftv/index.m3u8"
@@ -266,16 +276,6 @@
       "name": "Ennahar TV (1080p)",
       "logo": "https://i.imgur.com/C0TCA1s.png",
       "url": "http://edge01.cdn.omxx.net/live/ar/dz/xx/ennahar_tv_algerie/index.m3u8"
-    },
-    {
-      "name": "France 24 Arabic (1080p)",
-      "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_FRANCE_24/images/LOGO_HD/image.png",
-      "url": "https://live.france24.com/hls/live/2037222-b/F24_AR_HI_HLS/master_5000.m3u8"
-    },
-    {
-      "name": "Fujairah TV (720p)",
-      "logo": "https://i.imgur.com/D2tOhbE.png",
-      "url": "https://live.kwikmotion.com/fujairahlive/fujairah.smil/playlist.m3u8"
     }
   ]
 }

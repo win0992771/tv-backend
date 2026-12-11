@@ -3,6 +3,11 @@
   "name": "قنوات أجنبية (الاتحاد الأوروبي)",
   "channels": [
     {
+      "name": "AMC Europe Ukraine",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/AMC_logo_2019.svg/960px-AMC_logo_2019.svg.png",
+      "url": "https://allinonereborn2.online/xc/index.php?id=293286"
+    },
+    {
       "name": "arte (France) (1080p)",
       "logo": "https://i.imgur.com/ecXMjNl.png",
       "url": "http://5.180.164.197:8080/ARTEFR/index.m3u8"
@@ -296,11 +301,6 @@
       "name": "TV5MONDE Chefs (1080p)",
       "logo": "https://psi.tv5monde.com/media/static/default/lives/tv5monde-chef.png",
       "url": "https://tvf-tv5ch.otteravision.com/tvf/tv5ch/tv5ch.m3u8"
-    },
-    {
-      "name": "TV5Monde Europe (1080p)",
-      "logo": "https://i.imgur.com/rPAbMSu.png",
-      "url": "http://5.180.164.197:8080/TV5MONDE/index.m3u8"
     }
   ]
 }

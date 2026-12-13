@@ -3,9 +3,19 @@
   "name": "أطفال",
   "channels": [
     {
+      "name": "MBC 3 (1080p)",
+      "logo": "https://i.imgur.com/PVt8OPN.png",
+      "url": "http://edge01.cdn.omxx.net/live/ar/sa/mbc/mbc_3/index.m3u8"
+    },
+    {
       "name": "MBC 3 USA (1080p) [Geo-blocked]",
       "logo": "https://i.imgur.com/PVt8OPN.png",
       "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-3-usa/5d58265a862a476dc7f97694addb5ded/index.m3u8"
+    },
+    {
+      "name": "4Kids TV (1080p)",
+      "logo": "https://i.imgur.com/507piHp.png",
+      "url": "http://edge01.cdn.omxx.net/live/ar/dz/xx/algerian_4kids/index.m3u8"
     },
     {
       "name": "Amou Yazid TV (576p)",
@@ -116,16 +126,6 @@
       "name": "Adult Swim The Venture Bros (1080p) [Geo-blocked]",
       "logo": "https://i.imgur.com/ZwNmt8Y.png",
       "url": "https://adultswim-vodlive.cdn.turner.com/live/venture-bros/stream.m3u8"
-    },
-    {
-      "name": "Akili Kids! (720p)",
-      "logo": "https://i.imgur.com/xFm2co6.png",
-      "url": "https://m6.livecdn.io/akilikids.co.ke/akilikids.smil/playlist.m3u8"
-    },
-    {
-      "name": "Animation+ (1080p) [Geo-blocked]",
-      "logo": "https://i.imgur.com/OIFK6JB.png",
-      "url": "https://pb-ioe9d0fpkd6pp.akamaized.net/playlist.m3u8"
     }
   ]
 }

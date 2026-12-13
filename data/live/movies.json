@@ -23,6 +23,11 @@
       "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-bollywood/546eb40d7dcf9a209255dd2496903764/index.m3u8"
     },
     {
+      "name": "MBC Max (1080p)",
+      "logo": "https://i.imgur.com/A02CptP.png",
+      "url": "http://edge01.cdn.omxx.net/live/ar/sa/mbc/mbc_max/index.m3u8"
+    },
+    {
       "name": "MBC+ Drama (1080p)",
       "logo": "https://i.imgur.com/lxWdjXG.png",
       "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-plus-drama/e37251ec2aac8f6c98f75cd0fa37cd28/index.m3u8"
@@ -271,11 +276,6 @@
       "name": "FILMBOX+ Festival",
       "logo": "https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bfestival.png",
       "url": "https://dash3.antik.sk/live/test_filmbox_arthouse_atk_1200/playlist.m3u8"
-    },
-    {
-      "name": "FILMBOX+ Festival HD (1080p)",
-      "logo": "https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bfestival.png",
-      "url": "https://nosignal1.antenaplay.ro/hls/fb-festival-hd/index.m3u8"
     }
   ]
 }

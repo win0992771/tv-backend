@@ -48,6 +48,11 @@
       "url": "https://jmp2.uk/plu-5f15e3cccf49290007053c67.m3u8"
     },
     {
+      "name": "Daily Drama Channel",
+      "logo": "https://i.imgur.com/KwiMqHN.png",
+      "url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/daily_drama/live.livx/playlist.m3u8"
+    },
+    {
       "name": "Feel Good Drama",
       "logo": "https://images.pluto.tv/channels/65775af3b3801200084a3aa4/colorLogoPNG.png",
       "url": "https://jmp2.uk/plu-65775af3b3801200084a3aa4.m3u8"
@@ -271,11 +276,6 @@
       "name": "Avatar (Sweden)",
       "logo": "https://images.pluto.tv/channels/61c09b48d6d97900076e91c5/colorLogoPNG.png",
       "url": "https://jmp2.uk/plu-61c09b48d6d97900076e91c5.m3u8"
-    },
-    {
-      "name": "Bar Rescue",
-      "logo": "https://images.pluto.tv/channels/655f2ee6c0fc88000877d26c/colorLogoPNG.png",
-      "url": "https://jmp2.uk/plu-60a3d889a5b3690008dc7fe8.m3u8"
     }
   ]
 }

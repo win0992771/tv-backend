@@ -3,11 +3,6 @@
   "name": "قنوات أجنبية (الاتحاد الأوروبي)",
   "channels": [
     {
-      "name": "AMC Europe Ukraine",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/AMC_logo_2019.svg/960px-AMC_logo_2019.svg.png",
-      "url": "https://allinonereborn2.online/xc/index.php?id=293286"
-    },
-    {
       "name": "arte (France) (1080p)",
       "logo": "https://i.imgur.com/ecXMjNl.png",
       "url": "http://5.180.164.197:8080/ARTEFR/index.m3u8"
@@ -46,6 +41,11 @@
       "name": "Channel 7 Ukraine (720p)",
       "logo": "https://i.imgur.com/9Ll0BIo.png",
       "url": "http://cdn10.live-tv.od.ua:8081/7tvod/7tvod-abr/7tvod/7tvod/playlist.m3u8"
+    },
+    {
+      "name": "Channel 24 (Ukraine) (1080p)",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/24_Group_Ukraine_04.png/960px-24_Group_Ukraine_04.png",
+      "url": "https://streamvideol1.luxnet.ua/news24/smil:news24.stream.smil/playlist.m3u8"
     },
     {
       "name": "Charterfeber",

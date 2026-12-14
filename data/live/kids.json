@@ -33,6 +33,11 @@
       "url": "https://cdn.fast.jwp.services/v1/channel/1_jB6940Ei_TvhvIHDL/manifest.m3u8"
     },
     {
+      "name": "Baraem (1080p)",
+      "logo": "https://i.imgur.com/7woV4Cz.png",
+      "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_baraem/index.m3u8"
+    },
+    {
       "name": "Cartoon Network Arabic",
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Cartoon_Network_Arabic_logo.png/960px-Cartoon_Network_Arabic_logo.png",
       "url": "http://149.100.11.252:8000/play/a056/index.m3u8"
@@ -48,14 +53,29 @@
       "url": "https://online.godstands.tv:5443/WebRTCApp/streams/KidsArabic.m3u8"
     },
     {
+      "name": "JeemTV (1080p)",
+      "logo": "https://i.imgur.com/dvCrNQ8.png",
+      "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_jeem_hd/index.m3u8"
+    },
+    {
       "name": "Koogi TV (1080p)",
       "logo": "https://i.imgur.com/zojMTP9.png",
       "url": "https://5d658d7e9f562.streamlock.net/koogi.tv/koogi.smil/playlist.m3u8"
     },
     {
+      "name": "Nick Jr. Arabia (1080p)",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Nick_Jr._logo_2023_(outline).svg/960px-Nick_Jr._logo_2023_(outline).svg.png",
+      "url": "http://85.237.89.159:3342/ar-s/Nick-jr/index.m3u8"
+    },
+    {
       "name": "Nickelodeon Arabia (1080i)",
       "logo": "https://i.imgur.com/E84jnP8.png",
       "url": "http://85.237.89.159:3342/ar-s/Nickelodeon/index.m3u8"
+    },
+    {
+      "name": "Nicktoons Arabia (1080i)",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Nicktoons_UK_Logo_2014.png",
+      "url": "http://85.237.89.159:3342/ar-s/OSN-Nick-Toons-HD/index.m3u8"
     },
     {
       "name": "Sat 7 Kids (1080p)",
@@ -106,26 +126,6 @@
       "name": "Adult Swim Primal (1080p) [Not 24/7]",
       "logo": "https://i.imgur.com/fRysIrL.png",
       "url": "https://adultswim-vodlive.cdn.turner.com/live/primal/stream.m3u8"
-    },
-    {
-      "name": "Adult Swim Rick and Morty (1080p) [Geo-blocked]",
-      "logo": "https://i.imgur.com/uPV5CT1.png",
-      "url": "https://adultswim-vodlive.cdn.turner.com/live/rick-and-morty/stream.m3u8"
-    },
-    {
-      "name": "Adult Swim Robot Chicken (1080p) [Geo-blocked]",
-      "logo": "https://i.imgur.com/E6EJ14j.png",
-      "url": "https://adultswim-vodlive.cdn.turner.com/live/robot-chicken/stream.m3u8"
-    },
-    {
-      "name": "Adult Swim Samurai Jack (1080p) [Geo-blocked]",
-      "logo": "https://i.imgur.com/UOZ4VTH.png",
-      "url": "https://adultswim-vodlive.cdn.turner.com/live/samurai-jack/stream.m3u8"
-    },
-    {
-      "name": "Adult Swim The Venture Bros (1080p) [Geo-blocked]",
-      "logo": "https://i.imgur.com/ZwNmt8Y.png",
-      "url": "https://adultswim-vodlive.cdn.turner.com/live/venture-bros/stream.m3u8"
     }
   ]
 }

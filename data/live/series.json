@@ -3,6 +3,26 @@
   "name": "مسلسلات",
   "channels": [
     {
+      "name": "beIN Drama 1 (720p)",
+      "logo": "https://i.imgur.com/d6AGFro.png",
+      "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_drama_hd/index.m3u8"
+    },
+    {
+      "name": "beIN Movies 3 Drama (720p)",
+      "logo": "https://i.imgur.com/STmIWSa.png",
+      "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_3/index.m3u8"
+    },
+    {
+      "name": "beIN Series 1 (720p)",
+      "logo": "https://i.imgur.com/nCkbPOD.png",
+      "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_series_hd_1/index.m3u8"
+    },
+    {
+      "name": "beIN Series 2 (720p)",
+      "logo": "https://i.imgur.com/c0B8bmf.png",
+      "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_series_hd_2/index.m3u8"
+    },
+    {
       "name": "Jordan Drama (1080p)",
       "logo": "https://i.imgur.com/gvIAEsJ.png",
       "url": "https://playlist.fasttvcdn.com/pl/cc0blorawy1ibohhrupraa/Drama/playlist.m3u8"
@@ -256,26 +276,6 @@
       "name": "Auction Hunters (Sweden)",
       "logo": "https://images.pluto.tv/channels/62da73c4ec46c000070f4cb1/colorLogoPNG.png",
       "url": "https://jmp2.uk/plu-62da7380478a5b0007e610d9.m3u8"
-    },
-    {
-      "name": "Auction Hunters (Sweden) DK",
-      "logo": "https://images.pluto.tv/channels/62da73c4ec46c000070f4cb1/colorLogoPNG.png",
-      "url": "https://jmp2.uk/plu-62da73c4ec46c000070f4cb1.m3u8"
-    },
-    {
-      "name": "Auction Hunters (Sweden) NO",
-      "logo": "https://images.pluto.tv/channels/62da73c4ec46c000070f4cb1/colorLogoPNG.png",
-      "url": "https://jmp2.uk/plu-62da7159ca8f220008032730.m3u8"
-    },
-    {
-      "name": "Avatar (Germany)",
-      "logo": "https://images.pluto.tv/channels/656df599c0fc8800089c75ab/colorLogoPNG.png",
-      "url": "https://jmp2.uk/plu-656df599c0fc8800089c75ab.m3u8"
-    },
-    {
-      "name": "Avatar (Sweden)",
-      "logo": "https://images.pluto.tv/channels/61c09b48d6d97900076e91c5/colorLogoPNG.png",
-      "url": "https://jmp2.uk/plu-61c09b48d6d97900076e91c5.m3u8"
     }
   ]
 }

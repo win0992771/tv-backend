@@ -228,54 +228,54 @@
       "url": "https://vs-cmaf-pushb-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_arabic_tv/pc_hd_abr_v2.mpd"
     },
     {
+      "name": "beIN Sports 1 (720p)",
+      "logo": "https://i.imgur.com/Vtk2cGI.png",
+      "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fhd/index.m3u8"
+    },
+    {
+      "name": "beIN Sports 2 (720p)",
+      "logo": "https://i.imgur.com/vUJZSvs.png",
+      "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_2_fhd/index.m3u8"
+    },
+    {
+      "name": "beIN Sports 3 (720p)",
+      "logo": "https://i.imgur.com/UYSMao3.png",
+      "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_3_fhd/index.m3u8"
+    },
+    {
+      "name": "beIN Sports 4 (1080p)",
+      "logo": "https://i.imgur.com/vwAgJNi.png",
+      "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_4_fhd/index.m3u8"
+    },
+    {
+      "name": "beIN Sports 5 (1080p)",
+      "logo": "https://i.imgur.com/2Rha5aY.png",
+      "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_5_fhd/index.m3u8"
+    },
+    {
+      "name": "beIN Sports 6 (1080p)",
+      "logo": "https://i.imgur.com/0wBdLYb.png",
+      "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_6_fhd/index.m3u8"
+    },
+    {
+      "name": "beIN Sports 7 (1080p)",
+      "logo": "https://i.imgur.com/iODFwZi.png",
+      "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_7_fhd/index.m3u8"
+    },
+    {
+      "name": "beIN Sports 8 (1080p)",
+      "logo": "https://i.imgur.com/CaFEyVn.png",
+      "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_8_fhd/index.m3u8"
+    },
+    {
+      "name": "beIN Sports 9 (1080p)",
+      "logo": "https://assets.bein.com/mena/sites/3/2023/09/logos-_beINSPORTS9.png",
+      "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_9_fhd/index.m3u8"
+    },
+    {
       "name": "beIN Sports (720p)",
       "logo": "https://i.imgur.com/RLrMBlm.png",
       "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_hd/index.m3u8"
-    },
-    {
-      "name": "Cartoon Network Arabic",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Cartoon_Network_Arabic_logo.png/960px-Cartoon_Network_Arabic_logo.png",
-      "url": "http://149.100.11.252:8000/play/a056/index.m3u8"
-    },
-    {
-      "name": "CGTN Arabic (1080p)",
-      "logo": "https://i.imgur.com/AkFFrS7.png",
-      "url": "https://arabic-liveali.cgtn.com/hls/LSveq57bErWLinBnxosqjisZ220802LSTefTAS9zc9mpU08y3np9TH220802cd/playlist.m3u8"
-    },
-    {
-      "name": "Channel8 (720p)",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Channel8corp.png/960px-Channel8corp.png",
-      "url": "https://live.channel8.com/Channel8-Kurdish/index.fmp4.m3u8"
-    },
-    {
-      "name": "Dabanga TV (1080p)",
-      "logo": "https://i.imgur.com/BH1N6TA.png",
-      "url": "https://hls.dabangasudan.org/hls/stream.m3u8"
-    },
-    {
-      "name": "Dijlah TV (1080p)",
-      "logo": "https://i.imgur.com/kyzH3G5.png",
-      "url": "https://ghaasiflu.online/Dijlah/index.m3u8"
-    },
-    {
-      "name": "DW Arabic (1080p)",
-      "logo": "https://i.imgur.com/8MRNFb9.png",
-      "url": "https://dwamdstream103.akamaized.net/hls/live/2015526/dwstream103/master.m3u8"
-    },
-    {
-      "name": "Echorouk News (1080p)",
-      "logo": "https://i.imgur.com/TNtjYcw.png",
-      "url": "http://edge01.cdn.omxx.net/live/ar/dz/xx/echoruk_news/index.m3u8"
-    },
-    {
-      "name": "El-Heddaf TV (1080p)",
-      "logo": "https://i.imgur.com/cDkIDIA.png",
-      "url": "https://live.elheddaftv.com:8081/elheddaftv/index.m3u8"
-    },
-    {
-      "name": "Elyssa TV (1080p)",
-      "logo": "https://tv.elyssatv.com/logo.png",
-      "url": "https://tv.elyssatv.com/live/master.m3u8"
     }
   ]
 }

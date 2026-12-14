@@ -283,6 +283,11 @@
       "url": "http://team-tv.co:81/raistoria/index.m3u8"
     },
     {
+      "name": "Rai Yoyo (720p)",
+      "logo": "https://i.imgur.com/9gCxiDy.png",
+      "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rai_yoyo/live.livx/playlist.m3u8"
+    },
+    {
       "name": "Telekanal RAI (480p)",
       "logo": "https://i.imgur.com/Ouv51WB.png",
       "url": "https://stream.rai.ua/rai/stream.m3u8"
@@ -296,11 +301,6 @@
       "name": "TV5MONDE Chefs (1080p)",
       "logo": "https://psi.tv5monde.com/media/static/default/lives/tv5monde-chef.png",
       "url": "https://tvf-tv5ch.otteravision.com/tvf/tv5ch/tv5ch.m3u8"
-    },
-    {
-      "name": "TV5Monde Europe (1080p)",
-      "logo": "https://i.imgur.com/rPAbMSu.png",
-      "url": "http://5.180.164.197:8080/TV5MONDE/index.m3u8"
     }
   ]
 }

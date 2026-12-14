@@ -13,6 +13,26 @@
       "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rotana_cinema/live.livx/playlist.m3u8"
     },
     {
+      "name": "beIN Movies 1 Premiere (720p)",
+      "logo": "https://i.imgur.com/SmAq8yM.png",
+      "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_1/index.m3u8"
+    },
+    {
+      "name": "beIN Movies 2 Action (720p)",
+      "logo": "https://i.imgur.com/jMGd93V.png",
+      "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_2/index.m3u8"
+    },
+    {
+      "name": "beIN Movies 3 Drama (720p)",
+      "logo": "https://i.imgur.com/STmIWSa.png",
+      "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_3/index.m3u8"
+    },
+    {
+      "name": "beIN Movies 4 Family (720p)",
+      "logo": "https://i.imgur.com/CjFA3mj.png",
+      "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_4/index.m3u8"
+    },
+    {
       "name": "iFilm Arabic",
       "logo": "https://upload.wikimedia.org/wikipedia/commons/b/b9/IFILM.png",
       "url": "https://live.presstv.co.uk/hls/ifilmar.m3u8"
@@ -256,26 +276,6 @@
       "name": "Ebony TV by Lionsgate (1080p)",
       "logo": "https://provider-static.plex.tv/epg/cms/production/234d5377-ab07-41bf-acd6-34c17c1c051a/EbonyTV_Plex_Logo_Light_1500x1000.png",
       "url": "https://aegis-cloudfront-1.tubi.video/a0ad4b53-ab3a-48dd-be12-bc7f533c372c/playlist.m3u8"
-    },
-    {
-      "name": "Filmazia (576p)",
-      "logo": "https://i.imgur.com/hpTCANa.png",
-      "url": "http://103.250.28.74:8000/play/a02k/index.m3u8"
-    },
-    {
-      "name": "FILMBOX+ Action (720p)",
-      "logo": "https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Baction.png",
-      "url": "http://92.114.85.87:8008/play/a007/index.m3u8"
-    },
-    {
-      "name": "FILMBOX+ Comedy Romania",
-      "logo": "https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bcomedy.png",
-      "url": "https://nosignal1.antenaplay.ro/hls/fb-comedy-hd/index.m3u8"
-    },
-    {
-      "name": "FILMBOX+ Festival",
-      "logo": "https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bfestival.png",
-      "url": "https://dash3.antik.sk/live/test_filmbox_arthouse_atk_1200/playlist.m3u8"
     }
   ]
 }

@@ -28,6 +28,11 @@
       "url": "https://stream.atvsat.com/atvsatlive/smil:atvsatlive.smil/playlist.m3u8"
     },
     {
+      "name": "BBC Earth Middle East (720p)",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/7/7e/BBC_Earth_2023.svg",
+      "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_bbc_earth_hd/index.m3u8"
+    },
+    {
       "name": "Coptic TV (720p) [Not 24/7]",
       "logo": "https://www.ctvchannel.tv/images/CTV-logo-white.png",
       "url": "https://ctv.icopts.app/CTV/index.fmp4.m3u8"

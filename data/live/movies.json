@@ -33,6 +33,16 @@
       "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_4/index.m3u8"
     },
     {
+      "name": "Cinema 1 (540p)",
+      "logo": "https://i.imgur.com/qvfmqE1.png",
+      "url": "http://edge01.cdn.omxx.net/live/ar/ae/osn/cinema_1/index.m3u8"
+    },
+    {
+      "name": "Cinema 2 (540p)",
+      "logo": "https://i.imgur.com/rOvgTZf.png",
+      "url": "http://edge01.cdn.omxx.net/live/ar/ae/osn/cinema_2/index.m3u8"
+    },
+    {
       "name": "iFilm Arabic",
       "logo": "https://upload.wikimedia.org/wikipedia/commons/b/b9/IFILM.png",
       "url": "https://live.presstv.co.uk/hls/ifilmar.m3u8"
@@ -66,6 +76,11 @@
       "name": "Movies Thriller (1080p)",
       "logo": "https://i.imgur.com/JWihdcl.png",
       "url": "https://shd-amg-fast.edgenextcdn.net/tx012/playlist.m3u8"
+    },
+    {
+      "name": "Star Movies Middle East (720p)",
+      "logo": "https://i.imgur.com/JhT3k6R.png",
+      "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_star_movies_hd/index.m3u8"
     },
     {
       "name": "00s Replay",
@@ -218,6 +233,11 @@
       "url": "https://tinyurl.com/44efw2rx"
     },
     {
+      "name": "Cinemax Asia HD (1080p)",
+      "logo": "https://i.imgur.com/c8crJfA.png",
+      "url": "https://cri-streamer3.cdn.3bbtv.com:8443/3bb/live/107/107.mpd"
+    },
+    {
       "name": "Cinemax Asia Taiwan (1080p)",
       "logo": "https://i.imgur.com/c8crJfA.png",
       "url": "http://125.227.210.55:1001/VideoInput/play.ts"
@@ -256,26 +276,6 @@
       "name": "Classic Movie Westerns",
       "logo": "https://images.pluto.tv/channels/61f33318210549000806a530/colorLogoPNG.png",
       "url": "https://jmp2.uk/plu-61f33318210549000806a530.m3u8"
-    },
-    {
-      "name": "Classic Movies Channel",
-      "logo": "https://i.imgur.com/pQJxov2.png",
-      "url": "https://jmp2.uk/plu-561c5b0dada51f8004c4d855.m3u8"
-    },
-    {
-      "name": "CTB Perth Movies Channel (720p)",
-      "logo": "https://i.imgur.com/VB8gtCy.jpeg",
-      "url": "https://movies.ctbperth.net.au/hls/stream.m3u8"
-    },
-    {
-      "name": "DUST (1080p)",
-      "logo": "https://i.imgur.com/FxYhME9.png",
-      "url": "https://dqi7ayt2o24fn.cloudfront.net/playlist.m3u8"
-    },
-    {
-      "name": "Ebony TV by Lionsgate (1080p)",
-      "logo": "https://provider-static.plex.tv/epg/cms/production/234d5377-ab07-41bf-acd6-34c17c1c051a/EbonyTV_Plex_Logo_Light_1500x1000.png",
-      "url": "https://aegis-cloudfront-1.tubi.video/a0ad4b53-ab3a-48dd-be12-bc7f533c372c/playlist.m3u8"
     }
   ]
 }

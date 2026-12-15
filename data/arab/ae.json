@@ -33,9 +33,24 @@
       "url": "https://hlspackager.akamaized.net/live/DB/ALYAUM_TV/HLS/ALYAUM_TV.m3u8"
     },
     {
+      "name": "Al Yawm (720p)",
+      "logo": "https://i.imgur.com/0HYTK6w.png",
+      "url": "http://edge01.cdn.omxx.net/live/ar/ae/osn/alyawm/index.m3u8"
+    },
+    {
       "name": "BTL TV (Netherlands) (1080p)",
       "logo": "https://yt3.googleusercontent.com/ytc/APkrFKZYgQTsDhkbaqmPRCPZIf0UgZqF1wa6aG2eo8ti=s176-c-k-c0x00ffffff-no-rj-mo",
       "url": "https://cdn.liveplustv.com/v1/live/btl-tv/master.m3u8"
+    },
+    {
+      "name": "Cinema 1 (540p)",
+      "logo": "https://i.imgur.com/qvfmqE1.png",
+      "url": "http://edge01.cdn.omxx.net/live/ar/ae/osn/cinema_1/index.m3u8"
+    },
+    {
+      "name": "Cinema 2 (540p)",
+      "logo": "https://i.imgur.com/rOvgTZf.png",
+      "url": "http://edge01.cdn.omxx.net/live/ar/ae/osn/cinema_2/index.m3u8"
     },
     {
       "name": "CNBC Arabiya (1080p)",
@@ -53,6 +68,11 @@
       "url": "http://185.9.2.18/chid_139/index.m3u8"
     },
     {
+      "name": "Fann (1080p)",
+      "logo": "https://i.imgur.com/bQWhS0W.png",
+      "url": "http://edge01.cdn.omxx.net/live/ar/ae/osn/fan/index.m3u8"
+    },
+    {
       "name": "Fatafeat (720p)",
       "logo": "https://i.imgur.com/jCsUXTk.png",
       "url": "http://edge01.cdn.omxx.net/live/ar/ae/osn/fatafeat/index.m3u8"
@@ -61,6 +81,11 @@
       "name": "Fujairah TV (720p)",
       "logo": "https://i.imgur.com/D2tOhbE.png",
       "url": "https://live.kwikmotion.com/fujairahlive/fujairah.smil/playlist.m3u8"
+    },
+    {
+      "name": "M6 International",
+      "logo": "https://i.imgur.com/67KIo8a.png",
+      "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=936778"
     },
     {
       "name": "MBC Persia (1080p)",

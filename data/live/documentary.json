@@ -8,6 +8,16 @@
       "url": "https://svs.itworkscdn.net/asharqdiscoverylive/asharqd.smil/playlist_dvr.m3u8"
     },
     {
+      "name": "Investigation Discovery Europe (720p)",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/InvestigationDiscoveryLogo2020.svg/960px-InvestigationDiscoveryLogo2020.svg.png",
+      "url": "http://edge01.cdn.omxx.net/live/ar/ae/osn/discovery_idx/index.m3u8"
+    },
+    {
+      "name": "National Geographic Middle East (540p)",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png",
+      "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_nat_geographic_hd/index.m3u8"
+    },
+    {
       "name": "Discovery Asia Taiwan (1080p)",
       "logo": "https://i.imgur.com/foLICwL.png",
       "url": "http://125.227.210.55:1004/VideoInput/play.ts"
@@ -66,6 +76,11 @@
       "name": "National Geographic (United States) (720p)",
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png",
       "url": "http://212.5.144.156:8080/natgeo/index.m3u8"
+    },
+    {
+      "name": "National Geographic Wild Middle East (720p)",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/National_Geographic_Wild_logo.svg/960px-National_Geographic_Wild_logo.svg.png",
+      "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_nat_geo_wild_hd/index.m3u8"
     },
     {
       "name": "Al Arabiya Programs (1280p)",
@@ -131,6 +146,11 @@
       "name": "Backstage (1080p)",
       "logo": "https://i.imgur.com/qcTNvNU.png",
       "url": "https://d2ah48mnofquik.cloudfront.net/Backstage.m3u8"
+    },
+    {
+      "name": "BBC Earth Middle East (720p)",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/7/7e/BBC_Earth_2023.svg",
+      "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_bbc_earth_hd/index.m3u8"
     },
     {
       "name": "BBC Earth US (1080p)",
@@ -231,26 +251,6 @@
       "name": "Documentary+ (1080p)",
       "logo": "https://i.imgur.com/x57klfS.png",
       "url": "https://ef79b15c8c7c46c7a9de9d33001dbd07.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-859-DOCUMENTARYPLUS-DOCUMENTARYPLUS/mt/documentaryplus/859/hls/master/playlist.m3u8"
-    },
-    {
-      "name": "Docurama (1080p)",
-      "logo": "https://i.imgur.com/2248nxX.png",
-      "url": "https://docurama-plex-ingest.cinedigm.com/playlist.m3u8"
-    },
-    {
-      "name": "FBI Files",
-      "logo": "https://i.imgur.com/vzYDSLo.png",
-      "url": "https://jmp2.uk/plu-62bdaa32a1b2fd00076693e8.m3u8"
-    },
-    {
-      "name": "Get.factual (720p)",
-      "logo": "https://i.imgur.com/4oVcjLd.png",
-      "url": "https://d1nhni5l2n8hjt.cloudfront.net/gf.m3u8"
-    },
-    {
-      "name": "GZT (1080p)",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/GZT_logo.svg/960px-GZT_logo.svg.png",
-      "url": "https://gzttv-live.lg.mncdn.com/gzttv/gzttv/playlist.m3u8"
     }
   ]
 }

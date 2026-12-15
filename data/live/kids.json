@@ -43,6 +43,11 @@
       "url": "http://149.100.11.252:8000/play/a056/index.m3u8"
     },
     {
+      "name": "Cartoonito MENA (720p)",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Cartoonito_-_Logo_2021.svg/960px-Cartoonito_-_Logo_2021.svg.png",
+      "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_boomerang_hd/index.m3u8"
+    },
+    {
       "name": "Disney Channel EMEA (576p)",
       "logo": "https://upload.wikimedia.org/wikipedia/commons/3/3d/2022_Disney_Channel_logo.svg",
       "url": "http://5.57.74.130/Disney/index.m3u8"
@@ -121,11 +126,6 @@
       "name": "Adult Swim Aqua Teen Hunger Force (1080p) [Geo-blocked]",
       "logo": "https://i.imgur.com/cvnniFH.png",
       "url": "https://adultswim-vodlive.cdn.turner.com/live/aqua-teen/stream.m3u8"
-    },
-    {
-      "name": "Adult Swim Primal (1080p) [Not 24/7]",
-      "logo": "https://i.imgur.com/fRysIrL.png",
-      "url": "https://adultswim-vodlive.cdn.turner.com/live/primal/stream.m3u8"
     }
   ]
 }

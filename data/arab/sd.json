@@ -18,9 +18,14 @@
       "url": "https://hls.dabangasudan.org/hls/stream.m3u8"
     },
     {
-      "name": "Sudan TV (360p)",
+      "name": "Sudan TV (576p)",
       "logo": "https://i.imgur.com/XUPAYAA.png",
-      "url": "https://cdn-globecast.akamaized.net/live/eds/sudan_tv/hls_roku/index.m3u8"
+      "url": "http://edge01.cdn.omxx.net/live/ar/sd/xx/sudan/index.m3u8"
+    },
+    {
+      "name": "Tayba TV (576p)",
+      "logo": "https://user-images.githubusercontent.com/41021857/75287296-67145080-581a-11ea-8978-5e31cdd84243.jpg",
+      "url": "http://edge01.cdn.omxx.net/live/ar/sd/xx/tayba_tv/index.m3u8"
     }
   ]
 }

@@ -38,6 +38,16 @@
       "url": "https://ctv.icopts.app/CTV/index.fmp4.m3u8"
     },
     {
+      "name": "DMC (720p)",
+      "logo": "https://i.imgur.com/iy70Xxr.png",
+      "url": "http://edge01.cdn.omxx.net/live/ar/eg/dmc/dmc/index.m3u8"
+    },
+    {
+      "name": "DMC Drama (720p)",
+      "logo": "https://i.imgur.com/OOXylJI.png",
+      "url": "http://edge01.cdn.omxx.net/live/ar/eg/dmc/dmc_drama/index.m3u8"
+    },
+    {
       "name": "El Radio 9090 FM (480p)",
       "logo": "https://www.9090.fm/images/logo.png",
       "url": "https://9090video.mobtada.com/hls/stream.m3u8"

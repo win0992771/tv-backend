@@ -108,9 +108,44 @@
       "url": "https://stream.logichost.in/NTV/live/chunklist_w833817414.m3u8"
     },
     {
+      "name": "OSN Family (1080p)",
+      "logo": "https://i.imgur.com/UHKrdBL.png",
+      "url": "http://edge01.cdn.omxx.net/live/ar/ae/osn/movies_Family/index.m3u8"
+    },
+    {
+      "name": "OSN Mezze (1080p)",
+      "logo": "https://i.imgur.com/BGypWYj.png",
+      "url": "http://edge01.cdn.omxx.net/live/ar/ae/osn/mezze/index.m3u8"
+    },
+    {
       "name": "OSN Movies Action (1080p)",
       "logo": "https://i.imgur.com/uOzyKup.png",
       "url": "http://116.90.120.151:8000/play/a0ax/index.m3u8"
+    },
+    {
+      "name": "OSN Movies Hollywood (1080p)",
+      "logo": "https://i.imgur.com/ygywH3O.png",
+      "url": "http://edge01.cdn.omxx.net/live/ar/ae/osn/movies_hollywood/index.m3u8"
+    },
+    {
+      "name": "OSN Series Prime (1080p)",
+      "logo": "https://i.imgur.com/5UO3QHi.png",
+      "url": "http://edge01.cdn.omxx.net/live/ar/ae/osn/crime/index.m3u8"
+    },
+    {
+      "name": "OSN Showcase (720p)",
+      "logo": "https://i.imgur.com/o43yDem.png",
+      "url": "http://edge01.cdn.omxx.net/live/ar/ae/osn/showcase/index.m3u8"
+    },
+    {
+      "name": "OSN Yahala (1080p)",
+      "logo": "https://i.imgur.com/FHyYEDC.png",
+      "url": "http://edge01.cdn.omxx.net/live/ar/ae/osn/yahala/index.m3u8"
+    },
+    {
+      "name": "OSN Yahala Bil Arabi (1080p)",
+      "logo": "https://i.imgur.com/963jtZb.png",
+      "url": "http://edge01.cdn.omxx.net/live/ar/ae/osn/yahala_bil_arabi/index.m3u8"
     },
     {
       "name": "Peace TV Chinese (1080p)",

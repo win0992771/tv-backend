@@ -28,14 +28,14 @@
       "url": "https://bucharest.zeuscdn724.com/lb0/CH-AL-MA/index.m3u8"
     },
     {
-      "name": "Al Quran Al Kareem TV (720p)",
+      "name": "Al Quran Al Kareem TV (1080p)",
       "logo": "https://aloula.faulio.com/storage/mediagallery/da/6c/fullhd_7eaf7e165c4cad5b3a45eff65d2011e18be5d670.png",
-      "url": "http://m.live.net.sa:1935/live/quran/gmswf.m3u8"
+      "url": "https://m3u8-byte.alwaysdata.net/live/7.m3u8"
     },
     {
-      "name": "Al Sunnah Al Nabawiyah TV (720p)",
+      "name": "Al Sunnah Al Nabawiyah TV (1080p)",
       "logo": "https://aloula.faulio.com/storage/mediagallery/33/92/fullhd_879e557011826f507a045b4e0b4c3b57ba93edae.png",
-      "url": "http://m.live.net.sa:1935/live/sunnah/gmswf.m3u8"
+      "url": "https://m3u8-byte.alwaysdata.net/live/6.m3u8"
     },
     {
       "name": "Al Wilayah (720p)",

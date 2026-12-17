@@ -173,11 +173,6 @@
       "url": "https://hnpsechtsc.turknet.ercdn.net/xpnvudnlsv/cnbc-e/cnbc-e.m3u8"
     },
     {
-      "name": "GZT (1080p)",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/GZT_logo.svg/960px-GZT_logo.svg.png",
-      "url": "https://gzttv-live.lg.mncdn.com/gzttv/gzttv/playlist.m3u8"
-    },
-    {
       "name": "5 Cops",
       "logo": "https://i.imgur.com/QFPRaXK.png",
       "url": "https://jmp2.uk/plu-5d2c571faeb3e2738ae27933.m3u8"
@@ -276,6 +271,11 @@
       "name": "Are We There Yet? (1080p)",
       "logo": "https://i.imgur.com/3BJQiHP.png",
       "url": "https://amg00353-lionsgatestudio-arewethereyet-samsunguk-6h2ju.amagi.tv/playlist/amg00353-lionsgatestudio-arewethereyet-samsunguk/playlist.m3u8"
+    },
+    {
+      "name": "At Home with Family Handyman (720p)",
+      "logo": "https://i.imgur.com/WfKlGbX.png",
+      "url": "https://d1ik2p49apxqjf.cloudfront.net/playlist.m3u8"
     }
   ]
 }

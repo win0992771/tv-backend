@@ -38,9 +38,9 @@
       "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-hadath/2ff87ec4c2f3ede35295a20637d9f8fd/index.m3u8"
     },
     {
-      "name": "Al Quran Al Kareem TV (720p)",
+      "name": "Al Quran Al Kareem TV (1080p)",
       "logo": "https://aloula.faulio.com/storage/mediagallery/da/6c/fullhd_7eaf7e165c4cad5b3a45eff65d2011e18be5d670.png",
-      "url": "http://m.live.net.sa:1935/live/quran/gmswf.m3u8"
+      "url": "https://m3u8-byte.alwaysdata.net/live/7.m3u8"
     },
     {
       "name": "Al Riyadh Radio (1080p)",
@@ -58,9 +58,9 @@
       "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-ksa-now/71ed3aa814c643306c0a8bc4fcc7d17f/index.m3u8"
     },
     {
-      "name": "Al Sunnah Al Nabawiyah TV (720p)",
+      "name": "Al Sunnah Al Nabawiyah TV (1080p)",
       "logo": "https://aloula.faulio.com/storage/mediagallery/33/92/fullhd_879e557011826f507a045b4e0b4c3b57ba93edae.png",
-      "url": "http://m.live.net.sa:1935/live/sunnah/gmswf.m3u8"
+      "url": "https://m3u8-byte.alwaysdata.net/live/6.m3u8"
     },
     {
       "name": "Alkhuzama Radio (1080p)",
@@ -146,6 +146,26 @@
       "name": "Jeddah Radio (1080p)",
       "logo": "https://aloula.faulio.com/storage/mediagallery/bd/f5/fullhd_527bf54a5adb56ac17f572ac2cd0801304db3baf.png",
       "url": "https://live.kwikmotion.com/sbrksajeddahradiolive/srpksajeddahradio/chunks.m3u8"
+    },
+    {
+      "name": "KSA Sports 1 (1080p)",
+      "logo": "https://i.imgur.com/ONKNOAp.png",
+      "url": "https://m3u8-byte.alwaysdata.net/live/9.m3u8"
+    },
+    {
+      "name": "KSA Sports 2 (1080p)",
+      "logo": "https://i.imgur.com/v8ULLqg.png",
+      "url": "https://m3u8-byte.alwaysdata.net/live/10.m3u8"
+    },
+    {
+      "name": "KSA Sports 3 (1080p)",
+      "logo": "https://i.imgur.com/BXfCvez.png",
+      "url": "https://m3u8-byte.alwaysdata.net/live/16.m3u8"
+    },
+    {
+      "name": "KSA Sports 4 (1080p)",
+      "logo": "https://i.imgur.com/TNZEKP6.png",
+      "url": "https://m3u8-byte.alwaysdata.net/live/17.m3u8"
     },
     {
       "name": "LBC (576p)",
@@ -253,9 +273,9 @@
       "url": "https://shd-amg-fast.edgenextcdn.net/tx002/playlist.m3u8"
     },
     {
-      "name": "Thikrayat TV (1080p) [Geo-blocked]",
+      "name": "Thikrayat TV (1080p)",
       "logo": "https://i.imgur.com/AKa1X9d.png",
-      "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-thikrayat/8cfa8fe0c96275735745b89c683b27e3/index.m3u8"
+      "url": "https://m3u8-byte.alwaysdata.net/live/3.m3u8"
     }
   ]
 }

@@ -48,6 +48,11 @@
       "url": "http://antm.dynu.net:14285/rtp/232.84.1.47:8262"
     },
     {
+      "name": "Discovery Family Middle East (720p)",
+      "logo": "https://static.wikia.nocookie.net/logopedia/images/4/43/Discovery_Family_%E2%80%93_2024_alternate.svg/revision/latest?cb=20241004210057",
+      "url": "http://edge01.cdn.omxx.net/live/ar/ae/osn/osn_discovery_family/index.m3u8"
+    },
+    {
       "name": "Discovery Turbo (United States) (720p)",
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/Discovery_Turbo_2025.svg/1920px-Discovery_Turbo_2025.svg.png",
       "url": "http://41.205.93.154/ESPNNEWS/index.m3u8"
@@ -190,7 +195,7 @@
     {
       "name": "BritBox Mysteries (1080p)",
       "logo": "https://i.imgur.com/PJdzoLN.png",
-      "url": "https://aegis-cloudfront-1.tubi.video/c95700f8-e51c-4a36-ad46-56f70fc9f1d9/playlist.m3u8"
+      "url": "https://linear-796.frequency.stream/mt/vizio/796/hls/master/playlist.m3u8"
     },
     {
       "name": "BTB Info (1080p)",
@@ -246,11 +251,6 @@
       "name": "Deadly Women (1080p)",
       "logo": "https://i.imgur.com/dDVZ5Vd.png",
       "url": "https://d1mgh147xpmgs8.cloudfront.net/DeadlyWomen_GB.m3u8"
-    },
-    {
-      "name": "Discovering China (1080p)",
-      "logo": "https://i.imgur.com/wr2bLaA.png",
-      "url": "https://fastlive.cctvplus.com/out/v1/8442c3bfd4c64a3984389328f6087879/index.m3u8"
     }
   ]
 }

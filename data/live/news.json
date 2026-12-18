@@ -128,6 +128,16 @@
       "url": "https://streaming.najah.edu:8443/hls/AlNajah.m3u8"
     },
     {
+      "name": "Al Qahera News (1080p)",
+      "logo": "https://i.imgur.com/37t7yfO.png",
+      "url": "http://edge01.cdn.omxx.net/live/ar/eg/xx/alqahera_news/index.m3u8"
+    },
+    {
+      "name": "Al Safwa (540p)",
+      "logo": "https://i.imgur.com/bMk4O5E.png",
+      "url": "http://edge01.cdn.omxx.net/live/ar/ae/osn/safwah/index.m3u8"
+    },
+    {
       "name": "Al Sharqiya News (1080p)",
       "logo": "https://i.imgur.com/PeAcXB9.png",
       "url": "https://indexforce.com/newshighres/mystream/playlist.m3u8"
@@ -208,6 +218,11 @@
       "url": "http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_shoof_2/index.m3u8"
     },
     {
+      "name": "Alkass SHOOF 3 (1080p)",
+      "logo": "https://shoof.alkass.net/assets/images/shoof3.png",
+      "url": "http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_shoof_3/index.m3u8"
+    },
+    {
       "name": "Alkass SHOOF (1080p)",
       "logo": "https://shoof.alkass.net/assets/images/shoof.png",
       "url": "http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_shoof_1/index.m3u8"
@@ -243,6 +258,11 @@
       "url": "https://starmenajo.com/hls/almahriah/index.m3u8"
     },
     {
+      "name": "Alrai TV (1080p)",
+      "logo": "https://i.imgur.com/ZohZFuq.png",
+      "url": "http://edge01.cdn.omxx.net/live/ar/kw/xx/alrai/index.m3u8"
+    },
+    {
       "name": "Altaghier TV (1080p)",
       "logo": "https://i.imgur.com/YTyCBvB.png",
       "url": "https://jmc-live.ercdn.net/altaghier/altaghier.m3u8"
@@ -256,26 +276,6 @@
       "name": "Alzarga TV (1080p)",
       "logo": "https://i.imgur.com/aMxID9Q.png",
       "url": "https://dark-shape-0af9.maburahma21.workers.dev/live/8181.m3u8"
-    },
-    {
-      "name": "Arryadia (720p)",
-      "logo": "https://i.imgur.com/XjzK3gZ.png",
-      "url": "http://149.100.11.252:8000/play/a065/index.m3u8"
-    },
-    {
-      "name": "Asharq News (1080p)",
-      "logo": "https://i.imgur.com/bqRC3sl.png",
-      "url": "https://live-news.asharq.com/asharq.m3u8"
-    },
-    {
-      "name": "Asharq Radio (1080p)",
-      "logo": "https://i.imgur.com/M6K8cD3.jpeg",
-      "url": "https://svs.itworkscdn.net/asharqradiovlive/asharqradiov/playlist.m3u8"
-    },
-    {
-      "name": "Bahrain Sports 1 (720p) [Not 24/7]",
-      "logo": "https://i.imgur.com/fBpLsbC.png",
-      "url": "https://5c7b683162943.streamlock.net/live/ngrp:sportsone_all/playlist.m3u8"
     }
   ]
 }

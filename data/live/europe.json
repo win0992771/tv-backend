@@ -163,6 +163,11 @@
       "url": "http://dtv.vol.net.ua/Hollywood-HD/index.m3u8"
     },
     {
+      "name": "K2 (Ukraine) (720p)",
+      "logo": "https://i.imgur.com/NMhydr5.png",
+      "url": "https://cdn15.live-tv.cloud/ua_infinitas_tv/k2-abr/playlist.m3u8"
+    },
+    {
       "name": "M1 (Ukraine) (1080p)",
       "logo": "https://i.imgur.com/wbRdUw8.png",
       "url": "http://dtv.vol.net.ua/M1-HD/index.m3u8"
@@ -248,9 +253,9 @@
       "url": "http://team-tv.co:81/rai4/index.m3u8"
     },
     {
-      "name": "Rai 5 (576p)",
+      "name": "Rai 5 (1080p)",
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Rai_5_-_Logo_2017.svg/960px-Rai_5_-_Logo_2017.svg.png",
-      "url": "http://team-tv.co:81/rai5/index.m3u8"
+      "url": "http://edge01.cdn.omxx.net/live/it/it/unit/rai-5/index.m3u8"
     },
     {
       "name": "Rai Gulp (1080p)",
@@ -258,14 +263,19 @@
       "url": "http://5.180.164.197:8080/RAIGULP/index.m3u8"
     },
     {
+      "name": "Rai Movie (1080p)",
+      "logo": "https://i.imgur.com/0FjxXU9.png",
+      "url": "http://edge01.cdn.omxx.net/live/it/it/unit/rai-movie/index.m3u8"
+    },
+    {
       "name": "Rai Movie HD (1080p)",
       "logo": "https://i.imgur.com/0FjxXU9.png",
       "url": "http://team-tv.co:81/raimovie/index.m3u8"
     },
     {
-      "name": "Rai News 24 (720p)",
+      "name": "Rai News 24 (1080p)",
       "logo": "https://i.imgur.com/n2u57y3.png",
-      "url": "https://rainews1-live.akamaized.net/hls/live/598326/rainews1/rainews1/playlist.m3u8"
+      "url": "http://edge01.cdn.omxx.net/live/it/it/unit/rai-news-24/index.m3u8"
     },
     {
       "name": "Rai News 24 HD (1080p)",
@@ -273,34 +283,24 @@
       "url": "https://d3k8wzt41aflvx.cloudfront.net/RAINEWS24/Live.m3u8"
     },
     {
+      "name": "Rai Premium (1080p)",
+      "logo": "https://i.imgur.com/40g5Urz.png",
+      "url": "http://edge01.cdn.omxx.net/live/it/it/unit/rai-premium/index.m3u8"
+    },
+    {
       "name": "Rai Scuola (576p) [Geo-blocked]",
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/Rai_Scuola_-_Logo_2017.svg/960px-Rai_Scuola_-_Logo_2017.svg.png",
       "url": "https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=747011"
     },
     {
+      "name": "Rai Sport (1080p)",
+      "logo": "https://i.imgur.com/6PEevOM.png",
+      "url": "http://edge01.cdn.omxx.net/live/it/it/unit/rai-sport/index.m3u8"
+    },
+    {
       "name": "Rai Storia (1080p)",
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Rai_Storia_-_Logo_2017.svg/960px-Rai_Storia_-_Logo_2017.svg.png",
       "url": "http://team-tv.co:81/raistoria/index.m3u8"
-    },
-    {
-      "name": "Rai Yoyo (720p)",
-      "logo": "https://i.imgur.com/9gCxiDy.png",
-      "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rai_yoyo/live.livx/playlist.m3u8"
-    },
-    {
-      "name": "Telekanal RAI (480p)",
-      "logo": "https://i.imgur.com/Ouv51WB.png",
-      "url": "https://stream.rai.ua/rai/stream.m3u8"
-    },
-    {
-      "name": "Trailers UK (1080p)",
-      "logo": "https://i.imgur.com/RwZ1hCN.png",
-      "url": "https://amg01821-lovetvchannels-lovemagazineuk-samsungse-p1sf1.amagi.tv/playlist/amg01821-lovetvchannels-lovemagazineuk-samsungse/playlist.m3u8"
-    },
-    {
-      "name": "TV5MONDE Chefs (1080p)",
-      "logo": "https://psi.tv5monde.com/media/static/default/lives/tv5monde-chef.png",
-      "url": "https://tvf-tv5ch.otteravision.com/tvf/tv5ch/tv5ch.m3u8"
     }
   ]
 }

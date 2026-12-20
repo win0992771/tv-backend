@@ -53,6 +53,16 @@
       "url": "http://edge01.cdn.omxx.net/live/ar/ae/osn/osn_discovery_family/index.m3u8"
     },
     {
+      "name": "Discovery Science (India) (576p)",
+      "logo": "https://dtil.tmsimg.com/assets/s159107_ld_h15_aa.png?lock=720x540",
+      "url": "http://edge01.cdn.omxx.net/live/in/in/discovery/discovery_science/index.m3u8"
+    },
+    {
+      "name": "Discovery Science (United States) (1080p)",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Discovery_science_new_logo_2017.png/960px-Discovery_science_new_logo_2017.png",
+      "url": "http://23.237.104.106:8080/USA_SCIENCE/index.m3u8"
+    },
+    {
       "name": "Discovery Turbo (United States) (720p)",
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/Discovery_Turbo_2025.svg/1920px-Discovery_Turbo_2025.svg.png",
       "url": "http://41.205.93.154/ESPNNEWS/index.m3u8"
@@ -66,11 +76,6 @@
       "name": "Investigation Discovery (United States) (1080p) [Geo-blocked]",
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/InvestigationDiscoveryLogo2020.svg/960px-InvestigationDiscoveryLogo2020.svg.png",
       "url": "http://212.5.144.156:8080/id/index.m3u8"
-    },
-    {
-      "name": "National Geographic (Poland) (576i)",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png",
-      "url": "http://92.114.85.87:8006/play/a00a/index.m3u8"
     },
     {
       "name": "National Geographic (Romania) (576i)",
@@ -246,11 +251,6 @@
       "name": "Danger TV (1080p)",
       "logo": "https://i.imgur.com/4aTk45R.png",
       "url": "https://wurldangertv.global.transmit.live/hls/6862ae41cebca70ae8b8c068/v1/dangertv/vizio_us/latest/main/hls/playlist.m3u8"
-    },
-    {
-      "name": "Dateline 24/7 (1080p)",
-      "logo": "https://i.imgur.com/8mAJuut.png",
-      "url": "https://d1si3n1st4nkgb.cloudfront.net/10502/88896029/hls/master.m3u8?ads.xumo_channelId=88896029"
     }
   ]
 }

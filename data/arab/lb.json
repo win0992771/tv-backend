@@ -68,9 +68,9 @@
       "url": "https://hms.pfs.gdn/hms/v1/broadcast/hlmvmp2hfriode891/playlist.m3u8"
     },
     {
-      "name": "MTV Lebanon (1080p)",
+      "name": "MTV Lebanon (540p)",
       "logo": "https://upload.wikimedia.org/wikipedia/commons/7/75/Murr_tv.png",
-      "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mtv-lebanon/b8ebb2a5affb812f1541712adde10e26/index.m3u8"
+      "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/mtv_lebanon/live.livx/playlist.m3u8"
     },
     {
       "name": "Nabaa TV (720p) [Not 24/7]",

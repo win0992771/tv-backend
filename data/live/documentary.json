@@ -143,9 +143,9 @@
       "url": "https://a57e9c69976649b582a8d7604c00e69a.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RlaxxTV-eu_AdventureEarth/playlist.m3u8"
     },
     {
-      "name": "American Heroes Channel (720p)",
+      "name": "American Heroes Channel (1080p)",
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/American_Heroes_Channel_logo.svg/960px-American_Heroes_Channel_logo.svg.png",
-      "url": "http://23.237.104.106:8080/USA_AMERICAN_HEROES/index.m3u8"
+      "url": "http://edge02.cdn.omxx.net/live/en/us/unit/american_heroes_channel_hd/index.m3u8"
     },
     {
       "name": "Animal Planet (United Kingdom) (720p)",

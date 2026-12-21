@@ -8,6 +8,16 @@
       "url": "https://shd-amg-fast.edgenextcdn.net/tx001/playlist.m3u8"
     },
     {
+      "name": "Aflam TV (720p)",
+      "logo": "https://i.imgur.com/XqQxO9J.png",
+      "url": "http://edge02.cdn.omxx.net/live/ar/ma/xx/aflam/index.m3u8"
+    },
+    {
+      "name": "MBC 2 (1080p)",
+      "logo": "https://i.imgur.com/n9mSHuP.png",
+      "url": "http://185.9.2.18/chid_375/index.m3u8"
+    },
+    {
       "name": "Rotana Cinema KSA (540p)",
       "logo": "https://i.imgur.com/pGgp38I.png",
       "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rotana_cinema/live.livx/playlist.m3u8"
@@ -46,6 +56,11 @@
       "name": "iFilm Arabic",
       "logo": "https://upload.wikimedia.org/wikipedia/commons/b/b9/IFILM.png",
       "url": "https://live.presstv.co.uk/hls/ifilmar.m3u8"
+    },
+    {
+      "name": "MBC Action (1080p)",
+      "logo": "https://i.imgur.com/OWZAghw.png",
+      "url": "http://185.9.2.18/chid_378/index.m3u8"
     },
     {
       "name": "MBC Bollywood (1080p) [Geo-blocked]",
@@ -233,6 +248,11 @@
       "url": "http://186.148.196.82:8001/play/a0a4"
     },
     {
+      "name": "Cinema One (720p)",
+      "logo": "https://upload.wikimedia.org/wikipedia/en/thumb/6/6d/Cinema_One_2013_logo.svg/960px-Cinema_One_2013_logo.svg.png",
+      "url": "http://edge02.cdn.omxx.net/live/ar/ae/osn/c1/index.m3u8"
+    },
+    {
       "name": "CinemaWorld Vietnam (720p)",
       "logo": "https://i.imgur.com/D2qNVZ7.png",
       "url": "http://antm.dynu.net:14285/rtp/232.84.1.44:8244"
@@ -256,26 +276,6 @@
       "name": "Cinemax Asia HD (1080p)",
       "logo": "https://i.imgur.com/c8crJfA.png",
       "url": "https://cri-streamer3.cdn.3bbtv.com:8443/3bb/live/107/107.mpd"
-    },
-    {
-      "name": "Cinemax Asia Taiwan (1080p)",
-      "logo": "https://i.imgur.com/c8crJfA.png",
-      "url": "http://125.227.210.55:1001/VideoInput/play.ts"
-    },
-    {
-      "name": "Cinemax Asia Vietnam (720p)",
-      "logo": "https://i.imgur.com/c8crJfA.png",
-      "url": "http://antm.dynu.net:14285/rtp/232.84.1.20:8094"
-    },
-    {
-      "name": "Cinemax Central Europe",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Cinemax_2016.svg/960px-Cinemax_2016.svg.png",
-      "url": "http://193.33.39.108:9023/play/a01b"
-    },
-    {
-      "name": "Cinemax Classics (1080p)",
-      "logo": "https://upload.wikimedia.org/wikipedia/en/thumb/6/66/Cinemax_Classics_Logo.png/960px-Cinemax_Classics_Logo.png",
-      "url": "http://23.237.104.106:8080/USA_5STARMAX/index.m3u8"
     }
   ]
 }

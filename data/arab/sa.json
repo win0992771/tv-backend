@@ -3,6 +3,11 @@
   "flag": "https://flagcdn.com/w160/sa.png",
   "channels": [
     {
+      "name": "BTL TV (1080p)",
+      "logo": "https://yt3.googleusercontent.com/ytc/APkrFKZYgQTsDhkbaqmPRCPZIf0UgZqF1wa6aG2eo8ti=s176-c-k-c0x00ffffff-no-rj-mo",
+      "url": "https://cdn.liveplustv.com/v1/live/btl-tv/master.m3u8"
+    },
+    {
       "name": "3.16 Channel (1080p)",
       "logo": "https://raw.githubusercontent.com/songwenhui239/Songwenhui239/refs/heads/main/3.16%20Channel.jpeg",
       "url": "https://316hls.wns.live/hls/stream.m3u8"
@@ -16,11 +21,6 @@
       "name": "Aflam (1080p)",
       "logo": "https://i.imgur.com/cTLj7Yt.png",
       "url": "https://shd-amg-fast.edgenextcdn.net/tx001/playlist.m3u8"
-    },
-    {
-      "name": "Al Alam Al Yawm",
-      "logo": "https://i.imgur.com/aAGjAoW.png",
-      "url": "https://mn-nl.mncdn.com/mekameleen/smil:mekameleentv.smil/chunklist_b928000.m3u8"
     },
     {
       "name": "Al Arabiya English (1080p)",
@@ -38,11 +38,6 @@
       "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-hadath/2ff87ec4c2f3ede35295a20637d9f8fd/index.m3u8"
     },
     {
-      "name": "Al Quran Al Kareem TV (1080p)",
-      "logo": "https://aloula.faulio.com/storage/mediagallery/da/6c/fullhd_7eaf7e165c4cad5b3a45eff65d2011e18be5d670.png",
-      "url": "https://m3u8-byte.alwaysdata.net/live/7.m3u8"
-    },
-    {
       "name": "Al Riyadh Radio (1080p)",
       "logo": "https://aloula.faulio.com/storage/mediagallery/37/1a/fullhd_399eddcc4305f34f41c7fab24c3518fab5d55d97.png",
       "url": "https://live.kwikmotion.com/sbrksariyadhradiolive/srpksariyadhradio/playlist.m3u8"
@@ -56,11 +51,6 @@
       "name": "Al Saudiya Alaan (1080p)",
       "logo": "https://i.imgur.com/sEOjApe.png",
       "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-ksa-now/71ed3aa814c643306c0a8bc4fcc7d17f/index.m3u8"
-    },
-    {
-      "name": "Al Sunnah Al Nabawiyah TV (1080p)",
-      "logo": "https://aloula.faulio.com/storage/mediagallery/33/92/fullhd_879e557011826f507a045b4e0b4c3b57ba93edae.png",
-      "url": "https://m3u8-byte.alwaysdata.net/live/6.m3u8"
     },
     {
       "name": "Alkhuzama Radio (1080p)",
@@ -108,34 +98,14 @@
       "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-big-time-plus/924283f994779a311c1389698ff7e736/index.m3u8"
     },
     {
-      "name": "BTL TV (Netherlands) (1080p)",
-      "logo": "https://yt3.googleusercontent.com/ytc/APkrFKZYgQTsDhkbaqmPRCPZIf0UgZqF1wa6aG2eo8ti=s176-c-k-c0x00ffffff-no-rj-mo",
-      "url": "https://cdn.liveplustv.com/v1/live/btl-tv/master.m3u8"
-    },
-    {
-      "name": "Dr Pal TV (720p)",
-      "logo": "https://raw.githubusercontent.com/songwenhui239/Songwenhui239/refs/heads/main/Dr%20Pal%20TV.jpeg",
-      "url": "https://stream.cisk.tech/drpal/index.m3u8"
-    },
-    {
       "name": "Fairuz (1080p)",
       "logo": "https://shahid.mbc.net/mediaObject/f809d51c-e83d-43c9-8236-78731c2216ad?type=png",
       "url": "https://shd-amg-fast.edgenextcdn.net/tx029/playlist.m3u8"
     },
     {
-      "name": "Holy Quran Radio (1080p)",
-      "logo": "https://aloula.faulio.com/storage/mediagallery/14/da/fullhd_823bc2fe722ede75410492d57fd6c201208b4224.png",
-      "url": "https://live.kwikmotion.com/sbrksaquranradiolive/srpksaquranradio/playlist.m3u8"
-    },
-    {
       "name": "Iqraa Africa & Europe (1080p)",
       "logo": "https://i.imgur.com/nUlZvSe.png",
       "url": "https://playlist.fasttvcdn.com/pl/dlkqw1ftuvuuzkcb4pxdcg/Iqraafasttv1/playlist.m3u8"
-    },
-    {
-      "name": "Iqraa Arabic (1080p) [Not 24/7]",
-      "logo": "https://i.imgur.com/HPVsIa4.png",
-      "url": "https://playlist.fasttvcdn.com/pl/dlkqw1ftuvuuzkcb4pxdcg/Iqraafasttv3/playlist.m3u8"
     },
     {
       "name": "Iqraa Quran (1080p)",
@@ -148,39 +118,9 @@
       "url": "https://live.kwikmotion.com/sbrksajeddahradiolive/srpksajeddahradio/chunks.m3u8"
     },
     {
-      "name": "KSA Sports 1 (1080p)",
-      "logo": "https://i.imgur.com/ONKNOAp.png",
-      "url": "https://m3u8-byte.alwaysdata.net/live/9.m3u8"
-    },
-    {
-      "name": "KSA Sports 2 (1080p)",
-      "logo": "https://i.imgur.com/v8ULLqg.png",
-      "url": "https://m3u8-byte.alwaysdata.net/live/10.m3u8"
-    },
-    {
-      "name": "KSA Sports 3 (1080p)",
-      "logo": "https://i.imgur.com/BXfCvez.png",
-      "url": "https://m3u8-byte.alwaysdata.net/live/16.m3u8"
-    },
-    {
-      "name": "KSA Sports 4 (1080p)",
-      "logo": "https://i.imgur.com/TNZEKP6.png",
-      "url": "https://m3u8-byte.alwaysdata.net/live/17.m3u8"
-    },
-    {
-      "name": "LBC (576p)",
-      "logo": "https://s3.eu-central-1.amazonaws.com/rotana.website/channels/1688402500.webp",
-      "url": "http://185.9.2.18/chid_327/index.m3u8"
-    },
-    {
       "name": "Majid Al Mohandis (1080p)",
       "logo": "https://i.discogs.com/Fk9Bm8gTYJYeVXIJKX-EOGmYQ90sVQPtkIW5ZK4fydo/rs:fit/g:sm/q:90/h:372/w:412/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE2OTY4/MzMtMTU2ODk0NjI5/MC01Njk2LmpwZWc.jpeg",
       "url": "https://shd-amg-fast.edgenextcdn.net/tx019/playlist.m3u8"
-    },
-    {
-      "name": "Makkah TV (576p)",
-      "logo": "https://i.ibb.co/r2k71w5N/download.png",
-      "url": "https://media2.streambrothers.com:1936/8122/8122/playlist.m3u8"
     },
     {
       "name": "Maraya (1080p)",
@@ -188,14 +128,9 @@
       "url": "https://shd-amg-fast.edgenextcdn.net/tx008/playlist.m3u8"
     },
     {
-      "name": "MBC Loud",
-      "logo": "https://i.imgur.com/mptwwLs.png",
-      "url": "https://radio-loud-fm.mbc.net/radio-loud-fm_1.m3u8"
-    },
-    {
       "name": "MBC Mood (1080p)",
       "logo": "https://shahid.mbc.net/mediaObject/c2b6a882-458b-446e-b0fe-f97f7992149a?height=auto&width=144&croppingPoint=&version=1&type=png",
-      "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-wanasah/13e82ea6232fa647c43b26e8a41f173d/index.m3u8"
+      "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-mood/78367bf48ccdba501d0d014a10c21031/index.m3u8"
     },
     {
       "name": "Mohammed Abdo (1080p)",
@@ -223,6 +158,11 @@
       "url": "https://d6izdil55uftn.cloudfront.net/out/v1/0a06d1d6377c47edbd48721ed724bd08/index.m3u8"
     },
     {
+      "name": "Holy Quran Radio (1080p)",
+      "logo": "https://aloula.faulio.com/storage/mediagallery/14/da/fullhd_823bc2fe722ede75410492d57fd6c201208b4224.png",
+      "url": "https://live.kwikmotion.com/sbrksaquranradiolive/srpksaquranradio/playlist.m3u8"
+    },
+    {
       "name": "Rabeh Saqer (1080p)",
       "logo": "https://shahid.mbc.net/mediaObject/b98b0635-c8ed-4a7c-9efa-5856e278f54b?type=png",
       "url": "https://shd-amg-fast.edgenextcdn.net/tx004/playlist.m3u8"
@@ -231,26 +171,6 @@
       "name": "Rashid AlMajed (1080p)",
       "logo": "https://assets.mbcmood.com/channels/1720177618Rashid%20AlMajed.webp",
       "url": "https://dphwv2ufgnfsq.cloudfront.net/out/v1/59cd80dfe93a479eb8b4d79bc6f225ca/index.m3u8"
-    },
-    {
-      "name": "Rotana Cinema KSA (540p)",
-      "logo": "https://i.imgur.com/pGgp38I.png",
-      "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rotana_cinema/live.livx/playlist.m3u8"
-    },
-    {
-      "name": "Rotana Classic (540p)",
-      "logo": "https://i.imgur.com/pMMUvkt.png",
-      "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rotana_classic/live.livx/playlist.m3u8"
-    },
-    {
-      "name": "Rotana Clip (540p)",
-      "logo": "https://i.imgur.com/nhREk0o.png",
-      "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rotana_clip/live.livx/playlist.m3u8"
-    },
-    {
-      "name": "Rotana Music",
-      "logo": "https://i.imgur.com/2zFQbQi.png",
-      "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rotana_music/live.livx/playlist.m3u8"
     },
     {
       "name": "Saudi Thaqafiya TV (1080p)",
@@ -273,9 +193,89 @@
       "url": "https://shd-amg-fast.edgenextcdn.net/tx002/playlist.m3u8"
     },
     {
+      "name": "KSA Sports 3 (1080p)",
+      "logo": "https://i.imgur.com/BXfCvez.png",
+      "url": "https://m3u8-byte.alwaysdata.net/live/16.m3u8"
+    },
+    {
       "name": "Thikrayat TV (1080p)",
       "logo": "https://i.imgur.com/AKa1X9d.png",
       "url": "https://m3u8-byte.alwaysdata.net/live/3.m3u8"
+    },
+    {
+      "name": "Al Sunnah Al Nabawiyah TV (1080p)",
+      "logo": "https://aloula.faulio.com/storage/mediagallery/33/92/fullhd_879e557011826f507a045b4e0b4c3b57ba93edae.png",
+      "url": "https://m3u8-byte.alwaysdata.net/live/6.m3u8"
+    },
+    {
+      "name": "Al Quran Al Kareem TV (1080p)",
+      "logo": "https://aloula.faulio.com/storage/mediagallery/da/6c/fullhd_7eaf7e165c4cad5b3a45eff65d2011e18be5d670.png",
+      "url": "https://m3u8-byte.alwaysdata.net/live/7.m3u8"
+    },
+    {
+      "name": "KSA Sports 1 (1080p)",
+      "logo": "https://i.imgur.com/ONKNOAp.png",
+      "url": "https://m3u8-byte.alwaysdata.net/live/9.m3u8"
+    },
+    {
+      "name": "KSA Sports 2 (1080p)",
+      "logo": "https://i.imgur.com/v8ULLqg.png",
+      "url": "https://m3u8-byte.alwaysdata.net/live/10.m3u8"
+    },
+    {
+      "name": "KSA Sports 4 (1080p)",
+      "logo": "https://i.imgur.com/TNZEKP6.png",
+      "url": "https://m3u8-byte.alwaysdata.net/live/17.m3u8"
+    },
+    {
+      "name": "Dr Pal TV (720p)",
+      "logo": "https://raw.githubusercontent.com/songwenhui239/Songwenhui239/refs/heads/main/Dr%20Pal%20TV.jpeg",
+      "url": "https://stream.cisk.tech/drpal/index.m3u8"
+    },
+    {
+      "name": "LBC (576p)",
+      "logo": "https://s3.eu-central-1.amazonaws.com/rotana.website/channels/1688402500.webp",
+      "url": "http://185.9.2.18/chid_327/index.m3u8"
+    },
+    {
+      "name": "Makkah TV (576p)",
+      "logo": "https://i.ibb.co/r2k71w5N/download.png",
+      "url": "https://media2.streambrothers.com:1936/8122/8122/playlist.m3u8"
+    },
+    {
+      "name": "Rotana Cinema KSA (540p)",
+      "logo": "https://i.imgur.com/pGgp38I.png",
+      "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rotana_cinema/live.livx/playlist.m3u8"
+    },
+    {
+      "name": "Rotana Classic (540p)",
+      "logo": "https://i.imgur.com/pMMUvkt.png",
+      "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rotana_classic/live.livx/playlist.m3u8"
+    },
+    {
+      "name": "Rotana Clip (540p)",
+      "logo": "https://i.imgur.com/nhREk0o.png",
+      "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rotana_clip/live.livx/playlist.m3u8"
+    },
+    {
+      "name": "Al Alam Al Yawm",
+      "logo": "https://i.imgur.com/aAGjAoW.png",
+      "url": "https://mn-nl.mncdn.com/mekameleen/smil:mekameleentv.smil/chunklist_b928000.m3u8"
+    },
+    {
+      "name": "MBC Loud",
+      "logo": "https://i.imgur.com/mptwwLs.png",
+      "url": "https://radio-loud-fm.mbc.net/radio-loud-fm_1.m3u8"
+    },
+    {
+      "name": "Rotana Music",
+      "logo": "https://i.imgur.com/2zFQbQi.png",
+      "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rotana_music/live.livx/playlist.m3u8"
+    },
+    {
+      "name": "Iqraa Arabic (1080p) [Not 24/7]",
+      "logo": "https://i.imgur.com/HPVsIa4.png",
+      "url": "https://playlist.fasttvcdn.com/pl/dlkqw1ftuvuuzkcb4pxdcg/Iqraafasttv3/playlist.m3u8"
     }
   ]
 }

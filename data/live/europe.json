@@ -3,9 +3,24 @@
   "name": "قنوات أجنبية (الاتحاد الأوروبي)",
   "channels": [
     {
-      "name": "TVR Craiova (1440p)",
-      "logo": "https://i.imgur.com/vxWbQiy.png",
-      "url": "https://tvr-craiova.lg.mncdn.com/tvrcraiova/smil:tvrcraiova.smil/playlist.m3u8"
+      "name": "arte (France) (1080p)",
+      "logo": "https://i.imgur.com/ecXMjNl.png",
+      "url": "http://5.180.164.197:8080/ARTEFR/index.m3u8"
+    },
+    {
+      "name": "arte (Germany) (720p) [Geo-blocked]",
+      "logo": "https://i.imgur.com/ecXMjNl.png",
+      "url": "https://artesimulcast.akamaized.net/hls/live/2030993/artelive_de/index.m3u8"
+    },
+    {
+      "name": "arte (Germany) HD",
+      "logo": "https://i.imgur.com/ecXMjNl.png",
+      "url": "https://dash4.antik.sk/live/test_arte_avc_25p/playlist.m3u8"
+    },
+    {
+      "name": "Aurora Arte (480p)",
+      "logo": "https://i.imgur.com/Y1Yq3iV.png",
+      "url": "https://59d7d6f47d7fc.streamlock.net/auroraarte/auroraarte/playlist.m3u8"
     },
     {
       "name": "Bahrain International (1080p)",
@@ -13,19 +28,104 @@
       "url": "http://edge02.cdn.omxx.net/live/ar/bh/xx/bahrain_international/index.m3u8"
     },
     {
-      "name": "ZDFneo (1080p)",
-      "logo": "https://i.imgur.com/1JIIGgL.png",
-      "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/zdfneo/live.livx/playlist.m3u8"
+      "name": "Cartoon Network CEE Ukraine (576p)",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png",
+      "url": "http://45.132.87.69:8080/cartoon_network/index.m3u8"
     },
     {
-      "name": "arte (1080p)",
-      "logo": "https://i.imgur.com/ecXMjNl.png",
-      "url": "http://5.180.164.197:8080/ARTEFR/index.m3u8"
+      "name": "Channel 5 (Ukraine) (1080p)",
+      "logo": "https://i.imgur.com/a9JJXPk.png",
+      "url": "https://api-tv.ipnet.ua/api/v1/manifest/2118742539.m3u8"
+    },
+    {
+      "name": "Channel 7 Ukraine (720p)",
+      "logo": "https://i.imgur.com/9Ll0BIo.png",
+      "url": "http://cdn10.live-tv.od.ua:8081/7tvod/7tvod-abr/7tvod/7tvod/playlist.m3u8"
+    },
+    {
+      "name": "Channel 24 (Ukraine) (1080p)",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/24_Group_Ukraine_04.png/960px-24_Group_Ukraine_04.png",
+      "url": "https://streamvideol1.luxnet.ua/news24/smil:news24.stream.smil/playlist.m3u8"
+    },
+    {
+      "name": "Charterfeber",
+      "logo": "https://images.pluto.tv/channels/61c1dda0fe470d00080f85b8/colorLogoPNG.png",
+      "url": "https://jmp2.uk/plu-61c1dda0fe470d00080f85b8.m3u8"
+    },
+    {
+      "name": "Euronews (720p)",
+      "logo": "https://images-2.rakuten.tv/storage/global-live-channel/translation/artwork/bc84c3b7-6008-4ee3-8f6a-e4bb4365f082-width200-quality90.jpeg",
+      "url": "https://cdn-euronews.akamaized.net/live/eds/euronews-pl/26382/index.m3u8"
+    },
+    {
+      "name": "Euronews English (720p)",
+      "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Euro_News.png",
+      "url": "https://jmp2.uk/plu-61de96114757070008d33cae.m3u8"
+    },
+    {
+      "name": "Euronews English HD",
+      "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Euro_News.png",
+      "url": "https://dash4.antik.sk/live/test_euronews/playlist.m3u8"
+    },
+    {
+      "name": "Euronews French (720p)",
+      "logo": "https://i.imgur.com/8t9mdg9.png",
+      "url": "https://2f6c5bf4.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmxheHhUVi1ldV9FdXJvbmV3c0ZyYW5jYWlzX0hMUw/playlist.m3u8"
+    },
+    {
+      "name": "Euronews Georgia",
+      "logo": "https://i.imgur.com/VNJ4soR.png",
+      "url": "http://nue01-edge01.itdc.ge/euronewsgeorgia/mpegts"
+    },
+    {
+      "name": "Euronews German (720p)",
+      "logo": "https://staticcyl.euronews.com/wp-content/uploads/2023/03/Logo_Euronews_white-on-neon_german_RGB.png",
+      "url": "https://jmp2.uk/plu-6639d7d4b18d700008da5316.m3u8"
+    },
+    {
+      "name": "Euronews Greek (720p)",
+      "logo": "https://i.imgur.com/8t9mdg9.png",
+      "url": "https://cdn-euronews.akamaized.net/live/eds/euronews-el/25068/index.m3u8"
+    },
+    {
+      "name": "Euronews Hungarian (720p)",
+      "logo": "https://i.imgur.com/8t9mdg9.png",
+      "url": "https://cdn-euronews.akamaized.net/live/eds/euronews-hu/25075/index.m3u8"
+    },
+    {
+      "name": "Euronews Italian (720p)",
+      "logo": "https://i.imgur.com/8t9mdg9.png",
+      "url": "https://acb6ca89.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmxheHhUVi1ldV9FdXJvbmV3c0l0YWxpYW5vX0hMUw/playlist.m3u8"
+    },
+    {
+      "name": "Euronews Portuguese (720p)",
+      "logo": "https://i.imgur.com/8t9mdg9.png",
+      "url": "https://jmp2.uk/plu-619e6614c9d9650007a2b171.m3u8"
+    },
+    {
+      "name": "Euronews Romania (576p)",
+      "logo": "https://i.imgur.com/jUOVUXt.png",
+      "url": "https://hls02ns.antenaplay.ro/hls/euronews-ro-sd/index.m3u8"
+    },
+    {
+      "name": "Euronews Russian (720p)",
+      "logo": "https://i.imgur.com/8t9mdg9.png",
+      "url": "https://cdn-euronews.akamaized.net/live/eds/euronews-ru/25071/index.m3u8"
     },
     {
       "name": "Euronews Spanish (1080p)",
       "logo": "https://i.imgur.com/8t9mdg9.png",
       "url": "https://iptv.bitred.cl/euronews/index.m3u8"
+    },
+    {
+      "name": "EWTN Ukraine (1080p)",
+      "logo": "https://thumb.wikimedia.org/wikipedia/en/thumb/c/c8/EWTN_Logo_and_Wordmark_%282016%29.svg/1920px-EWTN_Logo_and_Wordmark_%282016%29.svg.png",
+      "url": "https://cdn3.wowza.com/1/WjduMm1tYnlwNXQx/M01NV3Uz/hls/live/playlist.m3u8"
+    },
+    {
+      "name": "FILMBOX+ One Ukraine & Baltics (450p) [Geo-blocked]",
+      "logo": "https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bone.png",
+      "url": "https://s70378.cdn.ngenix.net/filmbox/index.m3u8"
     },
     {
       "name": "France 3 Lorraine (1080p)",
@@ -48,24 +148,59 @@
       "url": "https://live.france24.com/hls/live/2037220-b/F24_ES_HI_HLS/master_5000.m3u8"
     },
     {
-      "name": "TV5MONDE Chefs (1080p)",
-      "logo": "https://psi.tv5monde.com/media/static/default/lives/tv5monde-chef.png",
-      "url": "https://tvf-tv5ch.otteravision.com/tvf/tv5ch/tv5ch.m3u8"
+      "name": "History2 Ukraine (360p)",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/History2_logo_%282022%29.svg/960px-History2_logo_%282022%29.svg.png",
+      "url": "http://dtv.vol.net.ua/H2-HD/index.m3u8"
     },
     {
-      "name": "TV5Monde Europe (1080p)",
-      "logo": "https://i.imgur.com/rPAbMSu.png",
-      "url": "http://5.180.164.197:8080/TV5MONDE/index.m3u8"
+      "name": "History Ukraine",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/History_%282021%29.svg/960px-History_%282021%29.svg.png",
+      "url": "http://dtv.vol.net.ua/History_HD/index.m3u8"
     },
     {
-      "name": "TV5Monde Info (1080p)",
-      "logo": "https://i.imgur.com/AJx5Fy2.png",
-      "url": "http://91.235.255.32:8001/1:0:1:2CA:14B4:13E:820000:0:0:0"
+      "name": "Hollywood Ukraine (576p)",
+      "logo": "https://i.imgur.com/eVqPfRk.png",
+      "url": "http://dtv.vol.net.ua/Hollywood-HD/index.m3u8"
     },
     {
-      "name": "TV5 Monde (1080p)",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Logo_TV5_Monde_-_2021.svg/960px-Logo_TV5_Monde_-_2021.svg.png",
-      "url": "http://edge02.cdn.omxx.net/live/fr/fr/unit/tv5_monde/index.m3u8"
+      "name": "K2 (Ukraine) (720p)",
+      "logo": "https://i.imgur.com/NMhydr5.png",
+      "url": "https://cdn15.live-tv.cloud/ua_infinitas_tv/k2-abr/playlist.m3u8"
+    },
+    {
+      "name": "M1 (Ukraine) (1080p)",
+      "logo": "https://i.imgur.com/wbRdUw8.png",
+      "url": "http://dtv.vol.net.ua/M1-HD/index.m3u8"
+    },
+    {
+      "name": "Mega (Ukraine) (1080p)",
+      "logo": "https://i.imgur.com/Hsr0EvO.png",
+      "url": "http://dtv.vol.net.ua/MEGA_HD/index.m3u8"
+    },
+    {
+      "name": "National Geographic Wild (Ukraine) (1080p)",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/National_Geographic_Wild_logo.svg/960px-National_Geographic_Wild_logo.svg.png",
+      "url": "http://dtv.vol.net.ua/Nat-Geo-Wild_HD/index.m3u8"
+    },
+    {
+      "name": "NTN (Ukraine) (1080i)",
+      "logo": "https://i.imgur.com/AmyCNJv.png",
+      "url": "https://cdn15.live-tv.cloud/ua_infinitas_tv/ntn-abr/playlist.m3u8"
+    },
+    {
+      "name": "OTV (Ukraine) (576p)",
+      "logo": "https://i.imgur.com/TkGGGAj.png",
+      "url": "https://stream.otv.ua/memfs/028e5947-073f-4b4e-a47f-70e59ca3ee36.m3u8"
+    },
+    {
+      "name": "PTV (Ukraine) (720p)",
+      "logo": "https://i.imgur.com/WDHoSVz.png",
+      "url": "https://cdn15.live-tv.cloud/ua_infinitas_tv/hrpl-abr/playlist.m3u8"
+    },
+    {
+      "name": "Radio Romania Oltenia-Craiova (576p)",
+      "logo": "https://www.rador.ro/wp-content/uploads/2017/06/logo-radio-oltenia-craiova.png",
+      "url": "https://stream3.srr.ro/live/Radio-Oltenia/playlist.m3u8"
     },
     {
       "name": "Rai 1 (1080p)",
@@ -78,189 +213,14 @@
       "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rai_uno/live.livx/playlist.m3u8"
     },
     {
-      "name": "Rai 3 (1080p)",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Rai_3_-_Logo_2016.svg/960px-Rai_3_-_Logo_2016.svg.png",
-      "url": "http://team-tv.co:81/rai3/index.m3u8"
-    },
-    {
-      "name": "Rai Gulp (1080p)",
-      "logo": "https://i.imgur.com/irAhPJM.png",
-      "url": "http://5.180.164.197:8080/RAIGULP/index.m3u8"
-    },
-    {
-      "name": "Rai Movie HD (1080p)",
-      "logo": "https://i.imgur.com/0FjxXU9.png",
-      "url": "http://team-tv.co:81/raimovie/index.m3u8"
-    },
-    {
-      "name": "Rai News 24 HD (1080p)",
-      "logo": "https://i.imgur.com/n2u57y3.png",
-      "url": "https://d3k8wzt41aflvx.cloudfront.net/RAINEWS24/Live.m3u8"
-    },
-    {
-      "name": "Rai Storia (1080p)",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Rai_Storia_-_Logo_2017.svg/960px-Rai_Storia_-_Logo_2017.svg.png",
-      "url": "http://team-tv.co:81/raistoria/index.m3u8"
-    },
-    {
-      "name": "Rai Sport (1080p)",
-      "logo": "https://i.imgur.com/6PEevOM.png",
-      "url": "http://edge01.cdn.omxx.net/live/it/it/unit/rai-sport/index.m3u8"
-    },
-    {
-      "name": "Rai 5 (1080p)",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Rai_5_-_Logo_2017.svg/960px-Rai_5_-_Logo_2017.svg.png",
-      "url": "http://edge01.cdn.omxx.net/live/it/it/unit/rai-5/index.m3u8"
-    },
-    {
-      "name": "Rai Movie (1080p)",
-      "logo": "https://i.imgur.com/0FjxXU9.png",
-      "url": "http://edge01.cdn.omxx.net/live/it/it/unit/rai-movie/index.m3u8"
-    },
-    {
-      "name": "Rai News 24 (1080p)",
-      "logo": "https://i.imgur.com/n2u57y3.png",
-      "url": "http://edge01.cdn.omxx.net/live/it/it/unit/rai-news-24/index.m3u8"
-    },
-    {
-      "name": "Rai Premium (1080p)",
-      "logo": "https://i.imgur.com/40g5Urz.png",
-      "url": "http://edge01.cdn.omxx.net/live/it/it/unit/rai-premium/index.m3u8"
-    },
-    {
-      "name": "Rai Yoyo (1080p)",
-      "logo": "https://i.imgur.com/9gCxiDy.png",
-      "url": "http://edge01.cdn.omxx.net/live/it/it/unit/rai-yoyo/index.m3u8"
-    },
-    {
-      "name": "Sky Arte (1080p)",
-      "logo": "https://i.imgur.com/IK4Hlwt.png",
-      "url": "http://edge01.cdn.omxx.net/live/it/it/unit/sky-arte/index.m3u8"
-    },
-    {
-      "name": "Trailers UK (1080p)",
-      "logo": "https://i.imgur.com/RwZ1hCN.png",
-      "url": "https://amg01821-lovetvchannels-lovemagazineuk-samsungse-p1sf1.amagi.tv/playlist/amg01821-lovetvchannels-lovemagazineuk-samsungse/playlist.m3u8"
-    },
-    {
-      "name": "EWTN Ukraine (1080p)",
-      "logo": "https://thumb.wikimedia.org/wikipedia/en/thumb/c/c8/EWTN_Logo_and_Wordmark_%282016%29.svg/1920px-EWTN_Logo_and_Wordmark_%282016%29.svg.png",
-      "url": "https://cdn3.wowza.com/1/WjduMm1tYnlwNXQx/M01NV3Uz/hls/live/playlist.m3u8"
-    },
-    {
-      "name": "Euronews Portuguese (720p)",
-      "logo": "https://i.imgur.com/8t9mdg9.png",
-      "url": "https://jmp2.uk/plu-619e6614c9d9650007a2b171.m3u8"
-    },
-    {
-      "name": "ZDFinfo (720p)",
-      "logo": "https://i.imgur.com/vtq1IWp.png",
-      "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/zdfinfo/live.livx/playlist.m3u8"
-    },
-    {
-      "name": "Euronews German (720p)",
-      "logo": "https://staticcyl.euronews.com/wp-content/uploads/2023/03/Logo_Euronews_white-on-neon_german_RGB.png",
-      "url": "https://jmp2.uk/plu-6639d7d4b18d700008da5316.m3u8"
-    },
-    {
-      "name": "Euronews English (720p)",
-      "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Euro_News.png",
-      "url": "https://jmp2.uk/plu-61de96114757070008d33cae.m3u8"
-    },
-    {
-      "name": "Euronews French (720p)",
-      "logo": "https://i.imgur.com/8t9mdg9.png",
-      "url": "https://2f6c5bf4.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmxheHhUVi1ldV9FdXJvbmV3c0ZyYW5jYWlzX0hMUw/playlist.m3u8"
-    },
-    {
-      "name": "Euronews Greek (720p)",
-      "logo": "https://i.imgur.com/8t9mdg9.png",
-      "url": "https://cdn-euronews.akamaized.net/live/eds/euronews-el/25068/index.m3u8"
-    },
-    {
-      "name": "Euronews Hungarian (720p)",
-      "logo": "https://i.imgur.com/8t9mdg9.png",
-      "url": "https://cdn-euronews.akamaized.net/live/eds/euronews-hu/25075/index.m3u8"
-    },
-    {
-      "name": "Euronews Italian (720p)",
-      "logo": "https://i.imgur.com/8t9mdg9.png",
-      "url": "https://acb6ca89.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmxheHhUVi1ldV9FdXJvbmV3c0l0YWxpYW5vX0hMUw/playlist.m3u8"
-    },
-    {
-      "name": "Euronews Russian (720p)",
-      "logo": "https://i.imgur.com/8t9mdg9.png",
-      "url": "https://cdn-euronews.akamaized.net/live/eds/euronews-ru/25071/index.m3u8"
-    },
-    {
-      "name": "TV5Monde France Belgium Switzerland Monaco (720p)",
-      "logo": "https://i.imgur.com/WmRbudc.png",
-      "url": "https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/tv5_monde_fbs/live.livx/playlist.m3u8"
-    },
-    {
       "name": "Rai 2 HD (720p)",
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Rai_2_-_Logo_2016.svg/960px-Rai_2_-_Logo_2016.svg.png",
       "url": "http://team-tv.co:81/rai2/index.m3u8"
     },
     {
-      "name": "Rai 4 HD (720p)",
-      "logo": "https://i.imgur.com/sEY21rg.png",
-      "url": "http://team-tv.co:81/rai4/index.m3u8"
-    },
-    {
-      "name": "Euronews (720p)",
-      "logo": "https://images-2.rakuten.tv/storage/global-live-channel/translation/artwork/bc84c3b7-6008-4ee3-8f6a-e4bb4365f082-width200-quality90.jpeg",
-      "url": "https://cdn-euronews.akamaized.net/live/eds/euronews-pl/26382/index.m3u8"
-    },
-    {
-      "name": "Channel 7 Ukraine (720p)",
-      "logo": "https://i.imgur.com/9Ll0BIo.png",
-      "url": "http://cdn10.live-tv.od.ua:8081/7tvod/7tvod-abr/7tvod/7tvod/playlist.m3u8"
-    },
-    {
-      "name": "Rai 4 (576p)",
-      "logo": "https://i.imgur.com/sEY21rg.png",
-      "url": "https://mediapolisevent.rai.it/relinker/relinkerServlet.htm?cont=746966"
-    },
-    {
-      "name": "Euronews Romania (576p)",
-      "logo": "https://i.imgur.com/jUOVUXt.png",
-      "url": "https://hls02ns.antenaplay.ro/hls/euronews-ro-sd/index.m3u8"
-    },
-    {
-      "name": "Radio Romania Oltenia-Craiova (576p)",
-      "logo": "https://www.rador.ro/wp-content/uploads/2017/06/logo-radio-oltenia-craiova.png",
-      "url": "https://stream3.srr.ro/live/Radio-Oltenia/playlist.m3u8"
-    },
-    {
-      "name": "Hollywood Ukraine (576p)",
-      "logo": "https://i.imgur.com/eVqPfRk.png",
-      "url": "http://dtv.vol.net.ua/Hollywood-HD/index.m3u8"
-    },
-    {
-      "name": "Cartoon Network CEE Ukraine (576p)",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png",
-      "url": "http://45.132.87.69:8080/cartoon_network/index.m3u8"
-    },
-    {
-      "name": "Viasat Epic Drama Ukraine (576p)",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Viasat_Epic_Drama_2026.svg",
-      "url": "http://195.189.60.253/118/index.m3u8"
-    },
-    {
-      "name": "ZDF HD (540p)",
-      "logo": "https://i.imgur.com/rtLb6m9.png",
-      "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/zdf/live.livx/playlist.m3u8"
-    },
-    {
-      "name": "Aurora Arte (480p)",
-      "logo": "https://i.imgur.com/Y1Yq3iV.png",
-      "url": "https://59d7d6f47d7fc.streamlock.net/auroraarte/auroraarte/playlist.m3u8"
-    },
-    {
-      "name": "Telekanal RAI (480p)",
-      "logo": "https://i.imgur.com/Ouv51WB.png",
-      "url": "https://stream.rai.ua/rai/stream.m3u8"
+      "name": "Rai 3 (1080p)",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Rai_3_-_Logo_2016.svg/960px-Rai_3_-_Logo_2016.svg.png",
+      "url": "http://team-tv.co:81/rai3/index.m3u8"
     },
     {
       "name": "Rai 3 BIS FJK (408p)",
@@ -283,24 +243,64 @@
       "url": "https://tgrtrento-live.akamaized.net/hls/live/2025575/tgrtrento/tgrtrento/playlist.m3u8"
     },
     {
-      "name": "History2 Ukraine (360p)",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/History2_logo_%282022%29.svg/960px-History2_logo_%282022%29.svg.png",
-      "url": "http://dtv.vol.net.ua/H2-HD/index.m3u8"
+      "name": "Rai 4 (576p)",
+      "logo": "https://i.imgur.com/sEY21rg.png",
+      "url": "https://mediapolisevent.rai.it/relinker/relinkerServlet.htm?cont=746966"
     },
     {
-      "name": "ZDF",
-      "logo": "https://i.imgur.com/rtLb6m9.png",
-      "url": "https://dash4.antik.sk/live/test_zdf_avc_25p/playlist.m3u8"
+      "name": "Rai 4 HD (720p)",
+      "logo": "https://i.imgur.com/sEY21rg.png",
+      "url": "http://team-tv.co:81/rai4/index.m3u8"
     },
     {
-      "name": "TV5Monde Style",
-      "logo": "https://i.imgur.com/cwC7Q2V.png",
-      "url": "http://103.190.232.129/stream/tvb/style/master.m3u8?p=967e33767f592e1aaf3d4019f38f380bf784e113b193d89c412d047059d6300d&u=Oleg"
+      "name": "Rai 5 (1080p)",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Rai_5_-_Logo_2017.svg/960px-Rai_5_-_Logo_2017.svg.png",
+      "url": "http://edge02.cdn.omxx.net/live/it/it/unit/rai-5/index.m3u8"
     },
     {
-      "name": "Euronews Georgia",
-      "logo": "https://i.imgur.com/VNJ4soR.png",
-      "url": "http://nue01-edge01.itdc.ge/euronewsgeorgia/mpegts"
+      "name": "Rai Gulp (1080p)",
+      "logo": "https://i.imgur.com/irAhPJM.png",
+      "url": "http://5.180.164.197:8080/RAIGULP/index.m3u8"
+    },
+    {
+      "name": "Rai Movie (1080p)",
+      "logo": "https://i.imgur.com/0FjxXU9.png",
+      "url": "http://edge02.cdn.omxx.net/live/it/it/unit/rai-movie/index.m3u8"
+    },
+    {
+      "name": "Rai Movie HD (1080p)",
+      "logo": "https://i.imgur.com/0FjxXU9.png",
+      "url": "http://team-tv.co:81/raimovie/index.m3u8"
+    },
+    {
+      "name": "Rai News 24 (1080p)",
+      "logo": "https://i.imgur.com/n2u57y3.png",
+      "url": "http://edge02.cdn.omxx.net/live/it/it/unit/rai-news-24/index.m3u8"
+    },
+    {
+      "name": "Rai News 24 HD (1080p)",
+      "logo": "https://i.imgur.com/n2u57y3.png",
+      "url": "https://d3k8wzt41aflvx.cloudfront.net/RAINEWS24/Live.m3u8"
+    },
+    {
+      "name": "Rai Premium (1080p)",
+      "logo": "https://i.imgur.com/40g5Urz.png",
+      "url": "http://edge02.cdn.omxx.net/live/it/it/unit/rai-premium/index.m3u8"
+    },
+    {
+      "name": "Rai Scuola (576p) [Geo-blocked]",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/Rai_Scuola_-_Logo_2017.svg/960px-Rai_Scuola_-_Logo_2017.svg.png",
+      "url": "https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=747011"
+    },
+    {
+      "name": "Rai Sport (1080p)",
+      "logo": "https://i.imgur.com/6PEevOM.png",
+      "url": "http://edge02.cdn.omxx.net/live/it/it/unit/rai-sport/index.m3u8"
+    },
+    {
+      "name": "Rai Storia (1080p)",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Rai_Storia_-_Logo_2017.svg/960px-Rai_Storia_-_Logo_2017.svg.png",
+      "url": "http://team-tv.co:81/raistoria/index.m3u8"
     }
   ]
 }

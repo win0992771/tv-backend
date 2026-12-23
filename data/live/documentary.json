@@ -23,6 +23,16 @@
       "url": "http://125.227.210.55:1004/VideoInput/play.ts"
     },
     {
+      "name": "Discovery Channel (India) (576p)",
+      "logo": "https://dtil.tmsimg.com/assets/GNLZZGG002E9L1W.png?lock=720x540",
+      "url": "http://45.251.32.131:8096/DISCOVERY_CHANNEL/index.m3u8"
+    },
+    {
+      "name": "Discovery Channel (India) HD (1080p)",
+      "logo": "https://dtil.tmsimg.com/assets/s159106_ld_h15_aa.png?lock=720x540",
+      "url": "http://45.251.32.131:8096/DISCOVERY_HD/index.m3u8"
+    },
+    {
       "name": "Discovery Channel (United Kingdom) (720p)",
       "logo": "https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb2401.png",
       "url": "http://85.237.89.70:9590/uk-s/Discovery-Channel/index.m3u8"
@@ -241,16 +251,6 @@
       "name": "Crime + Investigation (Romania)",
       "logo": "https://static.wikia.nocookie.net/logopedia/images/3/37/C%26I_logo.svg/revision/latest?cb=20190613183256",
       "url": "https://rundle.tv/proxy5.php?src=https://onyx1.mofta001.cfd/crymeinv2/usergen9o4n2srnd.m3u8"
-    },
-    {
-      "name": "Curiosity NOW EN (1080p)",
-      "logo": "https://i.imgur.com/gJ9eMaG.png",
-      "url": "https://eafbca58.wurl.com/master/319dc4325e352117ff2ba16d22f2fb8968990c39/U2VsZWN0VFZfQ3VyaW9zaXR5Tk9XVVNfSExT/playlist.m3u8"
-    },
-    {
-      "name": "Danger TV (1080p)",
-      "logo": "https://i.imgur.com/4aTk45R.png",
-      "url": "https://wurldangertv.global.transmit.live/hls/6862ae41cebca70ae8b8c068/v1/dangertv/vizio_us/latest/main/hls/playlist.m3u8"
     }
   ]
 }

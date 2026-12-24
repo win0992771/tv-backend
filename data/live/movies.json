@@ -263,11 +263,6 @@
       "url": "http://antm.dynu.net:14285/rtp/232.84.1.44:8244"
     },
     {
-      "name": "Cinemax 2 Central Europe",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Cinemax_2_%282016%29.png/960px-Cinemax_2_%282016%29.png",
-      "url": "http://193.33.39.108:9009/play/a024"
-    },
-    {
       "name": "Cinemax (United States) West (720p)",
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Cinemax_2016.svg/960px-Cinemax_2016.svg.png",
       "url": "http://23.237.104.106:8080/USA_CINEMAX_WEST/index.m3u8"
@@ -276,6 +271,11 @@
       "name": "Cinemax Asia (720p) [Geo-blocked]",
       "logo": "https://i.imgur.com/c8crJfA.png",
       "url": "https://tinyurl.com/44efw2rx"
+    },
+    {
+      "name": "Cinemax Asia HD (1080p)",
+      "logo": "https://i.imgur.com/c8crJfA.png",
+      "url": "https://cri-streamer3.cdn.3bbtv.com:8443/3bb/live/107/107.mpd"
     }
   ]
 }

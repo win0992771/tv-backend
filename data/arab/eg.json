@@ -13,6 +13,16 @@
       "url": "https://eazyvwqssi.erbvr.com/alghadtv/alghadtv.m3u8"
     },
     {
+      "name": "Al Kahera Wal Nas 2 (576p)",
+      "logo": "https://i.imgur.com/5GVcS8t.png",
+      "url": "http://edge02.cdn.omxx.net/live/ar/eg/xx/alkahera_wal_nas_2/index.m3u8"
+    },
+    {
+      "name": "Al Kahera Wal Nas (576p)",
+      "logo": "https://i.ibb.co/SD0YYqYW/alkahera-welnas.png",
+      "url": "http://edge02.cdn.omxx.net/live/ar/eg/xx/alkahera_wal_nas/index.m3u8"
+    },
+    {
       "name": "Al Masriyah (1080p)",
       "logo": "https://i.ibb.co/Kx7wmXCQ/almasriya.png",
       "url": "http://185.9.2.18/chid_247/index.m3u8"
@@ -151,6 +161,11 @@
       "name": "NogoumFMTV (672p) [Not 24/7]",
       "logo": "https://i.imgur.com/krp3kgv.png",
       "url": "https://nogoumtv.nrpstream.com/hls/stream.m3u8"
+    },
+    {
+      "name": "TeN (576p)",
+      "logo": "https://i.imgur.com/gMnn6PD.png",
+      "url": "http://edge02.cdn.omxx.net/live/ar/eg/xx/ten/index.m3u8"
     },
     {
       "name": "Watan TV (1080p)",

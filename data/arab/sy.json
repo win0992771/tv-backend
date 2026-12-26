@@ -5,7 +5,7 @@
     {
       "name": "Al-Souriya TV (1080p)",
       "logo": "https://i.imgur.com/8FILgXT.jpeg",
-      "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-al-souriya-tv/e3150760fa5fd62776225433b8c3d406/index.m3u8"
+      "url": "http://edge02.cdn.omxx.net/live/ar/sy/xx/syria/index.m3u8"
     },
     {
       "name": "Alalam News Channel Syria (1080p)",
@@ -20,7 +20,7 @@
     {
       "name": "Althania (1080p)",
       "logo": "https://www.althania.tv/themes/custom/althania/assets/images/logo-slogan-dark.svg",
-      "url": "https://live.kwikmotion.com/syriatv02live/syriatv02.smil/playlist.m3u8"
+      "url": "http://edge02.cdn.omxx.net/live/ar/sy/xx/syria_2/index.m3u8"
     },
     {
       "name": "Halab Today TV (1080p)",

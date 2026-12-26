@@ -55,12 +55,12 @@
     {
       "name": "MBC+ Drama (1080p)",
       "logo": "https://i.imgur.com/lxWdjXG.png",
-      "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-plus-drama/e37251ec2aac8f6c98f75cd0fa37cd28/index.m3u8"
+      "url": "http://edge02.cdn.omxx.net/live/ar/sa/mbc/mbc_drama_plus/index.m3u8"
     },
     {
       "name": "Kanal D Drama (1080p)",
       "logo": "https://i.imgur.com/WIeZMKT.png",
-      "url": "http://190.93.224.42/KANAL-D-DRAMA/index.m3u8"
+      "url": "http://38.250.174.39:8199/play/a03r/index.m3u8"
     },
     {
       "name": "BBC Drama US (1080p)",

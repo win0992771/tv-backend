@@ -3,16 +3,6 @@
   "name": "سيدتي",
   "channels": [
     {
-      "name": "CBC Sofra (1080p)",
-      "logo": "https://i.imgur.com/YAdk2WR.png",
-      "url": "http://edge02.cdn.omxx.net/live/ar/eg/cbc/cbc_sofra/index.m3u8"
-    },
-    {
-      "name": "Fatafeat (720p)",
-      "logo": "https://i.imgur.com/jCsUXTk.png",
-      "url": "http://edge02.cdn.omxx.net/live/ar/ae/osn/fatafeat/index.m3u8"
-    },
-    {
       "name": "Asian Food Network Vietnam (1080p)",
       "logo": "https://i.imgur.com/pux6WN8.png",
       "url": "https://freem3u.xyz/api/live/play.m3u8?vid=215"
@@ -33,19 +23,9 @@
       "url": "http://23.237.104.106:8080/USA_FOOD_NETWORK/index.m3u8"
     },
     {
-      "name": "Food Network EMEA (1080p)",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Food_Network_New_Logo.png/960px-Food_Network_New_Logo.png",
-      "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_food_network_hd/index.m3u8"
-    },
-    {
       "name": "Pluto TV Food GB",
       "logo": "https://images.pluto.tv/channels/5dc280c9aa218c0009724b4b/colorLogoPNG_1769092247484.png",
       "url": "https://jmp2.uk/plu-5ddf930548ff9b00090d5686.m3u8"
-    },
-    {
-      "name": "beIN Gourmet (720p)",
-      "logo": "https://i.imgur.com/Iqvl7GS.png",
-      "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_gourmet_hd/index.m3u8"
     },
     {
       "name": "Jordan Kitchen (1080p)",
@@ -128,11 +108,6 @@
       "url": "https://bonappetit-samsung.amagi.tv/playlist.m3u8"
     },
     {
-      "name": "Bravo (Canada) (1080p)",
-      "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Bravo_2024.svg/960px-Bravo_2024.svg.png",
-      "url": "http://edge02.cdn.omxx.net/live/en/us/unit/bravo/index.m3u8"
-    },
-    {
       "name": "Bravo (United States) (720p)",
       "logo": "https://i.imgur.com/JmTIRLF.png",
       "url": "http://41.205.93.154/BRAVO/index.m3u8"
@@ -201,6 +176,31 @@
       "name": "FashionTV Secrets (1080p)",
       "logo": "https://i.ibb.co/fVGJyCC8/w512.png",
       "url": "https://ssai.aniview.com/api/v1/hls/stream.m3u8?AVS_SSAIID=67c0c39764ad6f7dab07aa0b&AV_APPNAME=[ADS.APP_NAME]&AV_APPPKGNAME=[ADS.APP_BUNDLE]&AV_APPSTOREURL=[ADS.APP_STORE_URL]&AV_CCPA=[ADS.US_PRIVACY]&AV_CLIENT_SECTION=ftv_secrets&AV_CONSENT=[ADS.GDPR_CONSENT]&AV_CONTENT_CAT=IAB7&AV_CONTENT_CHANNEL=&AV_CONTENT_CONTEXT=&AV_CONTENT_EPISODE=&AV_CONTENT_GENRE=fashion+and+lifestyle&AV_CONTENT_ID=[ADS.VIDAA_ADS_CONTENTID]&AV_CONTENT_KEYWORDS=&AV_CONTENT_LANGUAGE=en&AV_CONTENT_LENGTH=&AV_CONTENT_NETWORK=&AV_CONTENT_PROVIDER=FTV&AV_CONTENT_RATING=R&AV_CONTENT_SEASON=&AV_CONTENT_SERIES=&AV_CONTENT_TITLE=&AV_CONTENT_URL=&AV_DNT=[ADS.DNT]&AV_GDPR=[ADS.GDPR]&AV_HEIGHT=[ADS.H]&AV_IDFA=[ADS.IFA]&AV_IFA_TYPE=[ADS.IFA_TYPE]&AV_LANGUAGE=[ADS.DEVICE_LANGUAGE]&AV_OSVERS=[ADS.DEVICE_OSV]&AV_RTB_DEVICE_TYPE=[ADS.DEVICE_TYPE]&AV_VAUTH=[ADS.VAUTH]&AV_WIDTH=[ADS.W]&Content_Id=[ADS.ADS_CONTENTID]&ads.vidaa_ads_param=1191723366&cb=[CACHEBUSTER]&content_channel_name=ftv+-fashiontv+Secrets&content_livestream=1"
+    },
+    {
+      "name": "FYI (1080p)",
+      "logo": "https://i.imgur.com/PggQk7F.png",
+      "url": "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiI2NjUiLCJjaGFpbiI6ImNhc3QiLCJlZ3Jlc3NJZCI6IjIxN18xODFfOTVfMTMyXzEzMzkiLCJ0cyI6MTc5NjkzMzM0NTkwMH0"
+    },
+    {
+      "name": "Global Fashion Channel (1080p)",
+      "logo": "https://i.imgur.com/s4eGYEP.jpg",
+      "url": "https://pubgfc.teleosmedia.com/linear/globalfashionchannel/globalfashionchannel/playlist.m3u8"
+    },
+    {
+      "name": "Gordon Ramsay's Hell's Kitchen",
+      "logo": "https://i.imgur.com/WgN4T18.png",
+      "url": "https://jmp2.uk/plu-62ea45010d0611000839868c.m3u8"
+    },
+    {
+      "name": "Gusto TV (1080p)",
+      "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Gusto_TV.png",
+      "url": "https://e75fc053c0d2406fb74cdd71d77e1a7f.mediatailor.us-east-1.amazonaws.com/v1/master/f4e8c53a8367a5b58e20ce054ea3ce25a3e904d3/RakutenTV-eu_GustoTV/playlist.m3u8"
+    },
+    {
+      "name": "Hell's Kitchen (1080p)",
+      "logo": "https://i.imgur.com/P9eT0O9.png",
+      "url": "https://amg00654-itv-amg00654c1-samsung-au-1072.playouts.now.amagi.tv/itv-hellskitchen-samsung/playlist.m3u8"
     }
   ]
 }

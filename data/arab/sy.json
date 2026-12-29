@@ -28,6 +28,11 @@
       "url": "https://halabtoday-live.lg.mncdn.com/halabtoday/livestream/playlist.m3u8"
     },
     {
+      "name": "Imam Hussein TV2 Arabic (1080p)",
+      "logo": "https://i.imgur.com/IXVSPdJ.png",
+      "url": "http://ar.imamhossaintv.com/live/ih2.m3u8"
+    },
+    {
       "name": "Prime (Syria) (1080p)",
       "logo": "https://prime1tv.com/wp-content/uploads/2025/12/7-1.png",
       "url": "https://cdn.bestream.io/prime/prime.m3u8"

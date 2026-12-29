@@ -98,9 +98,9 @@
       "url": "https://rundle.tv/proxy5.php?src=https://onyx1.mofta001.cfd/ngeo/usergenrnd84oeigt.m3u8"
     },
     {
-      "name": "National Geographic (United States) (720p)",
+      "name": "National Geographic (United States) (1080p)",
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png",
-      "url": "http://212.5.144.156:8080/natgeo/index.m3u8"
+      "url": "http://23.237.104.106:8080/USA_NAT_GEO/index.m3u8"
     },
     {
       "name": "National Geographic Wild (United States) (1080p)",
@@ -220,7 +220,7 @@
     {
       "name": "BTB Info (1080p)",
       "logo": "https://btb.j00r.us/img.php?id=87fa06e1418604cb096a0bb3f24e4371&type=Primary&w=400&t=BTB+Info",
-      "url": "https://emisja2.btb.j00r.us/iptv/session/4/hls.m3u8"
+      "url": "https://emisja2.btb.j00r.us/iptv/session/4/live.m3u8"
     },
     {
       "name": "CGTN Documentary (1080p)",

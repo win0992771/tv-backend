@@ -128,6 +128,11 @@
       "url": "https://m3u8-byte.alwaysdata.net/live/13.m3u8"
     },
     {
+      "name": "Imam Hussein TV2 Arabic (1080p)",
+      "logo": "https://i.imgur.com/IXVSPdJ.png",
+      "url": "http://ar.imamhossaintv.com/live/ih2.m3u8"
+    },
+    {
       "name": "Iqraa Africa & Europe (1080p)",
       "logo": "https://i.imgur.com/nUlZvSe.png",
       "url": "https://playlist.fasttvcdn.com/pl/dlkqw1ftuvuuzkcb4pxdcg/Iqraafasttv1/playlist.m3u8"

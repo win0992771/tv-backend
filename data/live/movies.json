@@ -103,6 +103,11 @@
       "url": "https://d1yl6bf4hrzbr0.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-5km3zs4zs9sp0/allo.m3u8"
     },
     {
+      "name": "AMC Europe (1080p)",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/AMC_logo_2019.svg/960px-AMC_logo_2019.svg.png",
+      "url": "http://85.237.89.70:9590/uk-s/AMC-HD/index.m3u8"
+    },
+    {
       "name": "AMC Europe Romania (576i)",
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/AMC_logo_2019.svg/960px-AMC_logo_2019.svg.png",
       "url": "https://rundle.tv/proxy5.php?src=https://cdn.sharkan.shop/amece/usergenrx3oq1ervvkr.m3u8"
@@ -126,6 +131,11 @@
       "name": "ARTFLIX Movie Classics (720p)",
       "logo": "https://i.imgur.com/5pOZQB4.png",
       "url": "https://amogonetworx-artflix-1-nl.samsung.wurl.tv/playlist.m3u8"
+    },
+    {
+      "name": "AXN Asia (720p)",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/AXN_logo_%282015%29.svg/960px-AXN_logo_%282015%29.svg.png",
+      "url": "https://live.msnetworks.net/axn/master.m3u8"
     },
     {
       "name": "AXN Black (United States) Hungary (576p)",
@@ -266,16 +276,6 @@
       "name": "DUST (1080p)",
       "logo": "https://i.imgur.com/FxYhME9.png",
       "url": "https://dqi7ayt2o24fn.cloudfront.net/playlist.m3u8"
-    },
-    {
-      "name": "Ebony TV by Lionsgate (1080p) [Geo-blocked]",
-      "logo": "https://provider-static.plex.tv/epg/cms/production/234d5377-ab07-41bf-acd6-34c17c1c051a/EbonyTV_Plex_Logo_Light_1500x1000.png",
-      "url": "https://pb-6csswagmy4nat.akamaized.net/Ebony_TV_by_Lionsgate.m3u8"
-    },
-    {
-      "name": "FILMBOX+ Comedy Romania",
-      "logo": "https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bcomedy.png",
-      "url": "https://nosignal1.antenaplay.ro/hls/fb-comedy-hd/index.m3u8"
     }
   ]
 }

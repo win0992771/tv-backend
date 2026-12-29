@@ -18,6 +18,11 @@
       "url": "https://assahat.b-cdn.net/Assahat/assahatobs/index.m3u8"
     },
     {
+      "name": "Imam Hussein TV2 Arabic (1080p)",
+      "logo": "https://i.imgur.com/IXVSPdJ.png",
+      "url": "http://ar.imamhossaintv.com/live/ih2.m3u8"
+    },
+    {
       "name": "Yemen Today TV (480p)",
       "logo": "https://i.imgur.com/8TzcJu5.png",
       "url": "https://video.yementdy.tv/hls/yementoday.m3u8"

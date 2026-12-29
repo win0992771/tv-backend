@@ -58,6 +58,11 @@
       "url": "https://live.kwikmotion.com/futurelive/ftv.smil/playlist.m3u8"
     },
     {
+      "name": "Imam Hussein TV2 Arabic (1080p)",
+      "logo": "https://i.imgur.com/IXVSPdJ.png",
+      "url": "http://ar.imamhossaintv.com/live/ih2.m3u8"
+    },
+    {
       "name": "Lana TV (576p)",
       "logo": "https://i.imgur.com/xPoycVY.png",
       "url": "https://cdn.streamlane.tv/hls/ltv/master.m3u8"

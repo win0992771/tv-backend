@@ -18,6 +18,11 @@
       "url": "https://hls.dabangasudan.org/hls/stream.m3u8"
     },
     {
+      "name": "Imam Hussein TV2 Arabic (1080p)",
+      "logo": "https://i.imgur.com/IXVSPdJ.png",
+      "url": "http://ar.imamhossaintv.com/live/ih2.m3u8"
+    },
+    {
       "name": "Sudan TV (360p)",
       "logo": "https://i.imgur.com/XUPAYAA.png",
       "url": "https://cdn-globecast.akamaized.net/live/eds/sudan_tv/hls_roku/index.m3u8"

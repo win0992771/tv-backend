@@ -133,6 +133,11 @@
       "url": "https://jmp2.uk/plu-5d40bebc5e3d2750a2239d7e.m3u8"
     },
     {
+      "name": "U&Drama (1080p)",
+      "logo": "https://i.imgur.com/cGBJx59.png",
+      "url": "http://94.130.33.171:8089/61/index.m3u8"
+    },
+    {
       "name": "Bab Al Hara (1080p)",
       "logo": "https://i.imgur.com/QtlnZbq.png",
       "url": "https://shd-amg-fast.edgenextcdn.net/tx010/playlist.m3u8"
@@ -271,11 +276,6 @@
       "name": "Auction Hunters (Sweden) NO",
       "logo": "https://images.pluto.tv/channels/62da73c4ec46c000070f4cb1/colorLogoPNG.png",
       "url": "https://jmp2.uk/plu-62da7159ca8f220008032730.m3u8"
-    },
-    {
-      "name": "Avatar (Germany)",
-      "logo": "https://images.pluto.tv/channels/656df599c0fc8800089c75ab/colorLogoPNG.png",
-      "url": "https://jmp2.uk/plu-656df599c0fc8800089c75ab.m3u8"
     }
   ]
 }

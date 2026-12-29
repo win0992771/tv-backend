@@ -3,11 +3,6 @@
   "name": "سيدتي",
   "channels": [
     {
-      "name": "Asian Food Network Vietnam (1080p)",
-      "logo": "https://i.imgur.com/pux6WN8.png",
-      "url": "https://freem3u.xyz/api/live/play.m3u8?vid=215"
-    },
-    {
       "name": "BBC Food (1080p)",
       "logo": "https://i.imgur.com/kcmHcSx.png",
       "url": "https://d1e9r0b71zfwk7.cloudfront.net/playlist.m3u8"
@@ -153,9 +148,9 @@
       "url": "http://102.129.186.182:81/dmax/index.m3u8"
     },
     {
-      "name": "DMAX (United Kingdom) (576p)",
+      "name": "DMAX (United Kingdom) (1080p)",
       "logo": "https://i.imgur.com/CDsoyjN.png",
-      "url": "http://85.237.89.70:9590/uk-s/Dmax/index.m3u8"
+      "url": "http://94.130.33.171:8089/72/index.m3u8"
     },
     {
       "name": "Fashion Finds (720p)",
@@ -201,6 +196,11 @@
       "name": "Hell's Kitchen (1080p)",
       "logo": "https://i.imgur.com/P9eT0O9.png",
       "url": "https://amg00654-itv-amg00654c1-samsung-au-1072.playouts.now.amagi.tv/itv-hellskitchen-samsung/playlist.m3u8"
+    },
+    {
+      "name": "HGTV (Italy) (1080p)",
+      "logo": "https://i.imgur.com/ejPii8T.png",
+      "url": "https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/HGTV/CMAF/index.m3u8"
     }
   ]
 }

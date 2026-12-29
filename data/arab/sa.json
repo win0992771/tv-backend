@@ -178,6 +178,11 @@
       "url": "http://185.9.2.18/chid_327/index.m3u8"
     },
     {
+      "name": "M+ (1080p)",
+      "logo": "https://i.imgur.com/Ho8N310.png",
+      "url": "https://orkatv.iptvcdn.tv/mcnc_5s_cdn/ROTANA_MPLUS_30FPS_ABR/playlist.m3u8"
+    },
+    {
       "name": "Majid Al Mohandis (1080p)",
       "logo": "https://i.discogs.com/Fk9Bm8gTYJYeVXIJKX-EOGmYQ90sVQPtkIW5ZK4fydo/rs:fit/g:sm/q:90/h:372/w:412/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE2OTY4/MzMtMTU2ODk0NjI5/MC01Njk2LmpwZWc.jpeg",
       "url": "https://shd-amg-fast.edgenextcdn.net/tx019/playlist.m3u8"

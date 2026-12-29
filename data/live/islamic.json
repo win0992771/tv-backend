@@ -255,12 +255,12 @@
     {
       "name": "KTV Al Qurain (1080p)",
       "logo": "https://i.imgur.com/naVEZtj.png",
-      "url": "https://kwtktvaqta.cdn.mangomolo.com/ktvaq/smil:tktvaq.stream.smil/chunklist.m3u8"
+      "url": "https://kwtktvaqta.cdn.mangomolo.com/ktvaq/smil:tktvaq.stream.smil/chunklist_b4000000_t64MTA4MHA=.m3u8"
     },
     {
       "name": "KTV Ethraa (1080p)",
       "logo": "https://i.imgur.com/hqEbc49.png",
-      "url": "https://kwtethta.cdn.mangomolo.com/eth/smil:eth.stream.smil/chunklist.m3u8"
+      "url": "https://kwtethta.cdn.mangomolo.com/eth/smil:eth.stream.smil/chunklist_b3500000_t64MTA4MHA=.m3u8"
     },
     {
       "name": "LLBN TV Arabic (480p)",
@@ -298,9 +298,9 @@
       "url": "https://livecdn.live247stream.com/missionasia/tv/playlist.m3u8"
     },
     {
-      "name": "MTA1 World (720p)",
+      "name": "MTA1 World (1080p)",
       "logo": "https://i.imgur.com/bYiRfAg.png",
-      "url": "https://chlivemta1.akamaized.net/hls/live/2008145/mta1/playlist.m3u8"
+      "url": "https://chlivemta1.akamaized.net/hls/live/2010556/mta3alarabia/playlist.m3u8"
     }
   ]
 }

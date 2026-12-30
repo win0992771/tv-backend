@@ -33,6 +33,11 @@
       "url": "http://38.250.174.39:8199/play/a03r/index.m3u8"
     },
     {
+      "name": "5Drama (1080p)",
+      "logo": "https://static.wikia.nocookie.net/logopedia/images/2/22/5DRAMA.svg",
+      "url": "http://94.130.33.171:8089/33/index.m3u8"
+    },
+    {
       "name": "BBC Drama US (1080p)",
       "logo": "https://i.imgur.com/HctHhLL.png",
       "url": "https://linear-938.frequency.stream/mt/vizio/938/hls/master/playlist.m3u8"
@@ -271,11 +276,6 @@
       "name": "Auction Hunters (Sweden) DK",
       "logo": "https://images.pluto.tv/channels/62da73c4ec46c000070f4cb1/colorLogoPNG.png",
       "url": "https://jmp2.uk/plu-62da73c4ec46c000070f4cb1.m3u8"
-    },
-    {
-      "name": "Auction Hunters (Sweden) NO",
-      "logo": "https://images.pluto.tv/channels/62da73c4ec46c000070f4cb1/colorLogoPNG.png",
-      "url": "https://jmp2.uk/plu-62da7159ca8f220008032730.m3u8"
     }
   ]
 }

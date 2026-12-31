@@ -68,6 +68,11 @@
       "url": "http://23.237.104.106:8080/USA_SCIENCE/index.m3u8"
     },
     {
+      "name": "Discovery Science Europe UK (720p)",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Discovery_Science_2017_Logo.svg/960px-Discovery_Science_2017_Logo.svg.png",
+      "url": "http://85.237.89.70:9590/uk-s/Discovery-Science/index.m3u8"
+    },
+    {
       "name": "Discovery Turbo (India) (576p)",
       "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_DISCOVERY_TURBO/images/LOGO_HD/image.png",
       "url": "http://45.251.32.131:8096/DISCOVERY_TURBO/index.m3u8"
@@ -246,11 +251,6 @@
       "name": "China Travel (1080p)",
       "logo": "https://i.imgur.com/vSgY3CD.png",
       "url": "https://fastlive.cctvplus.com/out/v1/ca6f9297b7314a63959435028af287fc/index.m3u8"
-    },
-    {
-      "name": "CNA Originals (1080p)",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/CNA_new_logo.svg/500px-CNA_new_logo.svg.png",
-      "url": "https://amg01082-cna-amg01082c1-rlaxx-us-11304.playouts.now.amagi.tv/playlist.m3u8"
     }
   ]
 }

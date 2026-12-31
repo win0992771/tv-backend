@@ -5,7 +5,7 @@
     {
       "name": "Asharq Discovery (1080p)",
       "logo": "https://i.imgur.com/Czxi7yk.png",
-      "url": "https://svs.itworkscdn.net/asharqdiscoverylive/asharqd.smil/playlist_dvr.m3u8"
+      "url": "https://live-discovery.asharq.com/asharq.m3u8"
     },
     {
       "name": "Discovery Asia Taiwan (1080p)",
@@ -135,7 +135,7 @@
     {
       "name": "Asharq Documentary (1080p)",
       "logo": "https://i.imgur.com/v6VsFEt.png",
-      "url": "https://svs.itworkscdn.net/asharqdocumentarylive/asharqdocumentary.smil/playlist_dvr.m3u8"
+      "url": "https://live-documentary.asharq.com/asharq.m3u8"
     },
     {
       "name": "Ch4Teen Documentary (1080p)",

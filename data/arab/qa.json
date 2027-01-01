@@ -45,7 +45,7 @@
     {
       "name": "Qatar Television (1080p)",
       "logo": "https://i.imgur.com/N5RB4sp.png",
-      "url": "https://live.kwikmotion.com/qtv1live/qtv1.smil/playlist.m3u8"
+      "url": "https://qatartv.akamaized.net/hls/live/20000609/qtv1/master.m3u8"
     },
     {
       "name": "Qatar TV The Holy Quran (1080p)",
@@ -55,7 +55,7 @@
     {
       "name": "QBC (1080p)",
       "logo": "https://www.qbc.news/_next/static/media/logo.0~2x9wpd284~a.svg",
-      "url": "https://googlecdn1.alkassdigital.net/livestream/qbc4/main.m3u8"
+      "url": "https://live.kwikmotion.com/qbusinesslive/qbusiness.smil/playlist.m3u8"
     }
   ]
 }

@@ -213,6 +213,11 @@
       "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444174"
     },
     {
+      "name": "BBC Earth Turkiye",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/7/7e/BBC_Earth_2023.svg",
+      "url": "https://one.st23.lol/hls/bbc/index.m3u8"
+    },
+    {
       "name": "BBC Earth US (1080p)",
       "logo": "https://upload.wikimedia.org/wikipedia/commons/7/7e/BBC_Earth_2023.svg",
       "url": "https://amg00793-amg00793c6-vizio-us-2670.playouts.now.amagi.tv/playlist/amg00793-bbcstudios-bbcearthaall-vizious/playlist.m3u8"
@@ -246,11 +251,6 @@
       "name": "CGTN Documentary (1080p)",
       "logo": "https://i.imgur.com/JHv0WxM.png",
       "url": "https://amg00405-rakutentv-cgtndocumentary-rakuten-0ql8j.amagi.tv/master.m3u8"
-    },
-    {
-      "name": "China Travel (1080p)",
-      "logo": "https://i.imgur.com/vSgY3CD.png",
-      "url": "https://fastlive.cctvplus.com/out/v1/ca6f9297b7314a63959435028af287fc/index.m3u8"
     }
   ]
 }

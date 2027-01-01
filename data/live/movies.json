@@ -178,11 +178,6 @@
       "url": "https://jmp2.uk/plu-696e647b07ea70192d49f6a5.m3u8"
     },
     {
-      "name": "Box Hits (720p)",
-      "logo": "https://i.imgur.com/kL9ubfw.png",
-      "url": "http://antm.dynu.net:14285/rtp/232.84.1.10:8034"
-    },
-    {
       "name": "Charge! (1080p)",
       "logo": "https://static.wikia.nocookie.net/logopedia/images/0/09/Charge!_network_logo.png/revision/latest/scale-to-width-down/512/",
       "url": "https://fast-channels.sinclairstoryline.com/CHARGE/index.m3u8"
@@ -276,6 +271,11 @@
       "name": "DUST (1080p)",
       "logo": "https://i.imgur.com/FxYhME9.png",
       "url": "https://dqi7ayt2o24fn.cloudfront.net/playlist.m3u8"
+    },
+    {
+      "name": "Ebony TV by Lionsgate (1080p) [Geo-blocked]",
+      "logo": "https://provider-static.plex.tv/epg/cms/production/234d5377-ab07-41bf-acd6-34c17c1c051a/EbonyTV_Plex_Logo_Light_1500x1000.png",
+      "url": "https://pb-6csswagmy4nat.akamaized.net/Ebony_TV_by_Lionsgate.m3u8"
     }
   ]
 }

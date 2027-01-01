@@ -188,11 +188,6 @@
       "url": "https://hlspackager.akamaized.net/live/DB/K24/HLS/K24.m3u8"
     },
     {
-      "name": "Kurdistan TV (720p) [Not 24/7]",
-      "logo": "https://i.imgur.com/mjQptpc.png",
-      "url": "https://5a3ed7a72ed4b.streamlock.net/live/SMIL:myStream.smil/playlist.m3u8"
-    },
-    {
       "name": "Kurdsat (1080p)",
       "logo": "https://i.imgur.com/UAbSwYA.png",
       "url": "https://hlspackager.akamaized.net/live/DB/KURDSAT_HD/HLS/KURDSAT_HD.m3u8"
@@ -271,6 +266,11 @@
       "name": "Waar TV (1080p)",
       "logo": "https://i.imgur.com/rK0y02d.png",
       "url": "https://hlspackager.akamaized.net/live/DB/WAAR_HD/HLS/WAAR_HD.m3u8"
+    },
+    {
+      "name": "Zagros 24 (1080p)",
+      "logo": "https://zagros24.net/wp-content/uploads/2026/04/ZAGROS24-Pos-scaled.png",
+      "url": "https://hlspackager.akamaized.net/live/DB/ZAGROS_24/HLS/ZAGROS_24.m3u8"
     },
     {
       "name": "Zagros TV (Iraq) (1080p)",

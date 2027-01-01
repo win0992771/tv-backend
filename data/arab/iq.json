@@ -19,7 +19,7 @@
     },
     {
       "name": "Afarin TV (720p) [Not 24/7]",
-      "logo": "https://i.imgur.com/6MnXD7g.png",
+      "logo": "https://i.postimg.cc/QCRGLPBS/Afarin-Kids-200.png",
       "url": "https://65f16f0fdfc51.streamlock.net/afarinTV/livestream/playlist.m3u8"
     },
     {
@@ -186,6 +186,11 @@
       "name": "Kurdistan 24 (1080p)",
       "logo": "https://i.imgur.com/9QWs2ms.png",
       "url": "https://hlspackager.akamaized.net/live/DB/K24/HLS/K24.m3u8"
+    },
+    {
+      "name": "Kurdistan TV (1080p)",
+      "logo": "https://i.imgur.com/mjQptpc.png",
+      "url": "https://5a3ed7a72ed4b.streamlock.net/live/_definst_/myStream/playlist.m3u8"
     },
     {
       "name": "Kurdsat (1080p)",

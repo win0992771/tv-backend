@@ -148,34 +148,9 @@
       "url": "https://live.france24.com/hls/live/2037220-b/F24_ES_HI_HLS/master_5000.m3u8"
     },
     {
-      "name": "History2 Ukraine (360p)",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/History2_logo_%282022%29.svg/960px-History2_logo_%282022%29.svg.png",
-      "url": "http://dtv.vol.net.ua/H2-HD/index.m3u8"
-    },
-    {
-      "name": "History Ukraine",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/History_%282021%29.svg/960px-History_%282021%29.svg.png",
-      "url": "http://dtv.vol.net.ua/History_HD/index.m3u8"
-    },
-    {
-      "name": "Hollywood Ukraine (576p)",
-      "logo": "https://i.imgur.com/eVqPfRk.png",
-      "url": "http://dtv.vol.net.ua/Hollywood-HD/index.m3u8"
-    },
-    {
-      "name": "M1 (Ukraine) (1080p)",
-      "logo": "https://i.imgur.com/wbRdUw8.png",
-      "url": "http://dtv.vol.net.ua/M1-HD/index.m3u8"
-    },
-    {
-      "name": "Mega (Ukraine) (1080p)",
+      "name": "Mega (Ukraine) (720p)",
       "logo": "https://i.imgur.com/Hsr0EvO.png",
-      "url": "http://dtv.vol.net.ua/MEGA_HD/index.m3u8"
-    },
-    {
-      "name": "National Geographic Wild (Ukraine) (1080p)",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/National_Geographic_Wild_logo.svg/960px-National_Geographic_Wild_logo.svg.png",
-      "url": "http://dtv.vol.net.ua/Nat-Geo-Wild_HD/index.m3u8"
+      "url": "https://cdn15.live-tv.cloud/ua_infinitas_tv/mega-abr/playlist.m3u8"
     },
     {
       "name": "NTN (Ukraine) (1080i)",
@@ -301,6 +276,31 @@
       "name": "Trailers UK (1080p)",
       "logo": "https://i.imgur.com/RwZ1hCN.png",
       "url": "https://amg01821-lovetvchannels-lovemagazineuk-samsungse-p1sf1.amagi.tv/playlist/amg01821-lovetvchannels-lovemagazineuk-samsungse/playlist.m3u8"
+    },
+    {
+      "name": "TV5MONDE Chefs (1080p)",
+      "logo": "https://psi.tv5monde.com/media/static/default/lives/tv5monde-chef.png",
+      "url": "https://tvf-tv5ch.otteravision.com/tvf/tv5ch/tv5ch.m3u8"
+    },
+    {
+      "name": "TV5Monde Europe (1080p)",
+      "logo": "https://i.imgur.com/rPAbMSu.png",
+      "url": "http://5.180.164.197:8080/TV5MONDE/index.m3u8"
+    },
+    {
+      "name": "TV5Monde France Belgium Switzerland Monaco (720p)",
+      "logo": "https://i.imgur.com/WmRbudc.png",
+      "url": "https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/tv5_monde_fbs/live.livx/playlist.m3u8"
+    },
+    {
+      "name": "TV5Monde Info (1080p)",
+      "logo": "https://i.imgur.com/AJx5Fy2.png",
+      "url": "http://91.235.255.32:8001/1:0:1:2CA:14B4:13E:820000:0:0:0"
+    },
+    {
+      "name": "TV5Monde Style",
+      "logo": "https://i.imgur.com/cwC7Q2V.png",
+      "url": "http://103.190.232.129/stream/tvb/style/master.m3u8?p=967e33767f592e1aaf3d4019f38f380bf784e113b193d89c412d047059d6300d&u=Oleg"
     }
   ]
 }

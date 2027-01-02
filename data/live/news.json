@@ -233,6 +233,11 @@
       "url": "https://vs-cmaf-pushb-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_arabic_tv/pc_hd_abr_v2.mpd"
     },
     {
+      "name": "beIN Sports (1080p)",
+      "logo": "https://i.imgur.com/RLrMBlm.png",
+      "url": "http://tamymo.info/live/tamymobd13qq/passbd13qq/6515348.m3u8"
+    },
+    {
       "name": "Cartoon Network Arabic",
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Cartoon_Network_Arabic_logo.png/960px-Cartoon_Network_Arabic_logo.png",
       "url": "http://149.100.11.252:8000/play/a056/index.m3u8"
@@ -265,17 +270,12 @@
     {
       "name": "El-Heddaf TV (1080p)",
       "logo": "https://i.imgur.com/cDkIDIA.png",
-      "url": "https://live.elheddaftv.com:8081/elheddaftv/index.m3u8"
+      "url": "https://live.elheddaftv.com:8081/elheddaftvlv/index.fmp4.m3u8"
     },
     {
       "name": "Elyssa TV (1080p)",
       "logo": "https://tv.elyssatv.com/logo.png",
       "url": "https://tv.elyssatv.com/live/master.m3u8"
-    },
-    {
-      "name": "France 24 Arabic (1080p)",
-      "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_FRANCE_24/images/LOGO_HD/image.png",
-      "url": "https://live.france24.com/hls/live/2037222-b/F24_AR_HI_HLS/master_5000.m3u8"
     }
   ]
 }

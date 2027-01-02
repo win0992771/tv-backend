@@ -3,6 +3,11 @@
   "name": "سيدتي",
   "channels": [
     {
+      "name": "PNC Food (576p)",
+      "logo": "https://i.imgur.com/mN5wZlP.png",
+      "url": "http://185.9.2.18/chid_367/index.m3u8"
+    },
+    {
       "name": "BBC Food (1080p)",
       "logo": "https://i.imgur.com/kcmHcSx.png",
       "url": "https://d1e9r0b71zfwk7.cloudfront.net/playlist.m3u8"
@@ -11,6 +16,11 @@
       "name": "Food Network (Romania) (576i)",
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Food_Network_New_Logo.png/960px-Food_Network_New_Logo.png",
       "url": "https://rundle.tv/proxy5.php?src=https://cronos.mangora1.cfd/travil/usergenjc20r4rnd.m3u8"
+    },
+    {
+      "name": "Food Network (United Kingdom) (576p)",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Food_Network_New_Logo.png/960px-Food_Network_New_Logo.png",
+      "url": "http://85.237.89.70:9590/uk-s/Food-Network/index.m3u8"
     },
     {
       "name": "Food Network (United States) (720p)",
@@ -191,16 +201,6 @@
       "name": "Gusto TV (1080p)",
       "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Gusto_TV.png",
       "url": "https://e75fc053c0d2406fb74cdd71d77e1a7f.mediatailor.us-east-1.amazonaws.com/v1/master/f4e8c53a8367a5b58e20ce054ea3ce25a3e904d3/RakutenTV-eu_GustoTV/playlist.m3u8"
-    },
-    {
-      "name": "Hell's Kitchen (1080p)",
-      "logo": "https://i.imgur.com/P9eT0O9.png",
-      "url": "https://amg00654-itv-amg00654c1-samsung-au-1072.playouts.now.amagi.tv/itv-hellskitchen-samsung/playlist.m3u8"
-    },
-    {
-      "name": "HGTV (Italy) (1080p)",
-      "logo": "https://i.imgur.com/ejPii8T.png",
-      "url": "https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/HGTV/CMAF/index.m3u8"
     }
   ]
 }

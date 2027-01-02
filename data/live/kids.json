@@ -33,16 +33,6 @@
       "url": "http://149.100.11.252:8000/play/a056/index.m3u8"
     },
     {
-      "name": "Disney Channel EMEA (576p)",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/3/3d/2022_Disney_Channel_logo.svg",
-      "url": "http://5.57.74.130/Disney/index.m3u8"
-    },
-    {
-      "name": "God Stands Kids Club TV Arabic",
-      "logo": "https://i.imgur.com/FxDBbpz.jpeg",
-      "url": "https://online.godstands.tv:5443/WebRTCApp/streams/KidsArabic.m3u8"
-    },
-    {
       "name": "Koogi TV (1080p)",
       "logo": "https://i.imgur.com/zojMTP9.png",
       "url": "https://5d658d7e9f562.streamlock.net/koogi.tv/koogi.smil/playlist.m3u8"
@@ -126,6 +116,16 @@
       "name": "Adult Swim Samurai Jack (1080p) [Geo-blocked]",
       "logo": "https://i.imgur.com/UOZ4VTH.png",
       "url": "https://adultswim-vodlive.cdn.turner.com/live/samurai-jack/stream.m3u8"
+    },
+    {
+      "name": "Adult Swim The Venture Bros (1080p) [Geo-blocked]",
+      "logo": "https://i.imgur.com/ZwNmt8Y.png",
+      "url": "https://adultswim-vodlive.cdn.turner.com/live/venture-bros/stream.m3u8"
+    },
+    {
+      "name": "Akili Kids! (720p)",
+      "logo": "https://i.imgur.com/xFm2co6.png",
+      "url": "https://m6.livecdn.io/akilikids.co.ke/akilikids.smil/playlist.m3u8"
     }
   ]
 }

@@ -140,7 +140,7 @@
     {
       "name": "Red TV Lebanon (1080p)",
       "logo": "https://i.imgur.com/bWwY885.png",
-      "url": "https://live.kwikmotion.com/redtvlive/redtv.smil/playlist.m3u8"
+      "url": "https://cdn.maythamserver.com/live/index.m3u8"
     },
     {
       "name": "Senses TV (1080p)",

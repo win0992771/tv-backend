@@ -8,11 +8,6 @@
       "url": "https://mediaserver.abnvideos.com/streams/abnsat.m3u8"
     },
     {
-      "name": "Afaq TV",
-      "logo": "https://i.imgur.com/t7CaTu3.png",
-      "url": "https://stream.afaq.iq/live/channel/afaqtv/playlist.m3u8"
-    },
-    {
       "name": "Afarin Baxcha (1080p)",
       "logo": "https://i.postimg.cc/4xRkBDRx/Afarin-Baxcha-200.png",
       "url": "https://5dcabf026b188.streamlock.net/afarinTV/livestream/playlist.m3u8"
@@ -231,11 +226,6 @@
       "name": "Mixkurdy (1080p)",
       "logo": "https://i.imgur.com/WHeH5i7.png",
       "url": "https://avr.host247.net/live/Mix-kurdy/playlist.m3u8"
-    },
-    {
-      "name": "NRT Sport",
-      "logo": "https://mixmedia.tv/wp-content/uploads/2022/08/nrt-sport.png",
-      "url": "https://andam.uk/ytlive/nrtsport/index.m3u8"
     },
     {
       "name": "NRT TV (720p) [Not 24/7]",
